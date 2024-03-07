@@ -674,7 +674,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                     mainAxisAlignment: MainAxisAlignment.start,
                     children: [
                       Text(
-                        "Select Photo :- ",
+                        "Profile Photo :- ",
                         style: TextStyle(
                             fontSize: 16.sp,
                             fontFamily: 'get',
@@ -692,7 +692,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                         },
                         child: Container(
                           height: 6.h,
-                          width: 50.w,
+                          width: 48.w,
                           alignment: Alignment.center,
                           decoration: BoxDecoration(
                             color: Colors.blue,
@@ -701,7 +701,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                           child: Text(
                             "Select Photo",
                             style: TextStyle(
-                                fontSize: 16.sp,
+                                fontSize: 15.sp,
                                 fontFamily: 'get',
                                 fontWeight: FontWeight.bold,
                                 letterSpacing: 1,
@@ -733,6 +733,10 @@ class _RequestSupplierState extends State<RequestSupplier> {
                                 )),
                           ),
                   ],
+                ),_pickedFile == null
+                    ? Container()
+                    :SizedBox(
+                  height: 1.5.h,
                 ),
                 Padding(
                   padding: EdgeInsets.symmetric(horizontal: 3.w),
@@ -740,7 +744,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                     mainAxisAlignment: MainAxisAlignment.start,
                     children: [
                       Text(
-                        "Select Photo :- ",
+                        "Service Images :- ",
                         style: TextStyle(
                             fontSize: 16.sp,
                             fontFamily: 'get',
@@ -770,16 +774,16 @@ class _RequestSupplierState extends State<RequestSupplier> {
                         },
                         child: Container(
                           height: 6.h,
-                          width: 50.w,
+                          width: 40.w,
                           alignment: Alignment.center,
                           decoration: BoxDecoration(
                             color: Colors.blue,
                             borderRadius: BorderRadius.circular(25.sp),
                           ),
                           child: Text(
-                            "Select Photo",
+                            "Select",
                             style: TextStyle(
-                                fontSize: 16.sp,
+                                fontSize: 15.sp,
                                 fontFamily: 'get',
                                 fontWeight: FontWeight.bold,
                                 letterSpacing: 1,
@@ -791,7 +795,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                   ),
                 ),
                 SizedBox(
-                  height: 1.5.h,
+                  height: 1.h,
                 ),
                 SizedBox(
                     // height: 200.h,
