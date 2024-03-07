@@ -1022,6 +1022,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
       data['category_detail'] = _details.text.trim().toString();
       // data['c_img[]'] = _pickedFile != null ? _pickedFile!.path : "" ;
       print(data);
+
       checkInternet().then((internet) async {
         if (internet) {
           taskprovider()
