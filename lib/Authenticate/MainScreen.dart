@@ -17,10 +17,12 @@ class MainScreen extends StatefulWidget {
 class _MainScreenState extends State<MainScreen> {
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return Scaffold(
       body: Stack(children: [
         Image.asset('assets/bg.png',
-            height: double.infinity, width: double.infinity, fit: BoxFit.cover),
+            height: double.infinity, width: double.infinity, fit: BoxFit.cover
+        ),
         Positioned(
             top: 58.h,
             left: 22.w,

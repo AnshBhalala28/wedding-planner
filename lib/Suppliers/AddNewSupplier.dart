@@ -921,7 +921,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                                               maxImageLimit) {
                                             // Handle maximum image limit exceeded
                                             buildErrorDialog(
-                                                context, "", "您选择的图像超过 9 张");
+                                                context, "", "You selected more than 9 images");
                                           } else {
                                             setState(() {
                                               print(selectedImages);

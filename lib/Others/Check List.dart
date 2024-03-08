@@ -87,6 +87,7 @@ class _Check_listState extends State<Check_list> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
@@ -113,13 +114,13 @@ class _Check_listState extends State<Check_list> {
                                 scaffoldKey16.currentState?.openDrawer();
                               }),
                           // headerwid(text: "Check List"),
-                          SizedBox(height: 1.h),
+                          SizedBox(height: isPhone?1.h:4.h,),
                           searchBox1(),
-                          SizedBox(height: 2.h),
+                          SizedBox(height: isPhone?1.h:3.h,),
                           _search.text == ''
                               ? Container(
                                   width: MediaQuery.of(context).size.width,
-                                  height: 4.5.h,
+                                  height: isPhone?4.5.h:6.h,
                                   child: ListView.builder(
                                       scrollDirection: Axis.horizontal,
                                       itemCount: 4,
@@ -329,6 +330,7 @@ class _Check_listState extends State<Check_list> {
                                                                         .delete_forever,
                                                                     color: Colors
                                                                         .red,
+                                                                    size: 13.sp,
                                                                   ))
                                                         ],
                                                       ),
@@ -482,7 +484,7 @@ class _Check_listState extends State<Check_list> {
                                                                     Icons
                                                                         .delete_forever,
                                                                     color: Colors
-                                                                        .red,
+                                                                        .red,size: 13.sp,
                                                                   ))
                                                             ],
                                                           ),
@@ -752,7 +754,7 @@ class _Check_listState extends State<Check_list> {
                                                                         Icons
                                                                             .delete_forever,
                                                                         color: Colors
-                                                                            .red,
+                                                                            .red,size: 13.sp,
                                                                       ))
                                                                 ],
                                                               ),
@@ -916,7 +918,7 @@ class _Check_listState extends State<Check_list> {
                                                             icon: Icon(
                                                               Icons
                                                                   .delete_forever,
-                                                              color: Colors.red,
+                                                              color: Colors.red,size: 13.sp,
                                                             ))
                                                   ],
                                                 ),
@@ -929,7 +931,7 @@ class _Check_listState extends State<Check_list> {
                         ]),
                       ),
                       Positioned(
-                        top: 91.5.h,
+                        top: isPhone?91.5.h:90.h,
                         left: 25.w,
                         child: InkWell(
                             onTap: () {
@@ -972,6 +974,7 @@ class _Check_listState extends State<Check_list> {
   }
 
   Widget checkdetails() {
+
     return Container(
       width: 80.w,
       padding: const EdgeInsets.symmetric(horizontal: 15),
@@ -980,9 +983,10 @@ class _Check_listState extends State<Check_list> {
         borderRadius: BorderRadius.circular(20),
       ),
       child: TextField(
+
         // controller: _search,
         onChanged: (value) {},
-        style: TextStyle(color: Colors.black, fontFamily: 'Meta1'),
+        style: TextStyle(color: Colors.black, fontFamily: 'Meta1',),
         decoration: InputDecoration(
           border: InputBorder.none,
           hintText: 'Add Something',
@@ -993,6 +997,7 @@ class _Check_listState extends State<Check_list> {
   }
 
   Widget searchBox1() {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return Container(
       alignment: Alignment.center,
       width: 94.w,
@@ -1009,12 +1014,12 @@ class _Check_listState extends State<Check_list> {
           searchchecklistap();
         },
         style:
-            TextStyle(color: Colors.black, fontSize: 13.sp, fontFamily: 'get'),
+            TextStyle(color: Colors.black,  fontSize: isPhone?10.sp:15.sp, fontFamily: 'get'),
         decoration: InputDecoration(
           prefixIcon: Icon(
             Icons.search,
             color: Colors.black.withOpacity(0.65),
-            size: 25,
+            size: 15.sp,
           ),
           prefixIconConstraints: BoxConstraints(
             maxHeight: 35,

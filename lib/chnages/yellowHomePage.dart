@@ -59,6 +59,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
@@ -151,6 +152,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                           CrossAxisAlignment.center,
                                       children: [
                                         Icon(Icons.date_range_outlined,
+                                            size: 15.sp,
                                             color:
                                                 Colors.black.withOpacity(0.75)),
                                         SizedBox(width: 2.w),
@@ -208,7 +210,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                 )
                               : Container(
                                   width: MediaQuery.of(context).size.width,
-                                  height: 45.h,
+                                  height: isPhone?45.h:49.5.h,
                                   child: ListView.builder(
                                       padding: EdgeInsets.zero,
                                       scrollDirection: Axis.horizontal,
@@ -451,7 +453,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                   height: 3.h,
                                 ),
                                 Container(
-                                  height: 4.5.h,
+                                  height: isPhone?4.5.h:6.h,
                                   width: MediaQuery.of(context).size.width,
                                   child: ListView.builder(
                                       scrollDirection: Axis.horizontal,
@@ -513,7 +515,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                         ),
                                       )
                                     : SizedBox(
-                                        height: 43.h,
+                                  height: isPhone?45.h:49.5.h,
                                         child: ListView.builder(
                                             scrollDirection: Axis.horizontal,
                                             itemBuilder: (context, index) {
@@ -804,6 +806,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
   }
 
   Widget searchBox() {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return Container(
       alignment: Alignment.center,
       width: 94.w,
@@ -815,6 +818,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
         borderRadius: BorderRadius.circular(65),
       ),
       child: TextField(
+
         controller: _search,
         onChanged: (value) {
           if (value.isNotEmpty) {
@@ -825,12 +829,12 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
           }
         },
         style:
-            TextStyle(color: Colors.black, fontSize: 13.sp, fontFamily: 'get'),
+            TextStyle(color: Colors.black, fontSize: isPhone?10.sp:15.sp, fontFamily: 'get'),
         decoration: InputDecoration(
           prefixIcon: Icon(
             Icons.search,
             color: Colors.black.withOpacity(0.65),
-            size: 25,
+            size: 15.sp,
           ),
           prefixIconConstraints: BoxConstraints(
             maxHeight: 35,
@@ -975,7 +979,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                     onPressed: () {
                       Get.back();
                     },
-                    icon: Icon(CupertinoIcons.clear_circled_solid)))
+                    icon: Icon(CupertinoIcons.clear_circled_solid,size:15.sp,)))
           ],
         );
       },

@@ -28,6 +28,7 @@ class _LoginPageState extends State<LoginPage> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return Scaffold(
       body: SingleChildScrollView(
         child: Form(
@@ -86,6 +87,9 @@ class _LoginPageState extends State<LoginPage> {
                       SizedBox(
                         width: 90.w,
                         child: TextFormField(
+                          style: TextStyle(
+                            fontSize: isPhone?10.sp:15.sp,
+                          ),
                           controller: _email,
                           decoration: InputDecoration(
                             hintText: 'Enter Email Address',
@@ -152,6 +156,9 @@ class _LoginPageState extends State<LoginPage> {
                       SizedBox(
                         width: 90.w,
                         child: TextFormField(
+                          style: TextStyle(
+                            fontSize: isPhone?10.sp:15.sp,
+                          ),
                           obscureText: _obscurePassword,
                           controller: _passwod,
                           decoration: InputDecoration(
@@ -184,7 +191,7 @@ class _LoginPageState extends State<LoginPage> {
                                   _obscurePassword
                                       ? Icons.visibility_outlined
                                       : Icons.visibility_off_outlined,
-                                  color: Colors.grey),
+                                  color: Colors.grey,size: 15.sp,),
                               onPressed: () {
                                 setState(() {
                                   _obscurePassword = !_obscurePassword;
