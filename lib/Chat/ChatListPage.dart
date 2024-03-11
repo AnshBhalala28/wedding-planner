@@ -79,6 +79,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
@@ -103,7 +104,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                           callback1: () {
                             scaffoldKey7.currentState?.openDrawer();
                           }),
-                      SizedBox(height: 2.h),
+                      SizedBox(height: isPhone?2.h:3.5.h),
                       Row(
                         crossAxisAlignment: CrossAxisAlignment.center,
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -1069,7 +1070,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
         style: TextStyle(color: Colors.black, fontFamily: 'Meta1'),
         decoration: InputDecoration(
           border: InputBorder.none,
-          prefixIcon: Icon(CupertinoIcons.search,
+          prefixIcon: Icon(CupertinoIcons.search,size: 15.sp,
               color: Colors.black.withOpacity(0.65)),
           hintText: 'Search',
           hintStyle: TextStyle(
@@ -1143,7 +1144,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
           prefixIcon: Icon(
             Icons.search,
             color: Colors.black.withOpacity(0.65),
-            size: 25,
+            size: 15.sp,
           ),
           prefixIconConstraints: BoxConstraints(
             maxHeight: 35,

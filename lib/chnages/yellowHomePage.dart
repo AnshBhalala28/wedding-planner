@@ -115,7 +115,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                                     : (homemodal
                                                             ?.events?.groomName)
                                                         .toString()) +
-                                                " & " +
+                                                "  " +
                                                 (homemodal?.events?.brideName ==
                                                             "" ||
                                                         homemodal?.events
@@ -210,7 +210,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                 )
                               : Container(
                                   width: MediaQuery.of(context).size.width,
-                                  height: isPhone?45.h:49.5.h,
+                                  height: isPhone ? 45.h : 49.5.h,
                                   child: ListView.builder(
                                       padding: EdgeInsets.zero,
                                       scrollDirection: Axis.horizontal,
@@ -409,39 +409,42 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(10)),
-                                                    child: IconButton(
-                                                        onPressed: () {
-                                                          setState(() {
-                                                            mydata = index;
-                                                            fav = suppliersearchmodal
-                                                                        ?.suppliers?[
-                                                                            index]
-                                                                        .fav ==
-                                                                    "1"
-                                                                ? 0
-                                                                : 1;
-                                                          });
+                                                    child: Center(
+                                                      child: InkWell(
+                                                          onTap: () {
+                                                            setState(() {
+                                                              mydata = index;
+                                                              fav = suppliersearchmodal
+                                                                          ?.suppliers?[
+                                                                              index]
+                                                                          .fav ==
+                                                                      "1"
+                                                                  ? 0
+                                                                  : 1;
+                                                            });
 
-                                                          favourite();
-                                                        },
-                                                        icon: suppliersearchmodal
-                                                                    ?.suppliers?[
-                                                                        index]
-                                                                    .fav ==
-                                                                "1"
-                                                            ? Icon(
-                                                                Icons.favorite,
-                                                                color: Colors
-                                                                    .white,
-                                                                size: 20.sp,
-                                                              )
-                                                            : Icon(
-                                                                Icons
-                                                                    .favorite_border,
-                                                                color: Colors
-                                                                    .white,
-                                                                size: 20.sp,
-                                                              )),
+                                                            favourite();
+                                                          },
+                                                          child: suppliersearchmodal
+                                                                      ?.suppliers?[
+                                                                          index]
+                                                                      .fav ==
+                                                                  "1"
+                                                              ? Icon(
+                                                                  Icons
+                                                                      .favorite,
+                                                                  color: Colors
+                                                                      .white,
+                                                                  size: 20.sp,
+                                                                )
+                                                              : Icon(
+                                                                  Icons
+                                                                      .favorite_border,
+                                                                  color: Colors
+                                                                      .white,
+                                                                  size: 20.sp,
+                                                                )),
+                                                    ),
                                                   ))
                                             ],
                                           ),
@@ -453,7 +456,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                   height: 3.h,
                                 ),
                                 Container(
-                                  height: isPhone?4.5.h:6.h,
+                                  height: isPhone ? 4.5.h : 6.h,
                                   width: MediaQuery.of(context).size.width,
                                   child: ListView.builder(
                                       scrollDirection: Axis.horizontal,
@@ -515,7 +518,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                         ),
                                       )
                                     : SizedBox(
-                                  height: isPhone?45.h:49.5.h,
+                                        height: isPhone ? 45.h : 49.5.h,
                                         child: ListView.builder(
                                             scrollDirection: Axis.horizontal,
                                             itemBuilder: (context, index) {
@@ -750,42 +753,44 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                                                   BorderRadius
                                                                       .circular(
                                                                           10)),
-                                                          child: IconButton(
-                                                              onPressed: () {
-                                                                setState(() {
-                                                                  mydata =
-                                                                      index;
-                                                                  fav = homemodal
-                                                                              ?.suppliers?[index]
-                                                                              .fav ==
-                                                                          "1"
-                                                                      ? 0
-                                                                      : 1;
-                                                                });
+                                                          child: Center(
+                                                            child: InkWell(
+                                                                onTap: () {
+                                                                  setState(() {
+                                                                    mydata =
+                                                                        index;
+                                                                    fav = homemodal
+                                                                                ?.suppliers?[index]
+                                                                                .fav ==
+                                                                            "1"
+                                                                        ? 0
+                                                                        : 1;
+                                                                  });
 
-                                                                favourite();
-                                                              },
-                                                              icon: homemodal
-                                                                          ?.suppliers?[
-                                                                              index]
-                                                                          .fav ==
-                                                                      "1"
-                                                                  ? Icon(
-                                                                      Icons
-                                                                          .favorite,
-                                                                      color: Colors
-                                                                          .white,
-                                                                      size:
-                                                                          20.sp,
-                                                                    )
-                                                                  : Icon(
-                                                                      Icons
-                                                                          .favorite_border,
-                                                                      color: Colors
-                                                                          .white,
-                                                                      size:
-                                                                          20.sp,
-                                                                    )),
+                                                                  favourite();
+                                                                },
+                                                                child: homemodal
+                                                                            ?.suppliers?[
+                                                                                index]
+                                                                            .fav ==
+                                                                        "1"
+                                                                    ? Icon(
+                                                                        Icons
+                                                                            .favorite,
+                                                                        color: Colors
+                                                                            .white,
+                                                                        size:
+                                                                            20.sp,
+                                                                      )
+                                                                    : Icon(
+                                                                        Icons
+                                                                            .favorite_border,
+                                                                        color: Colors
+                                                                            .white,
+                                                                        size:
+                                                                            20.sp,
+                                                                      )),
+                                                          ),
                                                         ))
                                                   ],
                                                 ),
@@ -818,7 +823,6 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
         borderRadius: BorderRadius.circular(65),
       ),
       child: TextField(
-
         controller: _search,
         onChanged: (value) {
           if (value.isNotEmpty) {
@@ -828,8 +832,10 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
             homeap();
           }
         },
-        style:
-            TextStyle(color: Colors.black, fontSize: isPhone?10.sp:15.sp, fontFamily: 'get'),
+        style: TextStyle(
+            color: Colors.black,
+            fontSize: isPhone ? 10.sp : 15.sp,
+            fontFamily: 'get'),
         decoration: InputDecoration(
           prefixIcon: Icon(
             Icons.search,
@@ -979,7 +985,10 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                     onPressed: () {
                       Get.back();
                     },
-                    icon: Icon(CupertinoIcons.clear_circled_solid,size:15.sp,)))
+                    icon: Icon(
+                      CupertinoIcons.clear_circled_solid,
+                      size: 15.sp,
+                    )))
           ],
         );
       },

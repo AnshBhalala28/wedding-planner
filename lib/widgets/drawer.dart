@@ -111,6 +111,7 @@ class _drawer1State extends State<drawer1> {
                           icon: Icon(
                             Icons.arrow_back_ios,
                             color: Colors.white,
+                            size: 15.sp,
                           ))
                     ],
                   ),

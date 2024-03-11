@@ -159,7 +159,7 @@ class _RoomManagementState extends State<RoomManagement> {
               SliverList.builder(
                   itemBuilder: (context, index) {
                     return Container(
-                      height: 16.h,
+                      // height: 16.h,
                       margin: EdgeInsets.symmetric(vertical: 0.5.h),
                       width: double.infinity,
                       decoration: BoxDecoration(

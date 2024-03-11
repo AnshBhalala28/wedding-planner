@@ -69,6 +69,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
@@ -93,7 +94,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                               scaffoldKey14.currentState?.openDrawer();
                             }),
                         // headerwid(text: ""),
-                        SizedBox(height: 1.5.h),
+                        SizedBox(height: isPhone?1.5.h:4.h),
                         Row(
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
                           children: [
@@ -149,7 +150,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                             // ),
                           ],
                         ),
-                        SizedBox(height: 2.h),
+                        SizedBox(height: isPhone?2.h:2.h),
                       ],
                     ),
                     SizedBox(
@@ -446,6 +447,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
   }
 
   pedingmeetingap() {
+
     checkInternet().then((internet) async {
       if (internet) {
         taskprovider().pedingmeetingapi(date1[sel1!]).then((response) async {
@@ -472,6 +474,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
   }
 
   addmeetingdialog() {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     showDialog(
       context: context,
       builder: (BuildContext context) {
@@ -869,6 +872,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
   }
 
   addmeetttttingdialog() {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     showModalBottomSheet(
       backgroundColor: Colors.grey.shade100,
       shape: RoundedRectangleBorder(
@@ -891,9 +895,9 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                             vertical: 2.h, horizontal: 3.w),
                         child: SingleChildScrollView(
                           child: Column(
-                            // mainAxisAlignment: MainAxisAlignment.start,
+                            mainAxisAlignment: MainAxisAlignment.start,
                             crossAxisAlignment: CrossAxisAlignment.start,
-                            // mainAxisSize: MainAxisSize.min,
+                            mainAxisSize: MainAxisSize.min,
                             children: [
                               Center(
                                 child: Text(
@@ -913,7 +917,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                 children: [
                                   Icon(
                                     Icons.edit,
-                                    color: Colors.blue,
+                                    color: Colors.blue, size: 15.sp,
                                   ),
                                   SizedBox(width: 2.w),
                                   Text(
@@ -955,7 +959,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                     children: [
                                       Icon(
                                         Icons.description,
-                                        color: Colors.blue,
+                                        color: Colors.blue, size: 15.sp,
                                       ),
                                       SizedBox(width: 2.w),
                                       Text(
@@ -994,7 +998,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                 children: [
                                   Icon(
                                     Icons.calendar_month,
-                                    color: Colors.blue,
+                                    color: Colors.blue, size: 15.sp,
                                   ),
                                   SizedBox(width: 2.w),
                                   Text(
@@ -1031,6 +1035,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                   Icon(
                                     Icons.info,
                                     color: Colors.blue,
+                                    size: 15.sp,
                                   ),
                                   SizedBox(width: 2.w),
                                   Text(
@@ -1066,12 +1071,12 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                         ))),
                 Positioned(
                     top: 1.1.h,
-                    right: 0,
+                    right: isPhone?0:2.w,
                     child: IconButton(
                         onPressed: () {
                           Get.back();
                         },
-                        icon: Icon(CupertinoIcons.clear_circled_solid)))
+                        icon: Icon(CupertinoIcons.clear_circled_solid,size: 15.sp,)))
               ],
             );
           },
@@ -1112,4 +1117,6 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
       }
     });
   }
+
+
 }

@@ -28,6 +28,7 @@ import 'package:wedding_planner/widgets/webview.dart';
 import '../Modal/UserProfileModal.dart';
 
 class Msg2 extends StatefulWidget {
+
   String? img;
   String? name;
   String? id;
@@ -86,67 +87,73 @@ class _Msg2State extends State<Msg2> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
-        appBar: AppBar(
-          backgroundColor: Colors.white,
-          leadingWidth: 300.w,
-          leading: Row(
-            mainAxisAlignment: MainAxisAlignment.center,
-            crossAxisAlignment: CrossAxisAlignment.center,
-            children: [
-              Row(
-                mainAxisAlignment: MainAxisAlignment.center,
-                crossAxisAlignment: CrossAxisAlignment.center,
-                children: [
-                  IconButton(
-                      onPressed: () {
-                        Get.back();
-                      },
-                      icon: Icon(
-                        Icons.arrow_back_ios_new_rounded,
-                        color: Colors.blue,
-                      )),
-                  Container(
-                    margin: EdgeInsets.symmetric(horizontal: 1.w),
-                    height: 11.w,
-                    width: 11.w,
-                    child: ClipRRect(
-                      borderRadius: BorderRadius.circular(90),
-                      child: CachedNetworkImage(
-                        fit: BoxFit.cover,
-                        imageUrl: widget.img.toString(),
-                        progressIndicatorBuilder: (context, url, progress) =>
-                            Center(child: CircularProgressIndicator()),
-                        errorWidget: (context, url, error) => Image.asset(
-                          'assets/user.png',
-                          color: Colors.black,
+        appBar: PreferredSize(
+    preferredSize: Size.fromHeight(7.h),
+          child: AppBar(
+            backgroundColor: Colors.white,
+            leadingWidth: MediaQuery.of(context).size.width,
+            leading: Row(
+              children: [
+                Row(
+                  children: [
+                    IconButton(
+                        onPressed: () {
+                          Get.back();
+                        },
+                        icon: Icon(
+                          Icons.arrow_back_ios_new_rounded,
+                          color: Colors.blue,
+                          size: 15.sp,
+                        )),
+                    SizedBox(
+                      width: 2.w,
+                    ),
+                    Container(
+                      margin: EdgeInsets.symmetric(horizontal: 1.w),
+                      width: isPhone?13.w:6.w,
+                      height: isPhone?6.h:10.w,
+                      decoration: BoxDecoration(
+                        shape: BoxShape.circle,),
+                      child: ClipRRect(
+                        borderRadius: BorderRadius.circular(90),
+                        child: CachedNetworkImage(
+                          fit: BoxFit.cover,
+                          imageUrl: widget.img.toString(),
+                          progressIndicatorBuilder: (context, url, progress) =>
+                              Center(child: CircularProgressIndicator()),
+                          errorWidget: (context, url, error) => Image.asset(
+                            'assets/user.png',
+                            color: Colors.black,
+                          ),
                         ),
                       ),
                     ),
-                  ),
-                ],
-              ),
-              SizedBox(
-                width: 2.w,
-              ),
-              SizedBox(
-                width: 53.w,
-                child: Text(
-                  widget.name == "" || widget.name == null
-                      ? "N/A"
-                      : widget.name ?? '',
-                  style: TextStyle(
-                      fontSize: 16.sp,
-                      fontWeight: FontWeight.bold,
-                      letterSpacing: 1,
-                      fontFamily: 'sofi',
-                      color: Colors.black),
+                  ],
                 ),
-              ),
-              IconButton(onPressed: () {}, icon: Icon(null))
-            ],
+                SizedBox(
+                  width: 2.w,
+                ),
+                SizedBox(
+                  width: 53.w,
+                  child: Text(
+                    widget.name == "" || widget.name == null
+                        ? "N/A"
+                        : widget.name ?? '',
+                    style: TextStyle(
+                        fontSize: 15.sp,
+                        fontWeight: FontWeight.bold,
+                        letterSpacing: 1,
+                        fontFamily: 'sofi',
+                        color: Colors.black),
+                  ),
+                ),
+                IconButton(onPressed: () {}, icon: Icon(null))
+              ],
+            ),
           ),
         ),
         body: isLoading
@@ -806,8 +813,11 @@ class _Msg2State extends State<Msg2> {
                                         fontFamily: "Poppins"),
                                   ))),
                       Positioned(
-                        top: 79.h,
-                        child: Row(children: [
+                        top: isPhone?79.h:78.h,
+                        child: Row(
+                          mainAxisAlignment: MainAxisAlignment.start,
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
                           IconButton(
                               onPressed: () {
                                 selectoption();
@@ -817,11 +827,12 @@ class _Msg2State extends State<Msg2> {
                                 size: 20.sp,
                                 color: Colors.blue,
                               )),
+                          SizedBox(width: 3.w,),
                           Container(
                             decoration: BoxDecoration(
                                 color: Colors.white,
                                 borderRadius: BorderRadius.circular(25)),
-                            width: 68.w,
+                            width: isPhone?68.w:71.w,
                             child: TextField(
                               controller: _msg,
                               style: TextStyle(
@@ -870,7 +881,10 @@ class _Msg2State extends State<Msg2> {
                                     Icons.send,
                                     size: 18.sp,
                                     color: Colors.white,
-                                  ))))
+                                  )
+                                  )
+                              )
+                          )
                         ]),
                       ),
                     ],

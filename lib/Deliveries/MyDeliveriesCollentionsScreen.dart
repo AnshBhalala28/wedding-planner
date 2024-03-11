@@ -87,6 +87,7 @@ class _MyDeliveriesCollentionsState extends State<MyDeliveriesCollentions> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return commanScreen(
       isLoading: isLoad,
       scaffold: Scaffold(
@@ -105,7 +106,7 @@ class _MyDeliveriesCollentionsState extends State<MyDeliveriesCollentions> {
                           scaffoldKey24.currentState?.openDrawer();
                         }),
                     SizedBox(
-                      height: 1.h,
+                      height: isPhone?1.h:3.h,
                     ),
                     Container(
                       height: 86.h,

@@ -70,6 +70,7 @@ class _EditProfile2State extends State<EditProfile2> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return Scaffold(
         resizeToAvoidBottomInset: false,
         // drawer: drawer1(),
@@ -92,8 +93,10 @@ class _EditProfile2State extends State<EditProfile2> {
               child: Container(
                 decoration: BoxDecoration(
                     image: DecorationImage(
-                  image: AssetImage(
+                  image:  isPhone?AssetImage(
                     'assets/profile.png',
+                  ):AssetImage(
+                    'assets/bgch.png',
                   ),
                   fit: BoxFit.cover,
                 )),
@@ -138,20 +141,20 @@ class _EditProfile2State extends State<EditProfile2> {
                         top: 12.5.h,
                         left: 32.8.w,
                         child: Container(
-                          height: 15.h,
-                          width: 31.5.w,
+                          height: 30.w,
+                          width: 30.w,
                           decoration: BoxDecoration(
                             border: Border.all(color: Colors.white, width: 4),
-                            borderRadius: BorderRadius.circular(90),
+                            borderRadius: BorderRadius.circular(9000),
                           ),
                           child: Container(
                             height: 14.5.h,
                             width: 31.w,
                             decoration: BoxDecoration(
-                              borderRadius: BorderRadius.circular(90),
+                              borderRadius: BorderRadius.circular(9000),
                             ),
                             child: ClipRRect(
-                              borderRadius: BorderRadius.circular(90),
+                              borderRadius: BorderRadius.circular(9000),
                               child: _pickedFile != null
                                   ? Image.file(
                                       _pickedFile!,
@@ -176,8 +179,8 @@ class _EditProfile2State extends State<EditProfile2> {
                         ),
                       ),
                       Positioned(
-                          top: 18.8.h,
-                          left: 55.5.w,
+                          top: isPhone?19.5.h:25.5.h,
+                          left: isPhone?52.w:53.5.w,
                           child: Container(
                             height: 11.h,
                             width: 11.w,
@@ -202,7 +205,7 @@ class _EditProfile2State extends State<EditProfile2> {
                             ),
                           )),
                       Positioned(
-                        top: 30.h,
+                        top: 33 .h,
                         child: Form(
                           key: _formKey,
                           child: SingleChildScrollView(
@@ -217,6 +220,9 @@ class _EditProfile2State extends State<EditProfile2> {
                                       crossAxisAlignment:
                                           CrossAxisAlignment.start,
                                       children: [
+                                        SizedBox(
+                                          height: isPhone?0.h:6.h,
+                                        ),
                                         Row(
                                           children: [
                                             Column(
@@ -237,6 +243,9 @@ class _EditProfile2State extends State<EditProfile2> {
                                                 SizedBox(
                                                   width: 45.w,
                                                   child: TextFormField(
+                                                    style: TextStyle(
+                                                      fontSize: isPhone?10.sp:15.sp,
+                                                    ),
                                                     controller: _gname,
                                                     decoration: InputDecoration(
                                                       hintText: 'First Name',
@@ -317,6 +326,9 @@ class _EditProfile2State extends State<EditProfile2> {
                                                 SizedBox(
                                                   width: 45.w,
                                                   child: TextFormField(
+                                                    style: TextStyle(
+                                                      fontSize: isPhone?10.sp:15.sp,
+                                                    ),
                                                     controller: _bname,
                                                     decoration: InputDecoration(
                                                       hintText: 'Bride Name',
@@ -399,6 +411,9 @@ class _EditProfile2State extends State<EditProfile2> {
                                             SizedBox(
                                               width: 95.w,
                                               child: TextFormField(
+                                                style: TextStyle(
+                                                  fontSize: isPhone?10.sp:15.sp,
+                                                ),
                                                 controller: _phone,
                                                 keyboardType:
                                                     TextInputType.number,
@@ -538,6 +553,9 @@ class _EditProfile2State extends State<EditProfile2> {
                                             SizedBox(
                                               width: 95.w,
                                               child: TextFormField(
+                                                style: TextStyle(
+                                                  fontSize: isPhone?10.sp:15.sp,
+                                                ),
                                                 controller: _address,
                                                 decoration: InputDecoration(
                                                   hintText: 'Address',
@@ -659,6 +677,8 @@ class _EditProfile2State extends State<EditProfile2> {
     );
   }
 
+
+
   updateprofileap() {
     if (_formKey.currentState!.validate()) {
       final Map<String, String> data = {};
@@ -696,4 +716,7 @@ class _EditProfile2State extends State<EditProfile2> {
       });
     }
   }
+
+
+
 }

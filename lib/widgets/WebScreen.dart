@@ -31,11 +31,13 @@ class _WebviewscreenState extends State<Webviewscreen> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return Scaffold(
         body: Column(
       children: [
-        SizedBox(height: 5.h),
+        SizedBox(height: isPhone?5.h:6.h,),
         header(text: widget.title ?? '', callback1: () {}),
+        SizedBox(height: isPhone?0.h:3.h,),
         Container(
           height: 80.h,
           child: InAppWebView(

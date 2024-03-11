@@ -26,6 +26,7 @@ class _ForgotPasswordState extends State<ForgotPassword> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return Scaffold(
       backgroundColor: Colors.grey.shade100,
       body: SingleChildScrollView(
@@ -99,6 +100,9 @@ class _ForgotPasswordState extends State<ForgotPassword> {
                       SizedBox(
                         width: 90.w,
                         child: TextFormField(
+                          style: TextStyle(
+                            fontSize: isPhone?10.sp:15.sp,
+                          ),
                           controller: _email,
                           decoration: InputDecoration(
                             hintText: 'Enter Email Address',
@@ -201,4 +205,5 @@ class _ForgotPasswordState extends State<ForgotPassword> {
       });
     }
   }
+
 }

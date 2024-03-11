@@ -31,6 +31,7 @@ class _ChangePasswordState extends State<ChangePassword> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return Scaffold(
       key: scaffoldKey1,
       extendBody: true,
@@ -83,6 +84,9 @@ class _ChangePasswordState extends State<ChangePassword> {
                       SizedBox(
                         width: 90.w,
                         child: TextFormField(
+                          style: TextStyle(
+                            fontSize: isPhone?10.sp:15.sp,
+                          ),
                           obscureText: _obscurePassword,
                           controller: _oldpass,
                           decoration: InputDecoration(
@@ -114,7 +118,7 @@ class _ChangePasswordState extends State<ChangePassword> {
                               icon: Icon(
                                   _obscurePassword
                                       ? Icons.visibility_outlined
-                                      : Icons.visibility_off_outlined,
+                                      : Icons.visibility_off_outlined,size: 15.sp,
                                   color: Colors.grey),
                               onPressed: () {
                                 setState(() {
@@ -144,6 +148,9 @@ class _ChangePasswordState extends State<ChangePassword> {
                       SizedBox(
                         width: 90.w,
                         child: TextFormField(
+                          style: TextStyle(
+                            fontSize: isPhone?10.sp:15.sp,
+                          ),
                           obscureText: _obscurePassword1,
                           controller: _newpass,
                           decoration: InputDecoration(
@@ -175,7 +182,7 @@ class _ChangePasswordState extends State<ChangePassword> {
                               icon: Icon(
                                   _obscurePassword1
                                       ? Icons.visibility_outlined
-                                      : Icons.visibility_off_outlined,
+                                      : Icons.visibility_off_outlined,size: 15.sp,
                                   color: Colors.grey),
                               onPressed: () {
                                 setState(() {
@@ -205,6 +212,9 @@ class _ChangePasswordState extends State<ChangePassword> {
                       SizedBox(
                         width: 90.w,
                         child: TextFormField(
+                          style: TextStyle(
+                            fontSize: isPhone?10.sp:15.sp,
+                          ),
                           obscureText: _obscurePassword2,
                           controller: _confpass,
                           decoration: InputDecoration(
@@ -236,7 +246,7 @@ class _ChangePasswordState extends State<ChangePassword> {
                               icon: Icon(
                                   _obscurePassword2
                                       ? Icons.visibility_outlined
-                                      : Icons.visibility_off_outlined,
+                                      : Icons.visibility_off_outlined,size: 15.sp,
                                   color: Colors.grey),
                               onPressed: () {
                                 setState(() {

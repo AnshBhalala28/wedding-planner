@@ -53,6 +53,7 @@ class _MyDeliveriesCollentionsViewScreenState
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return commanScreen(
       isLoading: isLoad,
       scaffold: Scaffold(
@@ -77,7 +78,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                 callback1: () {
                                   scaffoldKey27.currentState?.openDrawer();
                                 }),
-                            SizedBox(height: 1.h),
+                            SizedBox(height: isPhone?1.h:3.h),
                             Padding(
                               padding: EdgeInsets.symmetric(horizontal: 2.w),
                               child: Column(

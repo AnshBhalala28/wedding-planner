@@ -57,8 +57,10 @@ class _bottomnavbarState extends State<bottomnavbar> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     // _controller = NotchBottomBarController(index: widget.selit!);
     return ConvexAppBar(
+      height: isPhone?0.h:10.h,
       backgroundColor: Colors.white,
       elevation: 0.09,
       initialActiveIndex: widget.selit,
@@ -67,64 +69,48 @@ class _bottomnavbarState extends State<bottomnavbar> {
       items: [
         TabItem(
           fontFamily: 'sofi',
-          icon: Icon(
+          icon:Icon(
             CupertinoIcons.bell_fill,
-            size: 20.sp, color: Colors.blue, // Customize icon size
+            size: isPhone ? 20.sp : 25.sp, // Adjust icon size for iPad
+            color: Colors.blue,
           ),
           activeIcon: Icon(
             CupertinoIcons.bell_fill,
-            size: 20.sp, color: Colors.white, // Customize icon size
+            size: isPhone ? 20.sp : 25.sp, // Adjust icon size for iPad
+            color: Colors.white,
           ),
-          title: 'Notifications',
+          title: isPhone?'Notifications':"",
         ),
         TabItem(
-            fontFamily: 'sofi',
-            icon: Icon(
-              CupertinoIcons.house_fill,
-              size: 20.sp, color: Colors.blue, // Customize icon size
-            ),
-            activeIcon: Icon(
-              CupertinoIcons.house_fill,
-              size: 20.sp, color: Colors.white, // Customize icon size
-            ),
-            title: 'Home'),
+          fontFamily: 'sofi',
+          icon:Icon(
+            CupertinoIcons.house_fill,
+            size: isPhone ? 20.sp : 25.sp, // Adjust icon size for iPad
+            color: Colors.blue,
+          ),
+          activeIcon:Icon(
+            CupertinoIcons.house_fill,
+            size: isPhone ? 20.sp : 25.sp, // Adjust icon size for iPad
+            color: Colors.white,
+          ),
+          title: isPhone?'Home':"",
+        ),
         TabItem(
-            fontFamily: 'sofi',
-            icon: Icon(
-              CupertinoIcons.chat_bubble_text_fill,
-              size: 21.sp, color: Colors.blue, // Customize icon size
-            ),
-            activeIcon: Icon(
-              CupertinoIcons.chat_bubble_text_fill,
-              size: 21.sp, color: Colors.white, // Customize icon size
-            ),
-            title: 'Message'),
+          fontFamily: 'sofi',
+          icon: Icon(
+            CupertinoIcons.chat_bubble_text_fill,
+            size: isPhone ? 21.sp : 25.sp, // Adjust icon size for iPad
+            color: Colors.blue,
+          ),
+          activeIcon: Icon(
+            CupertinoIcons.chat_bubble_text_fill,
+            size: isPhone ? 21.sp : 25.sp, // Adjust icon size for iPad
+            color: Colors.white,
+          ),
+          title: isPhone?'Message':"",
+        ),
       ],
       onTap: _onItemTapped,
-      // onTap:(index) {
-      //
-      //       index == 0
-      //           ?
-      //           Get.offAll(
-      //         NotificationScreen(
-      //
-      //         ),
-      //       )
-      //           : index == 1
-      //           ?
-      //         Get.offAll(
-      //         YellowHomeScreen(
-      //           sele: 1,
-      //         ),
-      //       )
-      //           :
-      //
-      //           Get.offAll(
-      //         ChatlistPage(sele: 2),
-      //       );
-      //
-      //
-      // },
     );
     //   AnimatedNotchBottomBar(
     //   notchBottomBarController: _controller!,
@@ -256,4 +242,6 @@ class _bottomnavbarState extends State<bottomnavbar> {
       }
     });
   }
+
+
 }

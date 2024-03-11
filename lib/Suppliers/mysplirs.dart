@@ -63,6 +63,7 @@ class _MySupsState extends State<MySups> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
@@ -86,9 +87,10 @@ class _MySupsState extends State<MySups> {
                             scaffoldKey25.currentState?.openDrawer();
                           }),
                       // headerwid(text: "All Suppliers"),
-                      SizedBox(height: 1.h),
+                      SizedBox(height: isPhone?1.h:3.h),
                       Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                        crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           InkWell(
                             onTap: () {
@@ -178,7 +180,7 @@ class _MySupsState extends State<MySups> {
                                                           child: Icon(
                                                               Icons.close,
                                                               color:
-                                                                  Colors.blue),
+                                                                  Colors.blue,size: 15.sp,),
                                                         ),
                                                       ],
                                                     ),

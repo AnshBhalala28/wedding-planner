@@ -139,6 +139,7 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
@@ -161,7 +162,11 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                           callback1: () {
                             scaffoldKey23.currentState?.openDrawer();
                           }),
+                      SizedBox(
+                        height: isPhone?0.h:3.h,
+                      ),
                       Row(
+                        crossAxisAlignment: CrossAxisAlignment.start,
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
                           InkWell(
@@ -662,8 +667,8 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                                                 Container(
                                                   margin: EdgeInsets.symmetric(
                                                       horizontal: 1.w),
-                                                  height: 22.w,
-                                                  width: 22.w,
+                                                  height: isPhone?22.w:18.w,
+                                                  width:isPhone?22.w:18.w,
                                                   child: ClipRRect(
                                                     borderRadius:
                                                         BorderRadius.circular(

@@ -25,19 +25,21 @@ class _ItenraryDetailsState extends State<ItenraryDetails> {
     return Scaffold(
       body: SingleChildScrollView(
         child: Column(
+
           children: [
             SizedBox(
               height: 5.h,
             ),
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 IconButton(
                     onPressed: () {
                       Get.back();
                     },
                     icon: Icon(Icons.arrow_back_ios_new_rounded,
-                        color: Colors.blue, size: 23.sp)),
+                        color: Colors.blue, size: 15.sp)),
                 Text(
                   'Itinerary View',
                   style: TextStyle(
@@ -48,6 +50,7 @@ class _ItenraryDetailsState extends State<ItenraryDetails> {
                     fontWeight: FontWeight.bold,
                   ),
                 ),
+
                 Row(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -58,7 +61,7 @@ class _ItenraryDetailsState extends State<ItenraryDetails> {
               ],
             ),
             SizedBox(
-              height: 1.h,
+             height: 2.h,
             ),
             SizedBox(
               height: 85.h,

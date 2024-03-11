@@ -20,21 +20,23 @@ class _ExampleItineraryState extends State<ExampleItinerary> {
       backgroundColor: Colors.grey.shade100,
       key: scaffoldKey165,
       drawer: drawer1(),
-      body: Padding(
-        padding: EdgeInsets.symmetric(horizontal: 2.w),
-        child: Column(
-          children: [
-            SizedBox(
-              height: 5.h,
-            ),
-            header(
-                text: "Example Itinerary",
-                callback1: () {
-                  scaffoldKey165.currentState?.openDrawer();
-                }),
-            SizedBox(height: 6.h),
-            Image.asset('assets/egItinerar.jpg'),
-          ],
+      body: SingleChildScrollView(
+        child: Padding(
+          padding: EdgeInsets.symmetric(horizontal: 2.w),
+          child: Column(
+            children: [
+              SizedBox(
+                height: 5.h,
+              ),
+              header(
+                  text: "Example Itinerary",
+                  callback1: () {
+                    scaffoldKey165.currentState?.openDrawer();
+                  }),
+              SizedBox(height: 6.h),
+              Image.asset('assets/egItinerar.jpg'),
+            ],
+          ),
         ),
       ),
     );

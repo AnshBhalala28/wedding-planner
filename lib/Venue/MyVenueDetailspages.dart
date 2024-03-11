@@ -50,6 +50,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
@@ -74,7 +75,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                 callback1: () {
                                   scaffoldKey27.currentState?.openDrawer();
                                 }),
-                            SizedBox(height: 1.h),
+                            SizedBox(height: isPhone?1.h:3.h),
                             Padding(
                               padding: EdgeInsets.symmetric(horizontal: 2.w),
                               child: Column(

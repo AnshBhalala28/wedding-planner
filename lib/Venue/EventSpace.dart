@@ -63,6 +63,7 @@ class _EventSpaceState extends State<EventSpace> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
@@ -87,7 +88,7 @@ class _EventSpaceState extends State<EventSpace> {
                                 callback1: () {
                                   scaffoldKey27.currentState?.openDrawer();
                                 }),
-                            SizedBox(height: 1.h),
+                            SizedBox(height: isPhone?1.h:3.h),
                             Padding(
                               padding: EdgeInsets.symmetric(horizontal: 2.w),
                               child: Column(
@@ -533,7 +534,7 @@ class _EventSpaceState extends State<EventSpace> {
                               Container(
                                 margin: EdgeInsets.symmetric(vertical: 1.h),
                                 padding: EdgeInsets.all(2.w),
-                                height: 13.h,
+                                height: isPhone?13.h:19.h,
                                 width: 90.w,
                                 decoration: BoxDecoration(
                                     borderRadius: BorderRadius.circular(25),

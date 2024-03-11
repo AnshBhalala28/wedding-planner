@@ -41,6 +41,7 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
@@ -65,6 +66,9 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                       : Row(
                           mainAxisAlignment: MainAxisAlignment.end,
                           children: [
+                            SizedBox(
+                              height: isPhone?0.h:7.h,
+                            ),
                             InkWell(
                                 onTap: () {
                                   buildErrorDialog2(context, '',
@@ -77,6 +81,7 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                                 child: Icon(
                                   CupertinoIcons.trash,
                                   color: Colors.red,
+                                  size: 15.sp,
                                 )),
                             SizedBox(width: 3.w),
                           ],
@@ -217,6 +222,7 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
   }
 
   addcheklistdialog() {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     showDialog(
       context: context,
       builder: (BuildContext context) {
@@ -310,12 +316,12 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                         ),
                       ))),
               Positioned(
-                  right: 0,
+                  right:isPhone?0:2.w,
                   child: IconButton(
                       onPressed: () {
                         Get.back();
                       },
-                      icon: Icon(CupertinoIcons.clear_circled_solid)))
+                      icon: Icon(CupertinoIcons.clear_circled_solid,size: 15.sp,)))
             ],
           ),
         );

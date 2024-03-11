@@ -13,14 +13,15 @@ Widget header({
 
     children: [
       Row(
-        mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        crossAxisAlignment: CrossAxisAlignment.center,
         children: [
           IconButton(
               onPressed: () {
                 Get.back();
               },
               icon: Icon(Icons.arrow_back_ios_new_rounded,
-                  color: Colors.blue, size: 23.sp,
+                  color: Colors.blue, size: 18.sp,
               )),
           Text(
             text,
@@ -34,7 +35,7 @@ Widget header({
           ),
 
           Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
+            crossAxisAlignment: CrossAxisAlignment.center,
             mainAxisAlignment: MainAxisAlignment.start,
             children: [
               Stack(
@@ -44,7 +45,7 @@ Widget header({
                     icon: Icon(
                       Icons.notifications_none_rounded,
                       color: Colors.blue,
-                      size: 21.sp,
+                      size: 18.sp,
                     ),
                     onOpened: () {},
                     // onSelected: (value) {
@@ -207,7 +208,7 @@ Widget header({
                   icon: Icon(
                     Icons.menu_rounded,
                     color: Colors.blue,
-                    size: 23.sp,
+                    size: 18.sp,
                   )),
             ],
           ),

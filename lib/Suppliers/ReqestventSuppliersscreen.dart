@@ -50,6 +50,7 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
@@ -72,7 +73,7 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
                           callback1: () {
                             scaffoldKey23.currentState?.openDrawer();
                           }),
-                      SizedBox(height: 1.h),
+                      SizedBox(height: isPhone?1.h:3.h),
                       Row(
                         mainAxisAlignment: MainAxisAlignment.end,
                         children: [
@@ -150,7 +151,6 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
                                             color: Colors.black26,
                                             // Color of the shadow
                                             offset: Offset(0.2, 0.5),
-
                                             blurRadius:
                                                 2, // Spread of the shadow
                                             // How much the shadow extends
@@ -170,8 +170,8 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
                                             Container(
                                               margin: EdgeInsets.symmetric(
                                                   horizontal: 1.w),
-                                              height: 22.w,
-                                              width: 22.w,
+                                              height: isPhone?22.w:18.w,
+                                              width:  isPhone?22.w:18.w,
                                               child: ClipRRect(
                                                 borderRadius:
                                                     BorderRadius.circular(90),

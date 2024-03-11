@@ -503,6 +503,7 @@ class _ViewBudgetState extends State<ViewBudget> {
   }
 
   setbudget() {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     showDialog(
       context: context,
       builder: (BuildContext context) {
@@ -546,6 +547,9 @@ class _ViewBudgetState extends State<ViewBudget> {
                 Form(
                   key: _formKey,
                   child: TextFormField(
+                    style: TextStyle(
+                      fontSize: isPhone?10.sp:15.sp,
+                    ),
                     controller: _budget,
                     decoration: InputDecoration(
                       hintText: 'Enter total budget',

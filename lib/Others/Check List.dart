@@ -1277,7 +1277,7 @@ class _Check_listState extends State<Check_list> {
     }
   }
 
-  addcheklistdialog() {
+  addcheklistdialog() {    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     showDialog(
       context: context,
       builder: (BuildContext context) {
@@ -1333,6 +1333,7 @@ class _Check_listState extends State<Check_list> {
                               // ),
                               // SizedBox(height: 1.h),
                               TextFormField(
+
                                 controller: _title,
                                 onChanged: (value) {},
                                 validator: (value) {
@@ -1343,10 +1344,10 @@ class _Check_listState extends State<Check_list> {
                                 },
                                 style: TextStyle(
                                     color: Colors.black.withOpacity(0.67),
-                                    fontFamily: 'Meta1'),
+                                    fontFamily: 'Meta1',fontSize: isPhone?10.sp:15.sp,),
                                 decoration: InputDecoration(
                                   prefixIcon:
-                                      Icon(Icons.note_add, color: Colors.blue),
+                                      Icon(Icons.note_add, color: Colors.blue,size: 15.sp,),
                                   border: InputBorder.none,
                                   fillColor: Colors.white,
                                   filled: true,
@@ -1387,6 +1388,7 @@ class _Check_listState extends State<Check_list> {
                                   // ),
                                   SizedBox(height: 1.h),
                                   TextFormField(
+
                                     maxLines: 4,
                                     controller: _desc,
                                     onChanged: (value) {},
@@ -1398,11 +1400,11 @@ class _Check_listState extends State<Check_list> {
                                     },
                                     style: TextStyle(
                                         color: Colors.black.withOpacity(0.67),
-                                        fontFamily: 'Meta1'),
+                                        fontFamily: 'Meta1', fontSize: isPhone?10.sp:15.sp,),
                                     decoration: InputDecoration(
                                       prefixIcon: Icon(
                                         Icons.description,
-                                        color: Colors.blue,
+                                        color: Colors.blue,size: 15.sp,
                                       ),
                                       border: InputBorder.none,
                                       fillColor: Colors.white,
@@ -1512,10 +1514,10 @@ class _Check_listState extends State<Check_list> {
                                 },
                                 style: TextStyle(
                                     color: Colors.black.withOpacity(0.67),
-                                    fontFamily: 'Meta1'),
+                                    fontFamily: 'Meta1', fontSize: isPhone?10.sp:15.sp,),
                                 decoration: InputDecoration(
-                                  prefixIcon: Icon(Icons.calendar_month,
-                                      color: Colors.blue),
+                                  prefixIcon: Icon(Icons.calendar_month,size: 15.sp,
+                                      color: Colors.blue,),
                                   border: InputBorder.none,
                                   fillColor: Colors.white,
                                   filled: true,
@@ -1615,12 +1617,12 @@ class _Check_listState extends State<Check_list> {
                         ),
                       ))),
               Positioned(
-                  right: 0,
+                  right: isPhone?0:1.w,
                   child: IconButton(
                       onPressed: () {
                         Get.back();
                       },
-                      icon: Icon(CupertinoIcons.clear_circled_solid)))
+                      icon: Icon(CupertinoIcons.clear_circled_solid,size: 15.sp,)))
             ],
           ),
         );
@@ -1674,6 +1676,7 @@ class _Check_listState extends State<Check_list> {
                                 Icon(
                                   Icons.edit,
                                   color: Colors.blue,
+                                  size: 15.sp,
                                 ),
                                 SizedBox(width: 2.w),
                                 Text(
@@ -1724,7 +1727,7 @@ class _Check_listState extends State<Check_list> {
                                   children: [
                                     Icon(
                                       Icons.description,
-                                      color: Colors.blue,
+                                      color: Colors.blue,  size: 15.sp,
                                     ),
                                     SizedBox(width: 2.w),
                                     Text(
@@ -1774,6 +1777,7 @@ class _Check_listState extends State<Check_list> {
                                 Icon(
                                   Icons.calendar_month,
                                   color: Colors.blue,
+                                  size: 15.sp,
                                 ),
                                 SizedBox(width: 2.w),
                                 Text(
@@ -1883,7 +1887,7 @@ class _Check_listState extends State<Check_list> {
                     onPressed: () {
                       Get.back();
                     },
-                    icon: Icon(CupertinoIcons.clear_circled_solid)))
+                    icon: Icon(CupertinoIcons.clear_circled_solid, size: 15.sp,)))
           ],
         );
       },

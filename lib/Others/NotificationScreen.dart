@@ -42,6 +42,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
@@ -70,7 +71,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
                               icon: Icon(
                                 Icons.arrow_back_ios_new_rounded,
                                 color: Colors.blue,
-                                size: 23.sp,
+                                size: 18.sp,
                               )),
                           Text(
                             "",
@@ -88,12 +89,12 @@ class _NotificationScreenState extends State<NotificationScreen> {
                               icon: Icon(
                                 Icons.menu_rounded,
                                 color: Colors.blue,
-                                size: 23.sp,
+                                size: 18.sp,
                               ))
                         ],
                       ),
                       SizedBox(
-                        height: 1.h,
+                        height: isPhone?1.h:3.h,
                       ),
                       Padding(
                         padding: EdgeInsets.symmetric(horizontal: 2.w),
@@ -102,7 +103,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
                           children: [
                             Text(
                               "Notifications",
-                              style: TextStyle(
+                                style: TextStyle(
                                 fontSize: 27.sp,
                                 fontFamily: 'sofi',
                                 color: Colors.blue,
@@ -112,15 +113,15 @@ class _NotificationScreenState extends State<NotificationScreen> {
                             ),
                             Container(
                               margin: EdgeInsets.symmetric(horizontal: 0.5.w),
-                              height: 8.h,
+                              height: isPhone?8.h:16.w,
                               padding: EdgeInsets.all(0.7.w),
-                              width: 17.w,
-                              decoration: BoxDecoration(
-                                  borderRadius: BorderRadius.circular(90),
+                              width: isPhone?17.w:16.w,
+                              decoration:BoxDecoration(
+                                  borderRadius: BorderRadius.circular(9000),
                                   border:
                                       Border.all(color: Colors.blue, width: 3)),
                               child: ClipRRect(
-                                borderRadius: BorderRadius.circular(90),
+                                borderRadius: BorderRadius.circular(9000),
                                 child: CachedNetworkImage(
                                   fit: BoxFit.cover,
                                   imageUrl:
@@ -128,7 +129,8 @@ class _NotificationScreenState extends State<NotificationScreen> {
                                           "",
                                   progressIndicatorBuilder:
                                       (context, url, progress) => Center(
-                                          child: CircularProgressIndicator()),
+                                          child: CircularProgressIndicator()
+                                      ),
                                   errorWidget: (context, url, error) =>
                                       Image.asset(
                                     'assets/user.png',
@@ -397,4 +399,5 @@ class _NotificationScreenState extends State<NotificationScreen> {
       }
     });
   }
+
 }

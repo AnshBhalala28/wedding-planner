@@ -59,6 +59,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return Scaffold(
       backgroundColor: Colors.grey.shade100,
       key: scaffoldKey28,
@@ -136,7 +137,8 @@ class _RequestSupplierState extends State<RequestSupplier> {
                                 style: TextStyle(
                                     color: Colors.black87,
                                     fontFamily: 'task',
-                                    fontSize: 14.sp),
+                                    fontSize: 14.sp,
+                                ),
                               ),
                               value: location.categoryId,
                             );
@@ -175,6 +177,9 @@ class _RequestSupplierState extends State<RequestSupplier> {
                     SizedBox(
                       width: 90.w,
                       child: TextFormField(
+                        style: TextStyle(
+                          fontSize: isPhone?10.sp:15.sp,
+                        ),
                         controller: _name,
                         decoration: InputDecoration(
                           hintText: 'Enter Company Name',
@@ -243,7 +248,9 @@ class _RequestSupplierState extends State<RequestSupplier> {
                   children: [
                     SizedBox(
                       width: 90.w,
-                      child: TextFormField(
+                      child: TextFormField(   style: TextStyle(
+                        fontSize: isPhone?10.sp:15.sp,
+                      ),
                         controller: _cname,
                         decoration: InputDecoration(
                           hintText: 'Enter Contact Name',
@@ -312,7 +319,9 @@ class _RequestSupplierState extends State<RequestSupplier> {
                   children: [
                     SizedBox(
                       width: 90.w,
-                      child: TextFormField(
+                      child: TextFormField(   style: TextStyle(
+                        fontSize: isPhone?10.sp:15.sp,
+                      ),
                         controller: _email,
                         decoration: InputDecoration(
                           hintText: 'Enter Email Address',
@@ -396,7 +405,9 @@ class _RequestSupplierState extends State<RequestSupplier> {
                   children: [
                     SizedBox(
                       width: 90.w,
-                      child: TextFormField(
+                      child: TextFormField(   style: TextStyle(
+                        fontSize: isPhone?10.sp:15.sp,
+                      ),
                         controller: _contact,
                         decoration: InputDecoration(
                           hintText: 'Enter Suppliers Contact',
@@ -465,7 +476,9 @@ class _RequestSupplierState extends State<RequestSupplier> {
                   children: [
                     SizedBox(
                       width: 90.w,
-                      child: TextFormField(
+                      child: TextFormField(   style: TextStyle(
+                        fontSize: isPhone?10.sp:15.sp,
+                      ),
                         controller: _details,
                         maxLines: 5,
                         decoration: InputDecoration(

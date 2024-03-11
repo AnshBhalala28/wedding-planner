@@ -128,7 +128,6 @@ class _BooKNowPageState extends State<BooKNowPage> {
               SizedBox(
                 height: 2.h,
               ),
-
               // Container(
               //     height: 17.h,
               //     padding: EdgeInsets.all(1.w),
@@ -220,7 +219,6 @@ class _BooKNowPageState extends State<BooKNowPage> {
               //       ],
               //     )
               // ),
-
               Card(
                 shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(15)),
@@ -417,6 +415,7 @@ class _BooKNowPageState extends State<BooKNowPage> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
+
                             "Drop-Off",
                             style: TextStyle(
                                 fontSize: 14.sp,
@@ -466,7 +465,6 @@ class _BooKNowPageState extends State<BooKNowPage> {
               SizedBox(
                 height: 5.w,
               ),
-
               SizedBox(
                 width: 94.w,
                 child: Row(

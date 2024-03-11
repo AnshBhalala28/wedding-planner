@@ -51,6 +51,7 @@ class _MyProfileState extends State<MyProfile> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
@@ -64,9 +65,11 @@ class _MyProfileState extends State<MyProfile> {
             ? Container()
             : Container(
                 decoration: BoxDecoration(
-                    image: DecorationImage(
-                  image: AssetImage(
+                    image:  DecorationImage(
+                  image:    isPhone?AssetImage(
                     'assets/profile.png',
+                  ):AssetImage(
+                    'assets/bgch.png',
                   ),
                   fit: BoxFit.cover,
                 )),
@@ -272,23 +275,23 @@ class _MyProfileState extends State<MyProfile> {
                           crossAxisAlignment: CrossAxisAlignment.center,
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
-                            SizedBox(width: 1.5.w),
+                            SizedBox(width: 0.2.w),
                             Container(
-                              height: 15.h,
-                              width: 31.5.w,
+                              height: 34.w,
+                              width: 34.w,
                               decoration: BoxDecoration(
                                 border:
                                     Border.all(color: Colors.white, width: 4),
-                                borderRadius: BorderRadius.circular(90),
+                                borderRadius: BorderRadius.circular(9000),
                               ),
                               child: Container(
                                 height: 14.5.h,
                                 width: 31.w,
                                 decoration: BoxDecoration(
-                                  borderRadius: BorderRadius.circular(90),
+                                  borderRadius: BorderRadius.circular(9000),
                                 ),
                                 child: ClipRRect(
-                                  borderRadius: BorderRadius.circular(90),
+                                  borderRadius: BorderRadius.circular(9000),
                                   child: CachedNetworkImage(
                                     fit: BoxFit.cover,
                                     imageUrl:
@@ -301,7 +304,7 @@ class _MyProfileState extends State<MyProfile> {
                                         Image.asset(
                                       'assets/user.png',
                                       fit: BoxFit.cover,
-                                      height: 14.5.h,
+                                      height: 31.w,
                                       width: 31.w,
                                     ),
                                   ),
@@ -313,6 +316,7 @@ class _MyProfileState extends State<MyProfile> {
                         Column(
                           mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                           children: [
+                            SizedBox(height: isPhone?0.h:2.h,),
                             Text(
                                 "Groom : " +
                                     ((userprofile?.userDetails?.groomName
