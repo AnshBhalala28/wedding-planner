@@ -490,101 +490,104 @@ class _ViewBookingDetailsPageState extends State<ViewBookingDetailsPage> {
                         SizedBox(
                           height: 1.h,
                         ),
+
+
                         // Row(
                         //   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         //   crossAxisAlignment: CrossAxisAlignment.center,
                         //   children: [
-                        //     // Container(
-                        //     //   width: 50.w,
-                        //     //   height: 7.5.h,
-                        //     //   decoration: BoxDecoration(
-                        //     //       borderRadius: BorderRadius.circular(12),
-                        //     //       ),
-                        //     //   child: Card(shape: RoundedRectangleBorder(
-                        //     //     borderRadius: BorderRadius.circular(
-                        //     //         12.0), // Control the border radius here
-                        //     //   ),
-                        //     //     child: Padding(
-                        //     //       padding: EdgeInsets.symmetric(horizontal: 2.w),
-                        //     //       child: Row(
-                        //     //         children: [
-                        //     //           Icon(
-                        //     //             Icons.attach_money_rounded,
-                        //     //             color: Colors.blue,
-                        //     //             size: 16.sp,
-                        //     //           ),
-                        //     //           SizedBox(
-                        //     //             width: 4.w,
-                        //     //           ),
-                        //     //           Column(crossAxisAlignment: CrossAxisAlignment.start,mainAxisAlignment: MainAxisAlignment.center,
-                        //     //             children: [
-                        //     //               Text(
-                        //     //                 "Starting Cost :",
-                        //     //                 style: TextStyle(
-                        //     //                   color: Colors.black,
-                        //     //                   fontWeight: FontWeight.w600,
-                        //     //                   fontFamily: "sofi",
-                        //     //                   fontSize: 16.sp,letterSpacing: 1
-                        //     //                 ),
-                        //     //               ),SizedBox(height: 0.5.h),
-                        //     //               Text(
-                        //     //                 "\$ 1,50,000",
-                        //     //                 style: TextStyle(
-                        //     //                     color: Colors.black.withOpacity(0.7),
-                        //     //                     fontWeight: FontWeight.w600,
-                        //     //                     fontFamily: "sofi",
-                        //     //                     fontSize: 16.sp,letterSpacing: 1
-                        //     //                 ),
-                        //     //               ),
-                        //     //             ],
-                        //     //           )
-                        //     //         ],
-                        //     //       ),
-                        //     //     ),
-                        //     //   ),
-                        //     // ),
-                        //     // InkWell(
-                        //     //   onTap: () {},
-                        //     //   child: Container(
-                        //     //     width: 45.w,
-                        //     //     height: 7.5.h,
-                        //     //     decoration: BoxDecoration(
-                        //     //       borderRadius: BorderRadius.circular(12),
-                        //     //     ),
-                        //     //     child: Card(
-                        //     //       shape: RoundedRectangleBorder(
-                        //     //         borderRadius: BorderRadius.circular(
-                        //     //             12.0), // Control the border radius here
-                        //     //       ),
-                        //     //       child: Padding(
-                        //     //         padding:
-                        //     //             EdgeInsets.symmetric(horizontal: 2.w),
-                        //     //         child: Row(
-                        //     //           children: [
-                        //     //             Icon(
-                        //     //               Icons.chat,
-                        //     //               color: Colors.blue,
-                        //     //               size: 21.sp,
-                        //     //             ),
-                        //     //             SizedBox(width: 2.w),
-                        //     //             Text(
-                        //     //               "Chat Now",
-                        //     //               style: TextStyle(
-                        //     //                   color:
-                        //     //                       Colors.black.withOpacity(0.7),
-                        //     //                   fontWeight: FontWeight.w600,
-                        //     //                   fontFamily: "sofi",
-                        //     //                   fontSize: 17.sp,
-                        //     //                   letterSpacing: 1),
-                        //     //             ),
-                        //     //           ],
-                        //     //         ),
-                        //     //       ),
-                        //     //     ),
-                        //     //   ),
-                        //     // ),
+                        //     Container(
+                        //       width: 50.w,
+                        //       height: 7.5.h,
+                        //       decoration: BoxDecoration(
+
+                        //           borderRadius: BorderRadius.circular(12),
+                        //           ),
+                        //       child: Card(shape: RoundedRectangleBorder(
+                        //         borderRadius: BorderRadius.circular(
+                        //             12.0), // Control the border radius here
+                        //       ),
+                        //         child: Padding(
+                        //           padding: EdgeInsets.symmetric(horizontal: 2.w),
+                        //           child: Row(
+                        //             children: [
+                        //               Icon(
+                        //                 Icons.attach_money_rounded,
+                        //                 color: Colors.blue,
+                        //                 size: 16.sp,
+                        //               ),
+                        //               SizedBox(
+                        //                 width: 4.w,
+                        //               ),
+                        //               Column(crossAxisAlignment: CrossAxisAlignment.start,mainAxisAlignment: MainAxisAlignment.center,
+                        //                 children: [
+                        //                   Text(
+                        //                     "Starting Cost :",
+                        //                     style: TextStyle(
+                        //                       color: Colors.black,
+                        //                       fontWeight: FontWeight.w600,
+                        //                       fontFamily: "sofi",
+                        //                       fontSize: 16.sp,letterSpacing: 1
+                        //                     ),
+                        //                   ),SizedBox(height: 0.5.h),
+                        //                   Text(
+                        //                     "\$ 1,50,000",
+                        //                     style: TextStyle(
+                        //                         color: Colors.black.withOpacity(0.7),
+                        //                         fontWeight: FontWeight.w600,
+                        //                         fontFamily: "sofi",
+                        //                         fontSize: 16.sp,letterSpacing: 1
+                        //                     ),
+                        //                   ),
+                        //                 ],
+                        //               )
+                        //             ],
+                        //           ),
+                        //         ),
+                        //       ),
+                        //     ),
+                        //     InkWell(
+                        //       onTap: () {},
+                        //       child: Container(
+                        //         width: 45.w,
+                        //         height: 7.5.h,
+                        //         decoration: BoxDecoration(
+                        //           borderRadius: BorderRadius.circular(12),
+                        //         ),
+                        //         child: Card(
+                        //           shape: RoundedRectangleBorder(
+                        //             borderRadius: BorderRadius.circular(
+                        //                 12.0), // Control the border radius here
+                        //           ),
+                        //           child: Padding(
+                        //             padding:
+                        //                 EdgeInsets.symmetric(horizontal: 2.w),
+                        //             child: Row(
+                        //               children: [
+                        //                 Icon(
+                        //                   Icons.chat,
+                        //                   color: Colors.blue,
+                        //                   size: 21.sp,
+                        //                 ),
+                        //                 SizedBox(width: 2.w),
+                        //                 Text(
+                        //                   "Chat Now",
+                        //                   style: TextStyle(
+                        //                       color:
+                        //                           Colors.black.withOpacity(0.7),
+                        //                       fontWeight: FontWeight.w600,
+                        //                       fontFamily: "sofi",
+                        //                       fontSize: 17.sp,
+                        //                       letterSpacing: 1),
+                        //                 ),
+                        //               ],
+                        //             ),
+                        //           ),
+                        //         ),
+                        //       ),
+                        //     ),
                         //   ],
-                        // ),
+                        // )
 
                         SizedBox(height: 2.h),
                       ]),

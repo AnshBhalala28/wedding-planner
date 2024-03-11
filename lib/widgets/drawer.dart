@@ -1208,8 +1208,8 @@ class _drawer1State extends State<drawer1> {
                 decoration:
                     BoxDecoration(shape: BoxShape.circle, color: Colors.white),
                 child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.center,
-                  mainAxisAlignment: MainAxisAlignment.center,
+                   crossAxisAlignment: CrossAxisAlignment.center,
+                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     Icon(
                       Icons.favorite_outlined,
@@ -1283,7 +1283,8 @@ class _drawer1State extends State<drawer1> {
             child: GestureDetector(
               onTap: () {
                 Get.back();
-                Get.to(BookingList());
+                Get.to(BookingList()
+                );
               },
               child: Container(
                 alignment: Alignment.center,

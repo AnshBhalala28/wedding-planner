@@ -197,6 +197,7 @@ class _myfavouriteState extends State<myfavourite> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
@@ -215,7 +216,6 @@ class _myfavouriteState extends State<myfavourite> {
                       SizedBox(
                         height: 6.h,
                       ),
-
                       header(
                           text: "My Favourites",
                           callback1: () {
@@ -225,9 +225,12 @@ class _myfavouriteState extends State<myfavourite> {
                       //     onCallback: (){
                       //       scaffoldKey.currentState?.openDrawer();
                       //     }),
+
+
                       SizedBox(
                         height: 2.h,
                       ),
+
                       Container(
                         alignment: Alignment.center,
                         height: 79.h,
@@ -351,7 +354,7 @@ class _myfavouriteState extends State<myfavourite> {
                                                                         index]
                                                                     .name ??
                                                                 '',
-                                                        style: TextStyle(
+                                                           style: TextStyle(
                                                             fontSize: 16.sp,
                                                             fontWeight:
                                                                 FontWeight.bold,
@@ -488,7 +491,7 @@ class _myfavouriteState extends State<myfavourite> {
                                 },
                                 padding: EdgeInsets.zero,
                               ),
-                      )
+                      ),
                     ],
                   ),
                 ),
@@ -520,6 +523,7 @@ class _myfavouriteState extends State<myfavourite> {
   }
 
   favourite() {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     showModalBottomSheet(
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.only(
@@ -625,12 +629,12 @@ class _myfavouriteState extends State<myfavourite> {
               ),
             ),
             Positioned(
-                right: 0,
+                right: isPhone?0:1.w,
                 child: IconButton(
                     onPressed: () {
                       Get.back();
                     },
-                    icon: Icon(CupertinoIcons.clear_circled_solid)))
+                    icon: Icon(CupertinoIcons.clear_circled_solid,size: 15.sp,)))
           ],
         );
       },
@@ -660,4 +664,6 @@ class _myfavouriteState extends State<myfavourite> {
       }
     });
   }
+
+
 }

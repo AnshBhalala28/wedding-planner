@@ -41,9 +41,7 @@ class _ViewBudgetState extends State<ViewBudget> {
     });
     viewbudgetap();
   }
-
   int? setid;
-
   @override
   Widget build(BuildContext context) {
     return commanScreen(
@@ -69,7 +67,7 @@ class _ViewBudgetState extends State<ViewBudget> {
                                 text: "Budget",
                                 callback1: () {
                                   scaffoldKey20.currentState?.openDrawer();
-                                }),
+                                }), 
                             SizedBox(
                               height: 2.h,
                             ),
@@ -468,8 +466,10 @@ class _ViewBudgetState extends State<ViewBudget> {
                                                         ],
                                                       ),
                                                     ],
-                                                  )),
+                                                  )
+                                              ),
                                             ),
+
                                             Positioned(
                                               left: 84.w,
                                               bottom: 14.5.h,
@@ -485,6 +485,7 @@ class _ViewBudgetState extends State<ViewBudget> {
                                                     color: Colors.blue),
                                               ),
                                             )
+
                                           ],
                                         ),
                                       ]
@@ -683,6 +684,7 @@ class _ViewBudgetState extends State<ViewBudget> {
   //     }
   //   });
   // }
+
   viewbudgetap() {
     checkInternet().then((internet) async {
       if (internet) {

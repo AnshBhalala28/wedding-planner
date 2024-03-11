@@ -78,6 +78,7 @@ class _LoginPageState extends State<LoginPage> {
                   ],
                 ),
                 SizedBox(
+
                   height: 3.h,
                 ),
                 Padding(
@@ -287,4 +288,5 @@ class _LoginPageState extends State<LoginPage> {
       });
     }
   }
+
 }
