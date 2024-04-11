@@ -103,7 +103,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                             children: [
                                               Container(
                                                 width: 90.w,
-                                                height: 10.h,
+                                                
                                                 padding:
                                                     EdgeInsets.only(left: 2.w),
                                                 decoration: BoxDecoration(
@@ -218,7 +218,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                             children: [
                                               Container(
                                                 width: 90.w,
-                                                height: 10.h,
+                                               
                                                 padding:
                                                     EdgeInsets.only(left: 2.w),
                                                 decoration: BoxDecoration(

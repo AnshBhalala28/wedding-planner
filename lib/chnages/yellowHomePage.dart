@@ -43,6 +43,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
   void initState() {
     // TODO: implement initState
     super.initState();
+    print("loginid${userData?.user?.id ?? ""}");
     setState(() {
       sel = 1;
     });
@@ -109,7 +110,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                                         homemodal?.events
                                                                 ?.groomName ==
                                                             null
-                                                    ? (homemodal?.events
+                                                    ? homemodal?.events?.companyNames?.length==0 ?"N/A":(homemodal?.events
                                                             ?.companyNames?[0])
                                                         .toString()
                                                     : (homemodal

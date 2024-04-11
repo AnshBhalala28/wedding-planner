@@ -461,7 +461,7 @@ class _VenueViewState extends State<VenueView> {
                                     children: [
                                       Container(
                                         width: 90.w,
-                                        height: 10.h,
+
                                         padding: EdgeInsets.only(left: 2.15.w),
                                         decoration: BoxDecoration(
                                           borderRadius:
@@ -502,27 +502,30 @@ class _VenueViewState extends State<VenueView> {
                                                           FontWeight.bold),
                                                 ),
                                                 SizedBox(height: 0.5.h),
-                                                Text(
-                                                  venuedetail?.venueDetails
-                                                                  ?.coupleEmail ==
-                                                              "" ||
-                                                          venuedetail
-                                                                  ?.venueDetails
-                                                                  ?.coupleEmail ==
-                                                              null
-                                                      ? "N/A"
-                                                      : venuedetail
-                                                              ?.venueDetails
-                                                              ?.coupleEmail ??
-                                                          "",
-                                                  style: TextStyle(
-                                                      fontSize: 16.sp,
-                                                      color: Colors.black
-                                                          .withOpacity(0.8),
-                                                      fontFamily: 'sofi',
-                                                      letterSpacing: 1,
-                                                      fontWeight:
-                                                          FontWeight.bold),
+                                                SizedBox(
+                                                  width: 55.w,
+                                                  child: Text(
+                                                    venuedetail?.venueDetails
+                                                                    ?.coupleEmail ==
+                                                                "" ||
+                                                            venuedetail
+                                                                    ?.venueDetails
+                                                                    ?.coupleEmail ==
+                                                                null
+                                                        ? "N/A"
+                                                        : venuedetail
+                                                                ?.venueDetails
+                                                                ?.coupleEmail ??
+                                                            "",
+                                                    style: TextStyle(
+                                                        fontSize: 16.sp,
+                                                        color: Colors.black
+                                                            .withOpacity(0.8),
+                                                        fontFamily: 'sofi',
+                                                        letterSpacing: 1,
+                                                        fontWeight:
+                                                            FontWeight.bold),
+                                                  ),
                                                 ),
                                               ],
                                             ),

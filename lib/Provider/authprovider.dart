@@ -23,6 +23,8 @@ class authprovider with ChangeNotifier {
         throw const SocketException('Something went wrong');
       },
     );
+    print("reponse:-${responseJson}");
+    print("url:-${url}");
     responseJson = responses(response);
     return responseJson;
   }

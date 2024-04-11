@@ -174,12 +174,9 @@ class _My_EventState extends State<My_Event> {
                                                                       myevent?.eventDetails
                                                                               ?.groomName ==
                                                                           null
-                                                                  ? (myevent
-                                                                          ?.eventDetails
-                                                                          ?.eventCompanies?[
-                                                                              0]
-                                                                          .companyName)
-                                                                      .toString()
+                                                                  ? homemodal?.events?.companyNames?.length==0 ?"N/A":(homemodal?.events
+                                                                  ?.companyNames?[0])
+                                                                  .toString()
                                                                   : "${myevent?.eventDetails?.groomName} ${myevent?.eventDetails?.brideName}",
                                                               style: TextStyle(
                                                                   fontSize:
@@ -246,8 +243,9 @@ class _My_EventState extends State<My_Event> {
                                                                 ?.eventCompanies
                                                                 ?.length ==
                                                             null ||
-                                                        myevent?.eventDetails
-                                                                ?.eventCompanies ==
+                                                    myevent?.eventDetails
+                                                        ?.eventCompanies?.length==0||myevent?.eventDetails
+                                                                ?.eventCompanies?.length ==
                                                             null
                                                     ? Container()
                                                     : SizedBox(height: 0.5.h),
@@ -460,8 +458,7 @@ class _My_EventState extends State<My_Event> {
                                                       CrossAxisAlignment.center,
                                                   children: [
                                                     Container(
-                                                      width: 90.w,
-                                                      height: 10.h,
+                                                     width:90.w ,
                                                       padding: EdgeInsets.only(
                                                           left: 2.w),
                                                       decoration: BoxDecoration(
@@ -697,7 +694,6 @@ class _My_EventState extends State<My_Event> {
                                           children: [
                                             Container(
                                               width: 90.w,
-                                              height: 10.h,
                                               decoration: BoxDecoration(
                                                 borderRadius:
                                                     BorderRadius.circular(15),
