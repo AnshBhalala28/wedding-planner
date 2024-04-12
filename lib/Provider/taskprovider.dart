@@ -1008,7 +1008,7 @@ class taskprovider with ChangeNotifier {
   }
 
   Future<http.Response> alldelivaryshowapi() async {
-    String? url = '$baseUrl/all_delivery_collection?${userData?.user?.id.toString()}';
+    String? url = '$baseUrl/all_delivery_collection?user_id=${userData?.user?.id.toString()}';
     print(url);
     var responseJson;
     final response = await http.get(Uri.parse(url), headers: headers).timeout(
@@ -1103,7 +1103,7 @@ class taskprovider with ChangeNotifier {
   }
 
   Future<http.Response> pedingdeliveryapi() async {
-    String? url = '$baseUrl/get_delivery_collection?${userData?.user?.id.toString()}';
+    String? url = '$baseUrl/get_delivery_collection?user_id=${userData?.user?.id.toString()}';
     print(url);
     var responseJson;
     final response = await http.get(Uri.parse(url), headers: headers).timeout(
