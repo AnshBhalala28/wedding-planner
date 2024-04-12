@@ -24,54 +24,8 @@ class MyDeliveriesCollentions extends StatefulWidget {
 
 final GlobalKey<ScaffoldState> scaffoldKey24 = GlobalKey<ScaffoldState>();
 
-class cate {
-  String? image;
-  String? name;
 
-  cate(
-    this.image,
-    this.name,
-  );
-}
 
-List<cate> Categories = [
-  cate(
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGp7IVsRxR39ZFRv_s6_ukPoUgx4U3dCFdBA&usqp=CAU',
-      'Wedding '),
-  cate(
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGp7IVsRxR39ZFRv_s6_ukPoUgx4U3dCFdBA&usqp=CAU',
-      'Engagement '),
-  cate(
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGp7IVsRxR39ZFRv_s6_ukPoUgx4U3dCFdBA&usqp=CAU',
-      'Anniversary '),
-  cate(
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGp7IVsRxR39ZFRv_s6_ukPoUgx4U3dCFdBA&usqp=CAU',
-      'Birthday '),
-  cate(
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGp7IVsRxR39ZFRv_s6_ukPoUgx4U3dCFdBA&usqp=CAU',
-      'Wedding '),
-  cate(
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGp7IVsRxR39ZFRv_s6_ukPoUgx4U3dCFdBA&usqp=CAU',
-      'Engagement '),
-  cate(
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGp7IVsRxR39ZFRv_s6_ukPoUgx4U3dCFdBA&usqp=CAU',
-      'Anniversary '),
-  cate(
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGp7IVsRxR39ZFRv_s6_ukPoUgx4U3dCFdBA&usqp=CAU',
-      'Birthday '),
-  cate(
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGp7IVsRxR39ZFRv_s6_ukPoUgx4U3dCFdBA&usqp=CAU',
-      'Wedding '),
-  cate(
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGp7IVsRxR39ZFRv_s6_ukPoUgx4U3dCFdBA&usqp=CAU',
-      'Engagement '),
-  cate(
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGp7IVsRxR39ZFRv_s6_ukPoUgx4U3dCFdBA&usqp=CAU',
-      'Anniversary '),
-  cate(
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGp7IVsRxR39ZFRv_s6_ukPoUgx4U3dCFdBA&usqp=CAU',
-      'Birthday '),
-];
 
 class _MyDeliveriesCollentionsState extends State<MyDeliveriesCollentions> {
   int setit = 0;
@@ -108,7 +62,20 @@ class _MyDeliveriesCollentionsState extends State<MyDeliveriesCollentions> {
                     SizedBox(
                       height: isPhone?1.h:3.h,
                     ),
-                    Container(
+                    alldelivarymodal?.data?.length==0||alldelivarymodal?.data?.length==null||alldelivarymodal?.data?.length==""?Container(
+                      height: 80.h,
+                      alignment: Alignment.center,
+                      child: Center(
+                          child: Text(
+                            "No Delivers/Collections Available",
+                            style: TextStyle(
+                                fontSize: 17.sp,
+                                fontWeight: FontWeight.bold,
+                                letterSpacing: 1,
+                                fontFamily: 'sofi',
+                                color: Colors.black),
+                          )),
+                    ):Container(
                       height: 86.h,
                       child: ListView.builder(
                           padding: EdgeInsets.zero,

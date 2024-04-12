@@ -29,11 +29,9 @@ class _PedingDeliversScreenState extends State<PedingDeliversScreen> {
   void initState() {
     // TODO: implement initState
     super.initState();
-
     setState(() {
       isLoad = true;
     });
-
     deliveryapi();
   }
 
