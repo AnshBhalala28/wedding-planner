@@ -60,7 +60,7 @@ class _bottomnavbarState extends State<bottomnavbar> {
     bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     // _controller = NotchBottomBarController(index: widget.selit!);
     return ConvexAppBar(
-      height: isPhone?0.h:10.h,
+      height: isPhone?6.h:6.h,
       backgroundColor: Colors.white,
       elevation: 0.09,
       initialActiveIndex: widget.selit,
