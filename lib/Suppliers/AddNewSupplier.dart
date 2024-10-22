@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:dropdown_button2/dropdown_button2.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:get/get.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:sizer/sizer.dart';
@@ -829,7 +830,6 @@ class _RequestSupplierState extends State<RequestSupplier> {
                                     onTap: () async {
                                       resultList =
                                           await ImagePicker().pickMultiImage();
-
                                       if (resultList != null) {
                                         if (resultList!.length +
                                                 selectedImages.length >
@@ -888,7 +888,8 @@ class _RequestSupplierState extends State<RequestSupplier> {
                                                 borderRadius:
                                                     BorderRadius.circular(15),
                                                 border: Border.all(
-                                                    color: Colors.grey)),
+                                                    color: Colors.grey)
+                                            ),
                                             child: ClipRRect(
                                                 borderRadius:
                                                     BorderRadius.circular(15),
@@ -1028,6 +1029,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
   bool isLoad = true;
 
   requsetsuppiler() {
+    EasyLoading.show(status: 'Please Wait ...');
     if (_formKey.currentState!.validate()) {
       final Map<String, String> data = {};
       data['name'] = _name.text.trim().toString();
@@ -1048,18 +1050,13 @@ class _RequestSupplierState extends State<RequestSupplier> {
             reqsetssuppliersmodal =
                 ReqsetsSuppliersModal.fromJson(json.decode(response.body));
             if (response.statusCode == 200 &&
-                reqsetssuppliersmodal?.status == "1") {
+              reqsetssuppliersmodal?.status == "1") {
+              EasyLoading.showSuccess('success');
+              Get.off(ReqestventSupplierscreen(sele: 0));
               List<File> selectedImages = [];
               List<String> imagePaths = [];
               List<XFile> imagesList = <XFile>[];
-              buildErrorDialog1(
-                context,
-                "",
-                reqsetssuppliersmodal?.message ?? "",
-                () {
-                  Get.off(ReqestventSupplierscreen(sele: 0));
-                },
-              );
+
             } else {
               buildErrorDialog(
                   context, " Error", (updateprofile?.message).toString());
@@ -1071,4 +1068,6 @@ class _RequestSupplierState extends State<RequestSupplier> {
       });
     }
   }
+
+
 }

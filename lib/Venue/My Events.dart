@@ -557,6 +557,327 @@ class _My_EventState extends State<My_Event> {
                                                   ],
                                                 ),
                                                 SizedBox(height: 1.5.h),
+                                                Row(
+                                                  mainAxisAlignment:
+                                                      MainAxisAlignment
+                                                          .spaceBetween,
+                                                  crossAxisAlignment:
+                                                      CrossAxisAlignment.center,
+                                                  children: [
+                                                    Container(
+                                                     width:90.w ,
+                                                      padding: EdgeInsets.only(
+                                                          left: 2.w),
+                                                      decoration: BoxDecoration(
+                                                        borderRadius:
+                                                            BorderRadius
+                                                                .circular(15),
+                                                        color: Colors.white,
+                                                      ),
+                                                      child: Row(
+                                                        mainAxisAlignment:
+                                                            MainAxisAlignment
+                                                                .start,
+                                                        crossAxisAlignment:
+                                                            CrossAxisAlignment
+                                                                .center,
+                                                        children: [
+                                                          Container(
+                                                            padding:
+                                                                EdgeInsets.all(
+                                                                    3.w),
+                                                            decoration: BoxDecoration(
+                                                                borderRadius:
+                                                                    BorderRadius
+                                                                        .circular(
+                                                                            7),
+                                                                color: Colors
+                                                                    .blue),
+                                                            child: Icon(
+                                                              CupertinoIcons
+                                                                  .ellipsis_vertical_circle,
+                                                              color:
+                                                                  Colors.white,
+                                                              size: 18.sp,
+                                                            ),
+                                                          ),
+                                                          SizedBox(width: 5.w),
+                                                          Column(
+                                                            crossAxisAlignment:
+                                                                CrossAxisAlignment
+                                                                    .start,
+                                                            mainAxisAlignment:
+                                                                MainAxisAlignment
+                                                                    .center,
+                                                            children: [
+                                                              Text(
+                                                                'Event Type : ',
+                                                                style: TextStyle(
+                                                                    fontSize:
+                                                                        17.sp,
+                                                                    color: Colors
+                                                                        .blue,
+                                                                    fontFamily:
+                                                                        'sofi',
+                                                                    letterSpacing:
+                                                                        1,
+                                                                    fontWeight:
+                                                                        FontWeight
+                                                                            .bold),
+                                                              ),
+                                                              SizedBox(
+                                                                  height:
+                                                                      0.5.h),
+                                                              SizedBox(
+                                                                width: 52.w,
+                                                                child: Text(
+                                                                  myevent?.eventDetails?.eventType ==
+                                                                              '' ||
+                                                                          myevent?.eventDetails?.eventType ==
+                                                                              null
+                                                                      ? 'N/A'
+                                                                      : myevent
+                                                                              ?.eventDetails
+                                                                              ?.eventType ??
+                                                                          "",
+                                                                  style: TextStyle(
+                                                                      fontSize:
+                                                                          15.sp,
+                                                                      color: Colors
+                                                                          .black
+                                                                          .withOpacity(
+                                                                              0.8),
+                                                                      fontFamily:
+                                                                          'sofi',
+                                                                      letterSpacing:
+                                                                          1,
+                                                                      fontWeight:
+                                                                          FontWeight
+                                                                              .bold),
+                                                                ),
+                                                              ),
+                                                            ],
+                                                          ),
+                                                        ],
+                                                      ),
+                                                    ),
+                                                  ],
+                                                ),
+                                                SizedBox(height: 1.5.h),
+                                                Row(
+                                                  mainAxisAlignment:
+                                                  MainAxisAlignment
+                                                      .spaceBetween,
+                                                  crossAxisAlignment:
+                                                  CrossAxisAlignment.center,
+                                                  children: [
+                                                    Container(
+                                                      width:90.w ,
+                                                      padding: EdgeInsets.only(
+                                                          left: 2.w),
+                                                      decoration: BoxDecoration(
+                                                        borderRadius:
+                                                        BorderRadius
+                                                            .circular(15),
+                                                        color: Colors.white,
+                                                      ),
+                                                      child: Row(
+                                                        mainAxisAlignment:
+                                                        MainAxisAlignment
+                                                            .start,
+                                                        crossAxisAlignment:
+                                                        CrossAxisAlignment
+                                                            .center,
+                                                        children: [
+                                                          Container(
+                                                            padding:
+                                                            EdgeInsets.all(
+                                                                3.w),
+                                                            decoration: BoxDecoration(
+                                                                borderRadius:
+                                                                BorderRadius
+                                                                    .circular(
+                                                                    7),
+                                                                color: Colors
+                                                                    .blue),
+                                                            child: Icon(
+                                                              CupertinoIcons
+                                                                  .book_fill,
+                                                              color:
+                                                              Colors.white,
+                                                              size: 18.sp,
+                                                            ),
+                                                          ),
+                                                          SizedBox(width: 5.w),
+                                                          Column(
+                                                            crossAxisAlignment:
+                                                            CrossAxisAlignment
+                                                                .start,
+                                                            mainAxisAlignment:
+                                                            MainAxisAlignment
+                                                                .center,
+                                                            children: [
+                                                              Text(
+                                                                'Booking Type : ',
+                                                                style: TextStyle(
+                                                                    fontSize:
+                                                                    17.sp,
+                                                                    color: Colors
+                                                                        .blue,
+                                                                    fontFamily:
+                                                                    'sofi',
+                                                                    letterSpacing:
+                                                                    1,
+                                                                    fontWeight:
+                                                                    FontWeight
+                                                                        .bold),
+                                                              ),
+                                                              SizedBox(
+                                                                  height:
+                                                                  0.5.h),
+                                                              SizedBox(
+                                                                width: 52.w,
+                                                                child: Text(
+                                                                  myevent?.eventDetails?.bookingType ==
+                                                                      '' ||
+                                                                      myevent?.eventDetails?.bookingType ==
+                                                                          null
+                                                                      ? 'N/A'
+                                                                      : myevent
+                                                                      ?.eventDetails
+                                                                      ?.bookingType ??
+                                                                      "",
+                                                                  style: TextStyle(
+                                                                      fontSize:
+                                                                      15.sp,
+                                                                      color: Colors
+                                                                          .black
+                                                                          .withOpacity(
+                                                                          0.8),
+                                                                      fontFamily:
+                                                                      'sofi',
+                                                                      letterSpacing:
+                                                                      1,
+                                                                      fontWeight:
+                                                                      FontWeight
+                                                                          .bold),
+                                                                ),
+                                                              ),
+                                                            ],
+                                                          ),
+                                                        ],
+                                                      ),
+                                                    ),
+                                                  ],
+                                                ),
+                                                SizedBox(height: 1.5.h),
+                                                Row(
+                                                  mainAxisAlignment:
+                                                  MainAxisAlignment
+                                                      .spaceBetween,
+                                                  crossAxisAlignment:
+                                                  CrossAxisAlignment.center,
+                                                  children: [
+                                                    Container(
+                                                      width:90.w ,
+                                                      padding: EdgeInsets.only(
+                                                          left: 2.w),
+                                                      decoration: BoxDecoration(
+                                                        borderRadius:
+                                                        BorderRadius
+                                                            .circular(15),
+                                                        color: Colors.white,
+                                                      ),
+                                                      child: Row(
+                                                        mainAxisAlignment:
+                                                        MainAxisAlignment
+                                                            .start,
+                                                        crossAxisAlignment:
+                                                        CrossAxisAlignment
+                                                            .center,
+                                                        children: [
+                                                          Container(
+                                                            padding:
+                                                            EdgeInsets.all(
+                                                                3.w),
+                                                            decoration: BoxDecoration(
+                                                                borderRadius:
+                                                                BorderRadius
+                                                                    .circular(
+                                                                    7),
+                                                                color: Colors
+                                                                    .blue),
+                                                            child: Icon(
+                                                              CupertinoIcons
+                                                                  .chat_bubble,
+                                                              color:
+                                                              Colors.white,
+                                                              size: 18.sp,
+                                                            ),
+                                                          ),
+                                                          SizedBox(width: 5.w),
+                                                          Column(
+                                                            crossAxisAlignment:
+                                                            CrossAxisAlignment
+                                                                .start,
+                                                            mainAxisAlignment:
+                                                            MainAxisAlignment
+                                                                .center,
+                                                            children: [
+                                                              Text(
+                                                                'Event Comments : ',
+                                                                style: TextStyle(
+                                                                    fontSize:
+                                                                    17.sp,
+                                                                    color: Colors
+                                                                        .blue,
+                                                                    fontFamily:
+                                                                    'sofi',
+                                                                    letterSpacing:
+                                                                    1,
+                                                                    fontWeight:
+                                                                    FontWeight
+                                                                        .bold),
+                                                              ),
+                                                              SizedBox(
+                                                                  height:
+                                                                  0.5.h),
+                                                              SizedBox(
+                                                                width: 52.w,
+                                                                child: Text(
+                                                                  myevent?.eventDetails?.event_comments ==
+                                                                      '' ||
+                                                                      myevent?.eventDetails?.event_comments ==
+                                                                          null
+                                                                      ? 'N/A'
+                                                                      : myevent
+                                                                      ?.eventDetails
+                                                                      ?.event_comments ??
+                                                                      "",
+                                                                  style: TextStyle(
+                                                                      fontSize:
+                                                                      15.sp,
+                                                                      color: Colors
+                                                                          .black
+                                                                          .withOpacity(
+                                                                          0.8),
+                                                                      fontFamily:
+                                                                      'sofi',
+                                                                      letterSpacing:
+                                                                      1,
+                                                                      fontWeight:
+                                                                      FontWeight
+                                                                          .bold),
+                                                                ),
+                                                              ),
+                                                            ],
+                                                          ),
+                                                        ],
+                                                      ),
+                                                    ),
+                                                  ],
+                                                ),
+                                                SizedBox(height: 1.5.h),
                                                 Text(
                                                   'Event Space Timings :',
                                                   style: TextStyle(

@@ -156,7 +156,7 @@ class _drawer1State extends State<drawer1> {
                                 padding: EdgeInsets.symmetric(horizontal: 3.w),
                                 child: Center(
                                   child: Text(
-                                    "Supplier",
+                                    "Supplier", 
                                     style: TextStyle(
                                       fontSize: 20.sp,
                                       fontFamily: 'sofi',
@@ -1827,4 +1827,7 @@ class _drawer1State extends State<drawer1> {
       }
     });
   }
+
+
+
 }

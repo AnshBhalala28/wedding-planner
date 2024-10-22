@@ -46,6 +46,8 @@ class EventDetails {
   String? email;
   String? password;
   String? phone;
+  String? bookingType;
+  String? event_comments; // Add this field
   String? address;
   String? forgotPassKey;
   String? budget;
@@ -55,36 +57,39 @@ class EventDetails {
   List<EventContacts>? eventContacts;
   List<EventCouples>? eventCouples;
 
-  EventDetails(
-      {this.eventId,
-      this.vid,
-      this.eventType,
-      this.eventName,
-      this.guests,
-      this.datesOfEvent,
-      this.billingAddress,
-      this.postCode,
-      this.teamMembers,
-      this.eventGroupId,
-      this.eventSpaceIds,
-      this.coupleEmail,
-      this.createdAt,
-      this.id,
-      this.brideName,
-      this.groomName,
-      this.functionDate,
-      this.profileImg,
-      this.email,
-      this.password,
-      this.phone,
-      this.address,
-      this.forgotPassKey,
-      this.budget,
-      this.finalCost,
-      this.createdt,
-      this.eventCompanies,
-      this.eventContacts,
-      this.eventCouples});
+  EventDetails({
+    this.eventId,
+    this.vid,
+    this.eventType,
+    this.eventName,
+    this.guests,
+    this.datesOfEvent,
+    this.billingAddress,
+    this.postCode,
+    this.teamMembers,
+    this.eventGroupId,
+    this.eventSpaceIds,
+    this.coupleEmail,
+    this.createdAt,
+    this.id,
+    this.brideName,
+    this.groomName,
+    this.functionDate,
+    this.profileImg,
+    this.email,
+    this.password,
+    this.phone,
+    this.address,
+    this.forgotPassKey,
+    this.budget,
+    this.finalCost,
+    this.createdt,
+    this.bookingType,
+    this.event_comments, // Include in constructor
+    this.eventCompanies,
+    this.eventContacts,
+    this.eventCouples,
+  });
 
   EventDetails.fromJson(Map<String, dynamic> json) {
     eventId = json['event_id'];
@@ -92,22 +97,23 @@ class EventDetails {
     eventType = json['event_type'];
     eventName = json['event_name'];
     guests = json['guests'];
+    bookingType = json['booking_type'];
     datesOfEvent = json['dates_of_event'];
     billingAddress = json['billing_address'];
     postCode = json['post_code'];
     if (json['team_members'] != null) {
       teamMembers = <TeamMembers>[];
       json['team_members'].forEach((v) {
-        teamMembers!.add(new TeamMembers.fromJson(v));
+        teamMembers!.add(TeamMembers.fromJson(v));
       });
     }
     eventGroupId = json['event_group_id'] != null
-        ? new EventGroupId.fromJson(json['event_group_id'])
+        ? EventGroupId.fromJson(json['event_group_id'])
         : null;
     if (json['event_space_ids'] != null) {
       eventSpaceIds = <EventSpaceIds>[];
       json['event_space_ids'].forEach((v) {
-        eventSpaceIds!.add(new EventSpaceIds.fromJson(v));
+        eventSpaceIds!.add(EventSpaceIds.fromJson(v));
       });
     }
     coupleEmail = json['couple_email'];
@@ -125,75 +131,76 @@ class EventDetails {
     budget = json['budget'];
     finalCost = json['final_cost'];
     createdt = json['Created_at'];
+    event_comments = json['event_comments']; // Initialize from JSON
     if (json['eventCompanies'] != null) {
       eventCompanies = <EventCompanies>[];
       json['eventCompanies'].forEach((v) {
-        eventCompanies!.add(new EventCompanies.fromJson(v));
+        eventCompanies!.add(EventCompanies.fromJson(v));
       });
     }
     if (json['eventContacts'] != null) {
       eventContacts = <EventContacts>[];
       json['eventContacts'].forEach((v) {
-        eventContacts!.add(new EventContacts.fromJson(v));
+        eventContacts!.add(EventContacts.fromJson(v));
       });
     }
     if (json['eventCouples'] != null) {
       eventCouples = <EventCouples>[];
       json['eventCouples'].forEach((v) {
-        eventCouples!.add(new EventCouples.fromJson(v));
+        eventCouples!.add(EventCouples.fromJson(v));
       });
     }
   }
 
   Map<String, dynamic> toJson() {
-    final Map<String, dynamic> data = new Map<String, dynamic>();
-    data['event_id'] = this.eventId;
-    data['vid'] = this.vid;
-    data['event_type'] = this.eventType;
-    data['event_name'] = this.eventName;
-    data['guests'] = this.guests;
-    data['dates_of_event'] = this.datesOfEvent;
-    data['billing_address'] = this.billingAddress;
-    data['post_code'] = this.postCode;
-    if (this.teamMembers != null) {
-      data['team_members'] = this.teamMembers!.map((v) => v.toJson()).toList();
+    final Map<String, dynamic> data = Map<String, dynamic>();
+    data['event_id'] = eventId;
+    data['vid'] = vid;
+    data['event_type'] = eventType;
+    data['event_name'] = eventName;
+    data['booking_type'] = bookingType;
+    data['guests'] = guests;
+    data['dates_of_event'] = datesOfEvent;
+    data['billing_address'] = billingAddress;
+    data['post_code'] = postCode;
+    if (teamMembers != null) {
+      data['team_members'] = teamMembers!.map((v) => v.toJson()).toList();
     }
-    if (this.eventGroupId != null) {
-      data['event_group_id'] = this.eventGroupId!.toJson();
+    if (eventGroupId != null) {
+      data['event_group_id'] = eventGroupId!.toJson();
     }
-    if (this.eventSpaceIds != null) {
-      data['event_space_ids'] =
-          this.eventSpaceIds!.map((v) => v.toJson()).toList();
+    if (eventSpaceIds != null) {
+      data['event_space_ids'] = eventSpaceIds!.map((v) => v.toJson()).toList();
     }
-    data['couple_email'] = this.coupleEmail;
-    data['created_at'] = this.createdAt;
-    data['id'] = this.id;
-    data['BrideName'] = this.brideName;
-    data['GroomName'] = this.groomName;
-    data['FunctionDate'] = this.functionDate;
-    data['profile_img'] = this.profileImg;
-    data['Email'] = this.email;
-    data['Password'] = this.password;
-    data['phone'] = this.phone;
-    data['address'] = this.address;
-    data['forgot_pass_key'] = this.forgotPassKey;
-    data['budget'] = this.budget;
-    data['final_cost'] = this.finalCost;
-    data['Created_at'] = this.createdt;
-    if (this.eventCompanies != null) {
-      data['eventCompanies'] =
-          this.eventCompanies!.map((v) => v.toJson()).toList();
+    data['couple_email'] = coupleEmail;
+    data['created_at'] = createdAt;
+    data['id'] = id;
+    data['BrideName'] = brideName;
+    data['GroomName'] = groomName;
+    data['FunctionDate'] = functionDate;
+    data['profile_img'] = profileImg;
+    data['Email'] = email;
+    data['Password'] = password;
+    data['phone'] = phone;
+    data['address'] = address;
+    data['forgot_pass_key'] = forgotPassKey;
+    data['budget'] = budget;
+    data['final_cost'] = finalCost;
+    data['Created_at'] = createdt;
+    data['event_comments'] = event_comments; // Include in toJson
+    if (eventCompanies != null) {
+      data['eventCompanies'] = eventCompanies!.map((v) => v.toJson()).toList();
     }
-    if (this.eventContacts != null) {
-      data['eventContacts'] =
-          this.eventContacts!.map((v) => v.toJson()).toList();
+    if (eventContacts != null) {
+      data['eventContacts'] = eventContacts!.map((v) => v.toJson()).toList();
     }
-    if (this.eventCouples != null) {
-      data['eventCouples'] = this.eventCouples!.map((v) => v.toJson()).toList();
+    if (eventCouples != null) {
+      data['eventCouples'] = eventCouples!.map((v) => v.toJson()).toList();
     }
     return data;
   }
 }
+
 
 class TeamMembers {
   String? id;

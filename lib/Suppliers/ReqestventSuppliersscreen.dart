@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:get/get.dart';
 import 'package:sizer/sizer.dart';
 import 'package:wedding_planner/Provider/taskprovider.dart';
@@ -414,6 +415,7 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
   }
 
   resuetsviewsuppliers() {
+    EasyLoading.show(status: 'Please Wait ...');
     checkInternet().then((internet) async {
       if (internet) {
         taskprovider().restetsuppliersviewapi().then((response) async {
@@ -421,6 +423,7 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
               ReusestViewSuppliersModal.fromJson(json.decode(response.body));
           if (response.statusCode == 200 &&
               reusestviewsuppliersmodal?.status == "1") {
+            EasyLoading.showSuccess('success');
             setState(() {
               isLoading = false;
             });

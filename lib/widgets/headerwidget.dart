@@ -10,7 +10,6 @@ Widget header({
   required VoidCallback callback1,
 }) {
   return Column(
-
     children: [
       Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -20,8 +19,10 @@ Widget header({
               onPressed: () {
                 Get.back();
               },
-              icon: Icon(Icons.arrow_back_ios_new_rounded,
-                  color: Colors.blue, size: 18.sp,
+              icon: Icon(
+                Icons.arrow_back_ios_new_rounded,
+                color: Colors.blue,
+                size: 18.sp,
               )),
           Text(
             text,
@@ -33,7 +34,6 @@ Widget header({
               fontWeight: FontWeight.bold,
             ),
           ),
-
           Row(
             crossAxisAlignment: CrossAxisAlignment.center,
             mainAxisAlignment: MainAxisAlignment.start,
@@ -78,7 +78,8 @@ Widget header({
                                   child: Column(
                                     children: [
                                       Row(
-                                        mainAxisAlignment: MainAxisAlignment.start,
+                                        mainAxisAlignment:
+                                            MainAxisAlignment.start,
                                         crossAxisAlignment:
                                             CrossAxisAlignment.center,
                                         children: [
@@ -89,14 +90,16 @@ Widget header({
                                                 borderRadius:
                                                     BorderRadius.circular(90),
                                                 border: Border.all(
-                                                    color: Colors.blue, width: 1)),
+                                                    color: Colors.blue,
+                                                    width: 1)),
                                             child: Icon(
                                               item.notiType == 'chat'
                                                   ? Icons.chat_outlined
                                                   : item.notiType == 'booking'
                                                       ? Icons
                                                           .bookmark_outline_rounded
-                                                      : item.notiType == 'invoice'
+                                                      : item.notiType ==
+                                                              'invoice'
                                                           ? Icons
                                                               .attach_money_rounded
                                                           : Icons.quora,
@@ -191,14 +194,17 @@ Widget header({
                             height: 4.w,
                             alignment: Alignment.center,
                             decoration: BoxDecoration(
-                                color: Colors.red, shape: BoxShape.circle),
-                            child: Text((unreadnotimodal?.unreadNoti).toString(),
-                                style: TextStyle(
-                                  fontSize: 10.sp,
-                                  fontWeight: FontWeight.bold,
-                                  fontFamily: 'sofi',
-                                  color: Colors.white,
-                                )),
+                                color: Colors.red, shape: BoxShape.circle
+                            ),
+                            child:
+                                Text(
+                                    (unreadnotimodal?.unreadNoti).toString(),
+                                    style: TextStyle(
+                                      fontSize: 10.sp,
+                                      fontWeight: FontWeight.bold,
+                                      fontFamily: 'sofi',
+                                      color: Colors.white,
+                                    )),
                           ))
                       : Container()
                 ],

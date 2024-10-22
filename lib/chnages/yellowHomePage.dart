@@ -8,6 +8,7 @@ import 'package:get/get.dart';
 import 'package:sizer/sizer.dart';
 import 'package:wedding_planner/Meetings/Meetings%20Page.dart';
 import 'package:wedding_planner/Modal/AddtofavouriteModal.dart';
+import 'package:wedding_planner/Modal/ApprovedSuppliersModal.dart';
 import 'package:wedding_planner/Modal/HomeModal.dart';
 import 'package:wedding_planner/Modal/NotificationModal.dart';
 import 'package:wedding_planner/Modal/SuppliersearchModal.dart';
@@ -50,6 +51,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
     homeap();
     notificationap();
     unreadnotiap();
+    approvedsuppliers();
   }
 
   bool istap = false;
@@ -211,7 +213,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                 )
                               : Container(
                                   width: MediaQuery.of(context).size.width,
-                                  height: isPhone ? 45.h : 49.5.h,
+                                  height: isPhone ? 47.h : 49.5.h,
                                   child: ListView.builder(
                                       padding: EdgeInsets.zero,
                                       scrollDirection: Axis.horizontal,
@@ -301,13 +303,14 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                                                         index]
                                                                     .name ??
                                                                 "",
-                                                        style: TextStyle(
+                                                            style:TextStyle(
                                                             fontSize: 14.5.sp,
                                                             fontFamily: 'sofi',
                                                             fontWeight:
-                                                                FontWeight.bold,
+                                                            FontWeight.bold,
                                                             color: Colors.black,
-                                                            letterSpacing: 1)),
+                                                            letterSpacing: 1)
+                                                    ),
                                                   ),
                                                   SizedBox(
                                                     height: 1.5.h,
@@ -327,9 +330,9 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                                         style: TextStyle(
                                                             fontSize: 14.5.sp,
                                                             fontFamily: 'sofi',
-                                                            color:
-                                                                Colors.black54,
-                                                            letterSpacing: 1)),
+                                                            color:Colors.black54,
+                                                            letterSpacing: 1),
+                                                    ),
                                                   ),
                                                   SizedBox(
                                                     height: 4.h,
@@ -503,8 +506,8 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                 SizedBox(
                                   height: 3.h,
                                 ),
-                                homemodal?.suppliers?.length == 0 ||
-                                        homemodal?.suppliers?.length == null
+                                approvedsuppliersmodal?.suppliers?.length == 0 ||
+                                    approvedsuppliersmodal?.suppliers?.length == null
                                     ? Container(
                                         height: 45.h,
                                         alignment: Alignment.center,
@@ -539,18 +542,18 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                                       onTap: () {
                                                         Get.to(
                                                             SupplierfourScreen(
-                                                          suppid: homemodal
+                                                          suppid: approvedsuppliersmodal
                                                               ?.suppliers?[
                                                                   index]
                                                               .id,
-                                                          catid: homemodal
+                                                          catid: approvedsuppliersmodal
                                                               ?.suppliers?[
                                                                   index]
                                                               .categoryId,
-                                                          service: homemodal
+                                                          service: approvedsuppliersmodal
                                                               ?.suppliers?[
                                                                   index]
-                                                              .service,
+                                                              .categoryName,
                                                         ));
                                                       },
                                                       child: Column(
@@ -586,15 +589,11 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                                                   height: 20.h,
                                                                   fit: BoxFit
                                                                       .cover,
-                                                                  imageUrl: homemodal?.suppliers?[index].images?.length ==
-                                                                              0 ||
-                                                                          homemodal?.suppliers?[index].images?.length ==
-                                                                              null
-                                                                      ? ''
-                                                                      : homemodal
-                                                                              ?.suppliers?[index]
-                                                                              .images?[0] ??
-                                                                          "",
+                                                                  imageUrl:  approvedsuppliersmodal
+                                                                      ?.suppliers?[
+                                                                  index]
+                                                                      .profile ??
+                                                                      "",
                                                                   progressIndicatorBuilder: (context,
                                                                           url,
                                                                           progress) =>
@@ -624,12 +623,12 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                                                 EdgeInsets.only(
                                                                     left: 3.w),
                                                             child: Text(
-                                                                homemodal?.suppliers?[index].name ==
+                                                                approvedsuppliersmodal?.suppliers?[index].name ==
                                                                             '' ||
-                                                                        homemodal?.suppliers?[index].name ==
+                                                                    approvedsuppliersmodal?.suppliers?[index].name ==
                                                                             null
                                                                     ? 'N/A'
-                                                                    : homemodal
+                                                                    : approvedsuppliersmodal
                                                                             ?.suppliers?[
                                                                                 index]
                                                                             .name ??
@@ -655,10 +654,10 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                                                 EdgeInsets.only(
                                                                     left: 3.w),
                                                             child: Text(
-                                                                homemodal
+                                                                approvedsuppliersmodal
                                                                         ?.suppliers?[
                                                                             index]
-                                                                        .service ??
+                                                                        .categoryName ??
                                                                     "",
                                                                 maxLines: 2,
                                                                 overflow:
@@ -686,18 +685,18 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                                                 onTap: () {
                                                                   Get.to(
                                                                       SupplierfourScreen(
-                                                                    suppid: homemodal
+                                                                    suppid: approvedsuppliersmodal
                                                                         ?.suppliers?[
                                                                             index]
                                                                         .id,
-                                                                    catid: homemodal
+                                                                    catid: approvedsuppliersmodal
                                                                         ?.suppliers?[
                                                                             index]
                                                                         .categoryId,
-                                                                    service: homemodal
+                                                                    service: approvedsuppliersmodal
                                                                         ?.suppliers?[
                                                                             index]
-                                                                        .service,
+                                                                        .categoryName,
                                                                   ));
                                                                 },
                                                                 child:
@@ -798,7 +797,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                               );
                                             },
                                             itemCount:
-                                                homemodal?.suppliers?.length),
+                                            approvedsuppliersmodal?.suppliers?.length),
                                       ),
                               ],
                             )
@@ -1027,7 +1026,6 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
   searchap() {
     final Map<String, String> data = {};
     data['search'] = _search.text.toString();
-
     print(data);
     checkInternet().then((internet) async {
       if (internet) {
@@ -1085,4 +1083,34 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
       } else {}
     });
   }
+
+
+
+  approvedsuppliers() {
+    checkInternet().then((internet) async {
+      if (internet) {
+        taskprovider().approvedsuppliersapi().then((response) async {
+          approvedsuppliersmodal =
+              ApprovedSuppliersModal.fromJson(json.decode(response.body));
+          if (response.statusCode == 200 &&
+              approvedsuppliersmodal?.status == "1") {
+            print("approved suppliers");
+            print("done");
+            setState(() {
+              isLoading = false;
+
+            });
+          } else {
+            setState(() {
+              isLoading = false;
+
+            });
+          }
+        });
+      } else {
+        buildErrorDialog(context, 'Error', "Internet Required");
+      }
+    });
+  }
+
 }

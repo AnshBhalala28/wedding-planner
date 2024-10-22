@@ -290,7 +290,6 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                                                 //   ),
                                                 // )
                                                 //     :
-
                                                 content: SizedBox(
                                                   height: 22.h,
                                                   width: 95.w,
