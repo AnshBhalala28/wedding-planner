@@ -1,4 +1,4 @@
-package com.fablead.wedding_planner
+package com.wp.weddings
 
 import io.flutter.embedding.android.FlutterActivity
 

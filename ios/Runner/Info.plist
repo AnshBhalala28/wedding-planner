@@ -29,9 +29,9 @@
 	<key>LSSupportsOpeningDocumentsInPlace</key>
 	<true/>
 	<key>NSCameraUsageDescription</key>
-    <string>Wedding Planner app requires access to your camera to capture and share photos within the chat feature. It allows you to take photos and share them with other users during conversations. We do not store or share your photos without your consent.</string>
-    <key>NSPhotoLibraryUsageDescription</key>
-    <string>Wedding Planner app needs access to your photo library to allow you to select photos from your gallery and share them within the chat feature. Additionally, it is used in the profile page for updating your profile image. Your photos are only accessed locally on your device and are not shared or saved by the app.</string>
+	<string>Wedding Planner app requires access to your camera to capture and share photos within the chat feature. It allows you to take photos and share them with other users during conversations. We do not store or share your photos without your consent.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Wedding Planner app needs access to your photo library to allow you to select photos from your gallery and share them within the chat feature. Additionally, it is used in the profile page for updating your profile image. Your photos are only accessed locally on your device and are not shared or saved by the app.</string>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
 	<key>UIFileSharingEnabled</key>
