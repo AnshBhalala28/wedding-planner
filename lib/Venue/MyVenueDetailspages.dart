@@ -321,7 +321,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                     children: [
                                       Container(
                                         width: 90.w,
-                                        height: 10.h,
+
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
@@ -408,7 +408,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                     children: [
                                       Container(
                                         width: 90.w,
-                                        height: 10.h,
+
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
@@ -495,7 +495,6 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                     children: [
                                       Container(
                                         width: 90.w,
-                                        height: 10.h,
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
@@ -582,7 +581,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                     children: [
                                       Container(
                                         width: 90.w,
-                                        height: 10.h,
+
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
@@ -669,7 +668,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                     children: [
                                       Container(
                                         width: 90.w,
-                                        height: 10.h,
+
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
@@ -756,7 +755,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                     children: [
                                       Container(
                                         width: 90.w,
-                                        height: 10.h,
+
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
@@ -843,7 +842,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                     children: [
                                       Container(
                                         width: 90.w,
-                                        height: 10.h,
+
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
@@ -930,7 +929,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                     children: [
                                       Container(
                                         width: 90.w,
-                                        height: 10.h,
+
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),

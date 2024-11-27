@@ -62,15 +62,15 @@ class _bottomnavbarState extends State<bottomnavbar> {
       backgroundColor: Colors.white,
       elevation: 0.09,
       initialActiveIndex: widget.selit,
-      activeColor: Colors.blue,
-      color: Colors.blue,
+      activeColor: buttoncolor,
+      color: buttoncolor,
       items: [
         TabItem(
           fontFamily: 'sofi',
           icon:Icon(
             CupertinoIcons.bell_fill,
             size: isPhone ? 20.sp : 25.sp, // Adjust icon size for iPad
-            color: Colors.blue,
+            color: buttoncolor,
           ),
           activeIcon: Icon(
             CupertinoIcons.bell_fill,
@@ -84,7 +84,7 @@ class _bottomnavbarState extends State<bottomnavbar> {
           icon:Icon(
             CupertinoIcons.house_fill,
             size: isPhone ? 20.sp : 25.sp, // Adjust icon size for iPad
-            color: Colors.blue,
+            color: buttoncolor,
           ),
           activeIcon:Icon(
             CupertinoIcons.house_fill,
@@ -98,7 +98,7 @@ class _bottomnavbarState extends State<bottomnavbar> {
           icon: Icon(
             CupertinoIcons.chat_bubble_text_fill,
             size: isPhone ? 21.sp : 25.sp, // Adjust icon size for iPad
-            color: Colors.blue,
+            color: buttoncolor,
           ),
           activeIcon: Icon(
             CupertinoIcons.chat_bubble_text_fill,

@@ -245,7 +245,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                                         SizedBox(height: 2.h),
                                                         SizedBox(height: 2.h),
                                                         Text(
-                                                          'Venue :',
+                                                          'Venue Name:',
                                                           style: TextStyle(
                                                               fontSize: 13.sp,
                                                               letterSpacing: 1,
@@ -336,7 +336,6 @@ class _ChatlistPageState extends State<ChatlistPage> {
                         ],
                       ),
                       SizedBox(height: 1.h),
-                      sel1 == 1 ? searchBox() : Container(),
                       sel1 == 1 ? SizedBox(height: 2.h) : SizedBox(height: 0.h),
                       Row(
                         mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -358,7 +357,8 @@ class _ChatlistPageState extends State<ChatlistPage> {
                               child: Column(
                                 crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
-                                  Text('Chat',
+                                  Text(
+                                      'General',
                                       style: TextStyle(
                                           fontSize: 14.sp,
                                           fontFamily: 'sofi',
@@ -403,216 +403,217 @@ class _ChatlistPageState extends State<ChatlistPage> {
                           ),
                         ],
                       ),
-                      _search.text != ""
-                          ? chatserchmodal?.data?.length == 0 ||
-                                  chatserchmodal?.data == null
-                              ? Container(
-                                  height: 50.h,
-                                  width: MediaQuery.of(context).size.width,
-                                  alignment: Alignment.center,
-                                  child: Text("No Suppliers found",
-                                      style: TextStyle(
-                                          fontSize: 16.sp,
-                                          fontWeight: FontWeight.bold,
-                                          letterSpacing: 1,
-                                          fontFamily: 'sofi',
-                                          color: Colors.black)))
-                              : Column(
-                                  children: [
-                                    for (int index = 0;
-                                        index <
-                                            (chatserchmodal?.data?.length ?? 0);
-                                        index++) ...[
-                                      InkWell(
-                                        onTap: () {
-                                          print(chatserchmodal
-                                              ?.data?[index].profile);
-                                          Get.to(Msg2(
-                                            id: chatserchmodal?.data?[index].id,
-                                            name: chatserchmodal
-                                                ?.data?[index].name,
-                                            img: chatserchmodal
-                                                ?.data?[index].profile,
-                                          ));
-                                        },
-                                        child: Container(
-                                          padding: EdgeInsets.symmetric(
-                                              horizontal: 3.w, vertical: 1.h),
-                                          margin: EdgeInsets.symmetric(
-                                              vertical: 1.h),
-                                          decoration: BoxDecoration(
-                                            borderRadius:
-                                                BorderRadius.circular(20),
-                                            color: Colors.white,
-                                          ),
-                                          child: Row(
-                                            mainAxisAlignment:
-                                                MainAxisAlignment.spaceBetween,
-                                            crossAxisAlignment:
-                                                CrossAxisAlignment.center,
-                                            children: [
-                                              Container(
-                                                margin: EdgeInsets.symmetric(
-                                                    horizontal: 1.w),
-                                                height: 15.w,
-                                                width: 15.w,
-                                                child: ClipRRect(
-                                                  borderRadius:
-                                                      BorderRadius.circular(90),
-                                                  child: CachedNetworkImage(
-                                                    fit: BoxFit.cover,
-                                                    imageUrl: chatserchmodal
-                                                            ?.data?[index]
-                                                            .profile ??
-                                                        "",
-                                                    progressIndicatorBuilder:
-                                                        (context, url,
-                                                                progress) =>
-                                                            CircularProgressIndicator(),
-                                                    errorWidget:
-                                                        (context, url, error) =>
-                                                            Image.asset(
-                                                      'assets/user.png',
-                                                      color: Colors.white,
-                                                    ),
-                                                  ),
-                                                ),
-                                              ),
-                                              // SizedBox(
-                                              //   width: 3.w,
-                                              // ),
-                                              Column(
-                                                crossAxisAlignment:
-                                                    CrossAxisAlignment.start,
-                                                mainAxisAlignment:
-                                                    MainAxisAlignment.center,
-                                                children: [
-                                                  Container(
-                                                    width: 68.w,
-                                                    child: Row(
-                                                      crossAxisAlignment:
-                                                          CrossAxisAlignment
-                                                              .center,
-                                                      mainAxisAlignment:
-                                                          MainAxisAlignment
-                                                              .spaceBetween,
-                                                      children: [
-                                                        Text(
-                                                          chatserchmodal
-                                                                          ?.data?[
-                                                                              index]
-                                                                          .name ==
-                                                                      "" ||
-                                                                  chatserchmodal
-                                                                          ?.data?[
-                                                                              index]
-                                                                          .name ==
-                                                                      null
-                                                              ? "N/A"
-                                                              : chatserchmodal
-                                                                      ?.data?[
-                                                                          index]
-                                                                      .name ??
-                                                                  "",
-                                                          style: TextStyle(
-                                                              fontSize: 16.sp,
-                                                              fontWeight:
-                                                                  FontWeight
-                                                                      .bold,
-                                                              letterSpacing: 1,
-                                                              fontFamily:
-                                                                  'sofi',
-                                                              color:
-                                                                  Colors.black),
-                                                        ),
-                                                        Text(
-                                                          chatserchmodal
-                                                                      ?.data?[
-                                                                          index]
-                                                                      .lastChatMessageInfo1 ==
-                                                                  null
-                                                              ? ""
-                                                              : DateFormat(
-                                                                      'HH:mm')
-                                                                  .format(DateTime.parse(chatserchmodal
-                                                                          ?.data?[
-                                                                              index]
-                                                                          .lastChatMessageInfo1
-                                                                          ?.createdAt ??
-                                                                      "")),
-                                                          style: TextStyle(
-                                                              fontSize: 10.sp,
-                                                              fontWeight:
-                                                                  FontWeight
-                                                                      .w400,
-                                                              fontFamily:
-                                                                  'sofi',
-                                                              color:
-                                                                  Colors.black),
-                                                        ),
-                                                      ],
-                                                    ),
-                                                  ),
-                                                  SizedBox(
-                                                    height: 1.h,
-                                                  ),
-                                                  SizedBox(
-                                                    width: 52.w,
-                                                    child: Text(
-                                                      chatserchmodal
-                                                                  ?.data?[index]
-                                                                  .lastChatMessageInfo1 ==
-                                                              null
-                                                          ? ""
-                                                          : chatserchmodal
-                                                                      ?.data?[
-                                                                          index]
-                                                                      .lastChatMessageInfo1
-                                                                      ?.messageType ==
-                                                                  "2"
-                                                              ? "Image"
-                                                              : chatserchmodal
-                                                                          ?.data?[
-                                                                              index]
-                                                                          .lastChatMessageInfo1
-                                                                          ?.messageType ==
-                                                                      "3"
-                                                                  ? "Video"
-                                                                  : chatserchmodal
-                                                                              ?.data?[
-                                                                                  index]
-                                                                              .lastChatMessageInfo1
-                                                                              ?.messageType ==
-                                                                          "4"
-                                                                      ? "File"
-                                                                      : chatserchmodal
-                                                                              ?.data?[index]
-                                                                              .lastChatMessageInfo1
-                                                                              ?.message ??
-                                                                          "",
-                                                      maxLines: 2,
-                                                      style: TextStyle(
-                                                          fontSize: 12.sp,
-                                                          fontWeight:
-                                                              FontWeight.w500,
-                                                          fontFamily: 'sofi',
-                                                          color:
-                                                              Colors.black54),
-                                                    ),
-                                                  )
-                                                ],
-                                              ),
-                                              // SizedBox(
-                                              //   width: 3.w,
-                                              // ),
-                                            ],
-                                          ),
-                                        ),
-                                      )
-                                    ]
-                                  ],
-                                )
-                          : Column(
+                      // _search.text != ""
+                      //     ? chatserchmodal?.data?.length == 0 ||
+                      //             chatserchmodal?.data == null
+                      //         ? Container(
+                      //             height: 50.h,
+                      //             width: MediaQuery.of(context).size.width,
+                      //             alignment: Alignment.center,
+                      //             child: Text("No Suppliers found",
+                      //                 style: TextStyle(
+                      //                     fontSize: 16.sp,
+                      //                     fontWeight: FontWeight.bold,
+                      //                     letterSpacing: 1,
+                      //                     fontFamily: 'sofi',
+                      //                     color: Colors.black)))
+                      //         : Column(
+                      //             children: [
+                      //               for (int index = 0;
+                      //                   index <
+                      //                       (chatserchmodal?.data?.length ?? 0);
+                      //                   index++) ...[
+                      //                 InkWell(
+                      //                   onTap: () {
+                      //                     print(chatserchmodal
+                      //                         ?.data?[index].profile);
+                      //                     Get.to(Msg2(
+                      //                       id: chatserchmodal?.data?[index].id,
+                      //                       name: chatserchmodal
+                      //                           ?.data?[index].name,
+                      //                       img: chatserchmodal
+                      //                           ?.data?[index].profile,
+                      //                     ));
+                      //                   },
+                      //                   child: Container(
+                      //                     padding: EdgeInsets.symmetric(
+                      //                         horizontal: 3.w, vertical: 1.h),
+                      //                     margin: EdgeInsets.symmetric(
+                      //                         vertical: 1.h),
+                      //                     decoration: BoxDecoration(
+                      //                       borderRadius:
+                      //                           BorderRadius.circular(20),
+                      //                       color: Colors.white,
+                      //                     ),
+                      //                     child: Row(
+                      //                       mainAxisAlignment:
+                      //                           MainAxisAlignment.spaceBetween,
+                      //                       crossAxisAlignment:
+                      //                           CrossAxisAlignment.center,
+                      //                       children: [
+                      //                         Container(
+                      //                           margin: EdgeInsets.symmetric(
+                      //                               horizontal: 1.w),
+                      //                           height: 15.w,
+                      //                           width: 15.w,
+                      //                           child: ClipRRect(
+                      //                             borderRadius:
+                      //                                 BorderRadius.circular(90),
+                      //                             child: CachedNetworkImage(
+                      //                               fit: BoxFit.cover,
+                      //                               imageUrl: chatserchmodal
+                      //                                       ?.data?[index]
+                      //                                       .profile ??
+                      //                                   "",
+                      //                               progressIndicatorBuilder:
+                      //                                   (context, url,
+                      //                                           progress) =>
+                      //                                       CircularProgressIndicator(),
+                      //                               errorWidget:
+                      //                                   (context, url, error) =>
+                      //                                       Image.asset(
+                      //                                 'assets/user.png',
+                      //                                 color: Colors.white,
+                      //                               ),
+                      //                             ),
+                      //                           ),
+                      //                         ),
+                      //                         // SizedBox(
+                      //                         //   width: 3.w,
+                      //                         // ),
+                      //                         Column(
+                      //                           crossAxisAlignment:
+                      //                               CrossAxisAlignment.start,
+                      //                           mainAxisAlignment:
+                      //                               MainAxisAlignment.center,
+                      //                           children: [
+                      //                             Container(
+                      //                               width: 68.w,
+                      //                               child: Row(
+                      //                                 crossAxisAlignment:
+                      //                                     CrossAxisAlignment
+                      //                                         .center,
+                      //                                 mainAxisAlignment:
+                      //                                     MainAxisAlignment
+                      //                                         .spaceBetween,
+                      //                                 children: [
+                      //                                   Text(
+                      //                                     chatserchmodal
+                      //                                                     ?.data?[
+                      //                                                         index]
+                      //                                                     .name ==
+                      //                                                 "" ||
+                      //                                             chatserchmodal
+                      //                                                     ?.data?[
+                      //                                                         index]
+                      //                                                     .name ==
+                      //                                                 null
+                      //                                         ? "N/A"
+                      //                                         : chatserchmodal
+                      //                                                 ?.data?[
+                      //                                                     index]
+                      //                                                 .name ??
+                      //                                             "",
+                      //                                     style: TextStyle(
+                      //                                         fontSize: 16.sp,
+                      //                                         fontWeight:
+                      //                                             FontWeight
+                      //                                                 .bold,
+                      //                                         letterSpacing: 1,
+                      //                                         fontFamily:
+                      //                                             'sofi',
+                      //                                         color:
+                      //                                             Colors.black),
+                      //                                   ),
+                      //                                   Text(
+                      //                                     chatserchmodal
+                      //                                                 ?.data?[
+                      //                                                     index]
+                      //                                                 .lastChatMessageInfo1 ==
+                      //                                             null
+                      //                                         ? ""
+                      //                                         : DateFormat(
+                      //                                                 'HH:mm')
+                      //                                             .format(DateTime.parse(chatserchmodal
+                      //                                                     ?.data?[
+                      //                                                         index]
+                      //                                                     .lastChatMessageInfo1
+                      //                                                     ?.createdAt ??
+                      //                                                 "")),
+                      //                                     style: TextStyle(
+                      //                                         fontSize: 10.sp,
+                      //                                         fontWeight:
+                      //                                             FontWeight
+                      //                                                 .w400,
+                      //                                         fontFamily:
+                      //                                             'sofi',
+                      //                                         color:
+                      //                                             Colors.black),
+                      //                                   ),
+                      //                                 ],
+                      //                               ),
+                      //                             ),
+                      //                             SizedBox(
+                      //                               height: 1.h,
+                      //                             ),
+                      //                             SizedBox(
+                      //                               width: 52.w,
+                      //                               child: Text(
+                      //                                 chatserchmodal
+                      //                                             ?.data?[index]
+                      //                                             .lastChatMessageInfo1 ==
+                      //                                         null
+                      //                                     ? ""
+                      //                                     : chatserchmodal
+                      //                                                 ?.data?[
+                      //                                                     index]
+                      //                                                 .lastChatMessageInfo1
+                      //                                                 ?.messageType ==
+                      //                                             "2"
+                      //                                         ? "Image"
+                      //                                         : chatserchmodal
+                      //                                                     ?.data?[
+                      //                                                         index]
+                      //                                                     .lastChatMessageInfo1
+                      //                                                     ?.messageType ==
+                      //                                                 "3"
+                      //                                             ? "Video"
+                      //                                             : chatserchmodal
+                      //                                                         ?.data?[
+                      //                                                             index]
+                      //                                                         .lastChatMessageInfo1
+                      //                                                         ?.messageType ==
+                      //                                                     "4"
+                      //                                                 ? "File"
+                      //                                                 : chatserchmodal
+                      //                                                         ?.data?[index]
+                      //                                                         .lastChatMessageInfo1
+                      //                                                         ?.message ??
+                      //                                                     "",
+                      //                                 maxLines: 2,
+                      //                                 style: TextStyle(
+                      //                                     fontSize: 12.sp,
+                      //                                     fontWeight:
+                      //                                         FontWeight.w500,
+                      //                                     fontFamily: 'sofi',
+                      //                                     color:
+                      //                                         Colors.black54),
+                      //                               ),
+                      //                             )
+                      //                           ],
+                      //                         ),
+                      //                         // SizedBox(
+                      //                         //   width: 3.w,
+                      //                         // ),
+                      //                       ],
+                      //                     ),
+                      //                   ),
+                      //                 )
+                      //               ]
+                      //             ],
+                      //           )
+                      //     :
+                      Column(
                               children: [
                                 SizedBox(height: 2.h),
                                 sel1 == 1
@@ -733,14 +734,14 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                                           chatlistmodal?.venue
                                                                       ?.lastChatMessageInfo ==
                                                                   null
-                                                              ? ""
+                                                              ? "N/A"
                                                               : DateFormat(
                                                                       'HH:mm')
                                                                   .format(DateTime.parse(chatlistmodal
                                                                           ?.venue
                                                                           ?.lastChatMessageInfo
                                                                           ?.createdAt ??
-                                                                      "")),
+                                                                      "N/A")),
                                                           style: TextStyle(
                                                               fontSize: 10.sp,
                                                               fontWeight:
@@ -762,7 +763,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                                       chatlistmodal?.venue
                                                                   ?.lastChatMessageInfo ==
                                                               null
-                                                          ? ""
+                                                          ? "N/A"
                                                           : chatlistmodal
                                                                       ?.venue
                                                                       ?.lastChatMessageInfo
@@ -785,7 +786,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                                                               ?.venue
                                                                               ?.lastChatMessageInfo
                                                                               ?.message ??
-                                                                          "",
+                                                                          "N/A",
                                                       maxLines: 2,
                                                       style: TextStyle(
                                                           fontSize: 12.sp,

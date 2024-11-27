@@ -28,9 +28,7 @@ class _SplashLogoState extends State<SplashLogo> {
         Get.to(
             userData?.user?.id == null || userData?.user?.id == ""
                 ? Get.to(LoginPage())
-                : Get.to(YellowHomeScreen(
-              sele: 1,
-            ))
+                : Get.to(YellowHomeScreen(sele: 1,))
            // LoginPage()
         );
       },

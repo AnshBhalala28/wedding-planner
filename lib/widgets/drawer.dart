@@ -21,7 +21,6 @@ import 'package:wedding_planner/Venue/My%20Events.dart';
 import 'package:wedding_planner/Venue/MyVenueDetailspages.dart';
 import 'package:wedding_planner/bookings/view%20all%20bookings.dart';
 import 'package:wedding_planner/chnages/myfavourites.dart';
-import 'package:wedding_planner/chnages/yellowHomePage.dart';
 import 'package:wedding_planner/itenrary/Add%20&%20View%20Itenrary.dart';
 import 'package:wedding_planner/itenrary/ExampleItnerary.dart';
 import 'package:wedding_planner/widgets/WebScreen.dart';
@@ -69,7 +68,7 @@ class _drawer1State extends State<drawer1> {
             width: MediaQuery.of(context).size.width,
             height: MediaQuery.of(context).size.height,
             // color: Colors.white,
-            color: Colors.blue,
+            color: bgcolor,
             // color: Colors.black,
             child: ListView(
               padding: EdgeInsets.zero,
@@ -110,7 +109,7 @@ class _drawer1State extends State<drawer1> {
                           },
                           icon: Icon(
                             Icons.arrow_back_ios,
-                            color: Colors.white,
+                            color: Colors.black,
                             size: 15.sp,
                           ))
                     ],
@@ -129,7 +128,7 @@ class _drawer1State extends State<drawer1> {
                               fontSize: 20.sp,
                               fontFamily: 'sofi',
                               letterSpacing: 1,
-                              color: Colors.white,
+                              color: Colors.black,
                               fontWeight: FontWeight.bold,
                             ),
                           ),
@@ -156,7 +155,7 @@ class _drawer1State extends State<drawer1> {
                                 padding: EdgeInsets.symmetric(horizontal: 3.w),
                                 child: Center(
                                   child: Text(
-                                    "Supplier", 
+                                    "Supplier",
                                     style: TextStyle(
                                       fontSize: 20.sp,
                                       fontFamily: 'sofi',
@@ -195,7 +194,7 @@ class _drawer1State extends State<drawer1> {
                                               fontSize: 20.sp,
                                               fontFamily: 'sofi',
                                               letterSpacing: 1,
-                                              color: Colors.white,
+                                              color: Colors.black,
                                               fontWeight: FontWeight.bold,
                                             ),
                                           ),
@@ -212,7 +211,7 @@ class _drawer1State extends State<drawer1> {
                                                   fontSize: 20.sp,
                                                   fontFamily: 'sofi',
                                                   letterSpacing: 1,
-                                                  color: Colors.white,
+                                                  color: Colors.black,
                                                   fontWeight: FontWeight.bold,
                                                 ),
                                               ),
@@ -229,7 +228,7 @@ class _drawer1State extends State<drawer1> {
                                                       fontSize: 20.sp,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
-                                                      color: Colors.white,
+                                                      color: Colors.black,
                                                       fontWeight:
                                                           FontWeight.bold,
                                                     ),
@@ -246,7 +245,7 @@ class _drawer1State extends State<drawer1> {
                                                       fontSize: 20.sp,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
-                                                      color: Colors.white,
+                                                      color: Colors.black,
                                                       fontWeight:
                                                           FontWeight.bold,
                                                     ),
@@ -265,7 +264,6 @@ class _drawer1State extends State<drawer1> {
                         ),
                         child: Stack(
                           children: [
-
                             // venue
                             Positioned(
                               top: 60.w,
@@ -284,7 +282,7 @@ class _drawer1State extends State<drawer1> {
                                   width: 24.w,
                                   decoration: BoxDecoration(
                                       shape: BoxShape.circle,
-                                      color: Colors.white),
+                                      color: buttoncolor),
                                   child: Column(
                                     crossAxisAlignment:
                                         CrossAxisAlignment.center,
@@ -293,7 +291,7 @@ class _drawer1State extends State<drawer1> {
                                       Icon(
                                         Icons.maps_home_work_outlined,
                                         size: 30.sp,
-                                        color: Colors.teal,
+                                        color: Colors.white,
                                       ),
                                       // Image.asset("assets/venue.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.green,),
                                       SizedBox(
@@ -302,18 +300,17 @@ class _drawer1State extends State<drawer1> {
                                       Text(
                                         "Venue",
                                         style: TextStyle(
-                                          fontSize: 10.sp,
-                                          fontFamily: 'sofi',
-                                          letterSpacing: 1,
-                                          fontWeight: FontWeight.bold,
-                                        ),
+                                            fontSize: 10.sp,
+                                            fontFamily: 'sofi',
+                                            letterSpacing: 1,
+                                            fontWeight: FontWeight.bold,
+                                            color: Colors.white),
                                       ),
                                     ],
                                   ),
                                 ),
                               ),
                             ),
-
 
                             // suppiler
                             Positioned(
@@ -333,7 +330,7 @@ class _drawer1State extends State<drawer1> {
                                   width: 24.w,
                                   decoration: BoxDecoration(
                                       shape: BoxShape.circle,
-                                      color: Colors.white),
+                                      color: buttoncolor),
                                   child: Column(
                                     crossAxisAlignment:
                                         CrossAxisAlignment.center,
@@ -342,7 +339,7 @@ class _drawer1State extends State<drawer1> {
                                       Icon(
                                         Icons.support_agent,
                                         size: 30.sp,
-                                        color: Colors.red,
+                                        color: Colors.white,
                                       ),
                                       // Image.asset("assets/supplier.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.red),
                                       SizedBox(
@@ -351,11 +348,11 @@ class _drawer1State extends State<drawer1> {
                                       Text(
                                         "Suppliers",
                                         style: TextStyle(
-                                          fontSize: 10.sp,
-                                          fontFamily: 'sofi',
-                                          letterSpacing: 1,
-                                          fontWeight: FontWeight.bold,
-                                        ),
+                                            fontSize: 10.sp,
+                                            fontFamily: 'sofi',
+                                            letterSpacing: 1,
+                                            fontWeight: FontWeight.bold,
+                                            color: Colors.white),
                                       ),
                                     ],
                                   ),
@@ -363,8 +360,8 @@ class _drawer1State extends State<drawer1> {
                               ),
                             ),
 
-
                             // home
+
                             // Positioned(
                             //   top: 32.w,
                             //   left: 35.w,
@@ -411,9 +408,10 @@ class _drawer1State extends State<drawer1> {
                             //   ),
                             // ),
 
+
+
+
                             //meetings
-
-
 
                             Positioned(
                               top: 35.w,
@@ -432,7 +430,7 @@ class _drawer1State extends State<drawer1> {
                                   width: 24.w,
                                   decoration: BoxDecoration(
                                       shape: BoxShape.circle,
-                                      color: Colors.white),
+                                      color: buttoncolor),
                                   child: Column(
                                     crossAxisAlignment:
                                         CrossAxisAlignment.center,
@@ -441,7 +439,7 @@ class _drawer1State extends State<drawer1> {
                                       Icon(
                                         Icons.people_alt_outlined,
                                         size: 27.sp,
-                                        color: Colors.purpleAccent,
+                                        color: Colors.white,
                                       ),
                                       // Image.asset("assets/meeting.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.blueAccent),
                                       SizedBox(
@@ -450,18 +448,17 @@ class _drawer1State extends State<drawer1> {
                                       Text(
                                         "Meetings",
                                         style: TextStyle(
-                                          fontSize: 10.sp,
-                                          fontFamily: 'sofi',
-                                          letterSpacing: 1,
-                                          fontWeight: FontWeight.bold,
-                                        ),
+                                            fontSize: 10.sp,
+                                            fontFamily: 'sofi',
+                                            letterSpacing: 1,
+                                            fontWeight: FontWeight.bold,
+                                            color: Colors.white),
                                       ),
                                     ],
                                   ),
                                 ),
                               ),
                             ),
-
 
                             //Itinerary
                             Positioned(
@@ -480,7 +477,7 @@ class _drawer1State extends State<drawer1> {
                                   width: 24.w,
                                   decoration: BoxDecoration(
                                       shape: BoxShape.circle,
-                                      color: Colors.white),
+                                      color: buttoncolor),
                                   child: Column(
                                     crossAxisAlignment:
                                         CrossAxisAlignment.center,
@@ -489,7 +486,7 @@ class _drawer1State extends State<drawer1> {
                                       Icon(
                                         Icons.emoji_transportation_outlined,
                                         size: 30.sp,
-                                        color: Colors.deepPurple,
+                                        color: Colors.white,
                                       ),
                                       // Image.asset("assets/meeting.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.blueAccent),
                                       SizedBox(
@@ -498,19 +495,17 @@ class _drawer1State extends State<drawer1> {
                                       Text(
                                         "Itinerary",
                                         style: TextStyle(
-                                          fontSize: 10.sp,
-                                          fontFamily: 'sofi',
-                                          letterSpacing: 1,
-                                          fontWeight: FontWeight.bold,
-                                        ),
+                                            fontSize: 10.sp,
+                                            fontFamily: 'sofi',
+                                            letterSpacing: 1,
+                                            fontWeight: FontWeight.bold,
+                                            color: Colors.white),
                                       ),
                                     ],
                                   ),
                                 ),
                               ),
                             ),
-
-
 
                             // My Event
                             Positioned(
@@ -529,7 +524,7 @@ class _drawer1State extends State<drawer1> {
                                   width: 30.w,
                                   decoration: BoxDecoration(
                                       shape: BoxShape.circle,
-                                      color: Colors.white),
+                                      color: buttoncolor),
                                   child: Column(
                                     crossAxisAlignment:
                                         CrossAxisAlignment.center,
@@ -538,24 +533,23 @@ class _drawer1State extends State<drawer1> {
                                       Icon(
                                         CupertinoIcons.calendar,
                                         size: 23.sp,
-                                        color: Colors.deepOrangeAccent,
+                                        color: Colors.white,
                                       ),
                                       SizedBox(height: 0.5.h),
                                       Text(
                                         "My Event",
                                         style: TextStyle(
-                                          fontSize: 10.sp,
-                                          fontFamily: 'sofi',
-                                          letterSpacing: 1,
-                                          fontWeight: FontWeight.bold,
-                                        ),
+                                            fontSize: 10.sp,
+                                            fontFamily: 'sofi',
+                                            letterSpacing: 1,
+                                            fontWeight: FontWeight.bold,
+                                            color: Colors.white),
                                       ),
                                     ],
                                   ),
                                 ),
                               ),
                             ),
-
 
                             // Others
                             Positioned(
@@ -575,7 +569,7 @@ class _drawer1State extends State<drawer1> {
                                   width: 24.w,
                                   decoration: BoxDecoration(
                                       shape: BoxShape.circle,
-                                      color: Colors.white),
+                                      color: buttoncolor),
                                   child: Column(
                                     crossAxisAlignment:
                                         CrossAxisAlignment.center,
@@ -584,7 +578,7 @@ class _drawer1State extends State<drawer1> {
                                       Icon(
                                         CupertinoIcons.app_badge,
                                         size: 25.sp,
-                                        color: Colors.blue,
+                                        color: Colors.white,
                                       ),
                                       // Image.asset("assets/chat.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.blue),
                                       SizedBox(
@@ -593,11 +587,11 @@ class _drawer1State extends State<drawer1> {
                                       Text(
                                         "Others",
                                         style: TextStyle(
-                                          fontSize: 10.sp,
-                                          fontFamily: 'sofi',
-                                          letterSpacing: 1,
-                                          fontWeight: FontWeight.bold,
-                                        ),
+                                            fontSize: 10.sp,
+                                            fontFamily: 'sofi',
+                                            letterSpacing: 1,
+                                            fontWeight: FontWeight.bold,
+                                            color: Colors.white),
                                       ),
                                     ],
                                   ),
@@ -605,12 +599,10 @@ class _drawer1State extends State<drawer1> {
                               ),
                             ),
 
-
-
                             // Settings
                             Positioned(
-                              bottom: 9.5.w,
-                              right: 80.w,
+                              bottom: 5.w,
+                              right: 38.5.w,
                               child: GestureDetector(
                                 onTap: () {
                                   setState(() {
@@ -624,7 +616,7 @@ class _drawer1State extends State<drawer1> {
                                   width: 24.w,
                                   decoration: BoxDecoration(
                                       shape: BoxShape.circle,
-                                      color: Colors.white),
+                                      color: buttoncolor),
                                   child: Column(
                                     crossAxisAlignment:
                                         CrossAxisAlignment.center,
@@ -633,7 +625,7 @@ class _drawer1State extends State<drawer1> {
                                       Icon(
                                         Icons.settings,
                                         size: 28.sp,
-                                        color: Colors.orange,
+                                        color: Colors.white,
                                       ),
                                       // Image.asset("assets/accomo.png",height: 12.w,width: 12.w,color: Colors.orange,fit: BoxFit.cover,),
                                       SizedBox(
@@ -643,11 +635,11 @@ class _drawer1State extends State<drawer1> {
                                         "Settings",
                                         textAlign: TextAlign.center,
                                         style: TextStyle(
-                                          fontSize: 10.sp,
-                                          fontFamily: 'sofi',
-                                          letterSpacing: 1,
-                                          fontWeight: FontWeight.bold,
-                                        ),
+                                            fontSize: 10.sp,
+                                            fontFamily: 'sofi',
+                                            letterSpacing: 1,
+                                            fontWeight: FontWeight.bold,
+                                            color: Colors.white),
                                       ),
                                     ],
                                   ),
@@ -657,8 +649,8 @@ class _drawer1State extends State<drawer1> {
 
                             // Accommodation New ADD
                             Positioned(
-                                bottom: 9.5.w,
-                                right: 13.w,
+                              bottom: 9.5.w,
+                              right: 13.w,
                               child: GestureDetector(
                                 onTap: () {
                                   setState(() {
@@ -672,30 +664,30 @@ class _drawer1State extends State<drawer1> {
                                   width: 24.w,
                                   decoration: BoxDecoration(
                                       shape: BoxShape.circle,
-                                      color: Colors.white),
+                                      color: buttoncolor),
                                   child: Column(
                                     crossAxisAlignment:
-                                    CrossAxisAlignment.center,
+                                        CrossAxisAlignment.center,
                                     mainAxisAlignment: MainAxisAlignment.center,
                                     children: [
                                       Icon(
                                         CupertinoIcons.home,
                                         size: 25.sp,
-                                        color: Colors.green,
+                                        color: Colors.white,
                                       ),
                                       // Image.asset("assets/accomo.png",height: 12.w,width: 12.w,color: Colors.orange,fit: BoxFit.cover,),
 
                                       Padding(
-                                        padding:  EdgeInsets.all(8.0),
+                                        padding: EdgeInsets.all(8.0),
                                         child: Text(
                                           "Accommodation",
                                           textAlign: TextAlign.center,
                                           style: TextStyle(
-                                            fontSize: 11.sp,
-                                            fontFamily: 'sofi',
-                                            letterSpacing: 1,
-                                            fontWeight: FontWeight.bold,
-                                          ),
+                                              fontSize: 11.sp,
+                                              fontFamily: 'sofi',
+                                              letterSpacing: 1,
+                                              fontWeight: FontWeight.bold,
+                                              color: Colors.white),
                                         ),
                                       ),
                                     ],
@@ -721,7 +713,7 @@ class _drawer1State extends State<drawer1> {
                                   width: 24.w,
                                   decoration: BoxDecoration(
                                       shape: BoxShape.circle,
-                                      color: Colors.white),
+                                      color: buttoncolor),
                                   child: Column(
                                     crossAxisAlignment:
                                         CrossAxisAlignment.center,
@@ -730,7 +722,7 @@ class _drawer1State extends State<drawer1> {
                                       Icon(
                                         CupertinoIcons.car_detailed,
                                         size: 25.sp,
-                                        color: Colors.pink,
+                                        color: Colors.white,
                                       ),
                                       // Image.asset("assets/accomo.png",height: 12.w,width: 12.w,color: Colors.orange,fit: BoxFit.cover,),
                                       SizedBox(
@@ -740,11 +732,11 @@ class _drawer1State extends State<drawer1> {
                                         "Delivery/Collection",
                                         textAlign: TextAlign.center,
                                         style: TextStyle(
-                                          fontSize: 10.sp,
-                                          fontFamily: 'sofi',
-                                          letterSpacing: 1,
-                                          fontWeight: FontWeight.bold,
-                                        ),
+                                            fontSize: 10.sp,
+                                            fontFamily: 'sofi',
+                                            letterSpacing: 1,
+                                            fontWeight: FontWeight.bold,
+                                            color: Colors.white),
                                       ),
                                     ],
                                   ),
@@ -752,9 +744,7 @@ class _drawer1State extends State<drawer1> {
                               ),
                             ),
 
-
-
-                          //   Contracts new ADD
+                            //   Contracts new ADD
                             Positioned(
                               top: 65.w,
                               right: 38.w,
@@ -771,26 +761,26 @@ class _drawer1State extends State<drawer1> {
                                   width: 24.w,
                                   decoration: BoxDecoration(
                                       shape: BoxShape.circle,
-                                      color: Colors.white),
+                                      color: buttoncolor),
                                   child: Column(
                                     crossAxisAlignment:
-                                    CrossAxisAlignment.center,
+                                        CrossAxisAlignment.center,
                                     mainAxisAlignment: MainAxisAlignment.center,
                                     children: [
                                       Icon(
                                         CupertinoIcons.calendar,
                                         size: 23.sp,
-                                        color: Colors.deepOrangeAccent,
+                                        color: Colors.white,
                                       ),
                                       SizedBox(height: 0.5.h),
                                       Text(
                                         "Contracts",
                                         style: TextStyle(
-                                          fontSize: 10.sp,
-                                          fontFamily: 'sofi',
-                                          letterSpacing: 1,
-                                          fontWeight: FontWeight.bold,
-                                        ),
+                                            fontSize: 10.sp,
+                                            fontFamily: 'sofi',
+                                            letterSpacing: 1,
+                                            fontWeight: FontWeight.bold,
+                                            color: Colors.white),
                                       ),
                                     ],
                                   ),
@@ -842,19 +832,18 @@ class _drawer1State extends State<drawer1> {
                                       children: [
                                         Icon(
                                           Icons.logout,
-                                          color: Colors.white,
+                                          color: Colors.black,
                                           size: 22.sp,
                                         ),
                                         SizedBox(
                                           width: 2.w,
                                         ),
-                                        Text(
-                                            "Logout",
+                                        Text("Logout",
                                             style: TextStyle(
                                               fontSize: 17.sp,
                                               fontWeight: FontWeight.bold,
                                               fontFamily: 'sofi',
-                                              color: Colors.white,
+                                              color: Colors.black,
                                             )),
                                       ],
                                     ),
@@ -897,7 +886,7 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color:buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -905,7 +894,7 @@ class _drawer1State extends State<drawer1> {
                     Icon(
                       Icons.home_work_outlined,
                       size: 25.sp,
-                      color: Colors.green,
+                      color: Colors.white,
                     ),
                     // Image.asset("assets/venue.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.green,),
                     SizedBox(
@@ -918,6 +907,7 @@ class _drawer1State extends State<drawer1> {
                         fontFamily: 'sofi',
                         letterSpacing: 1,
                         fontWeight: FontWeight.bold,
+                        color: Colors.white,
                       ),
                     ),
                   ],
@@ -938,7 +928,7 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -946,7 +936,7 @@ class _drawer1State extends State<drawer1> {
                     Icon(
                       Icons.chair_rounded,
                       size: 25.sp,
-                      color: Colors.red,
+                      color: Colors.white,
                     ),
                     // Image.asset("assets/supplier.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.red),
                     SizedBox(
@@ -960,6 +950,7 @@ class _drawer1State extends State<drawer1> {
                         fontFamily: 'sofi',
                         letterSpacing: 1,
                         fontWeight: FontWeight.bold,
+                        color: Colors.white,
                       ),
                     ),
                   ],
@@ -979,7 +970,7 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -987,7 +978,7 @@ class _drawer1State extends State<drawer1> {
                     Icon(
                       CupertinoIcons.calendar,
                       size: 25.sp,
-                      color: Colors.pink,
+                      color: Colors.white,
                     ),
                     // Image.asset("assets/accomo.png",height: 12.w,width: 12.w,color: Colors.orange,fit: BoxFit.cover,),
                     SizedBox(
@@ -1001,6 +992,7 @@ class _drawer1State extends State<drawer1> {
                         fontFamily: 'sofi',
                         letterSpacing: 1,
                         fontWeight: FontWeight.bold,
+                        color: Colors.white,
                       ),
                     ),
                   ],
@@ -1034,7 +1026,7 @@ class _drawer1State extends State<drawer1> {
                 height: 25.w,
                 width: 25.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -1042,7 +1034,7 @@ class _drawer1State extends State<drawer1> {
                     Icon(
                       Icons.home_work_outlined,
                       size: 25.sp,
-                      color: Colors.green,
+                      color: Colors.white,
                     ),
                     // Image.asset("assets/venue.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.green,),
                     SizedBox(
@@ -1057,7 +1049,7 @@ class _drawer1State extends State<drawer1> {
                           fontSize: 9.sp,
                           fontFamily: 'sofi',
                           letterSpacing: 1,
-                          fontWeight: FontWeight.bold,
+                          fontWeight: FontWeight.bold,     color: Colors.white,
                         ),
                       ),
                     ),
@@ -1078,7 +1070,7 @@ class _drawer1State extends State<drawer1> {
                 height: 25.w,
                 width: 25.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -1086,7 +1078,7 @@ class _drawer1State extends State<drawer1> {
                     Icon(
                       CupertinoIcons.calendar,
                       size: 25.sp,
-                      color: Colors.pink,
+                      color: Colors.white,
                     ),
                     // Image.asset("assets/accomo.png",height: 12.w,width: 12.w,color: Colors.orange,fit: BoxFit.cover,),
                     SizedBox(
@@ -1101,7 +1093,7 @@ class _drawer1State extends State<drawer1> {
                           fontSize: 9.sp,
                           fontFamily: 'sofi',
                           letterSpacing: 1,
-                          fontWeight: FontWeight.bold,
+                          fontWeight: FontWeight.bold,     color: Colors.white,
                         ),
                       ),
                     ),
@@ -1136,16 +1128,13 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(
-                      Icons.people_alt_outlined,
-                      size: 25.sp,
-                      color: Colors.red,
-                    ),
+                    Icon(Icons.people_alt_outlined,
+                        size: 25.sp, color: Colors.white),
                     // Image.asset("assets/supplier.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.red),
                     SizedBox(
                       height: 0.5.h,
@@ -1154,11 +1143,11 @@ class _drawer1State extends State<drawer1> {
                       "Meetings",
                       textAlign: TextAlign.center,
                       style: TextStyle(
-                        fontSize: 9.sp,
-                        fontFamily: 'sofi',
-                        letterSpacing: 1,
-                        fontWeight: FontWeight.bold,
-                      ),
+                          fontSize: 9.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white),
                     ),
                   ],
                 ),
@@ -1177,16 +1166,13 @@ class _drawer1State extends State<drawer1> {
                 height: 25.w,
                 width: 25.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(
-                      Icons.person_search_outlined,
-                      size: 25.sp,
-                      color: Colors.pink,
-                    ),
+                    Icon(Icons.person_search_outlined,
+                        size: 25.sp, color: Colors.white),
                     // Image.asset("assets/accomo.png",height: 12.w,width: 12.w,color: Colors.orange,fit: BoxFit.cover,),
                     SizedBox(
                       height: 0.5.h,
@@ -1197,11 +1183,11 @@ class _drawer1State extends State<drawer1> {
                         "Pending Meeting Requests",
                         textAlign: TextAlign.center,
                         style: TextStyle(
-                          fontSize: 9.sp,
-                          fontFamily: 'sofi',
-                          letterSpacing: 1,
-                          fontWeight: FontWeight.bold,
-                        ),
+                            fontSize: 9.sp,
+                            fontFamily: 'sofi',
+                            letterSpacing: 1,
+                            fontWeight: FontWeight.bold,
+                            color: Colors.white),
                       ),
                     ),
                   ],
@@ -1235,16 +1221,12 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(
-                      Icons.chair_rounded,
-                      size: 25.sp,
-                      color: Colors.red,
-                    ),
+                    Icon(Icons.chair_rounded, size: 25.sp, color: Colors.white),
                     // Image.asset("assets/supplier.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.red),
                     SizedBox(
                       height: 0.5.h,
@@ -1253,11 +1235,11 @@ class _drawer1State extends State<drawer1> {
                       "Example Itinerary",
                       textAlign: TextAlign.center,
                       style: TextStyle(
-                        fontSize: 9.sp,
-                        fontFamily: 'sofi',
-                        letterSpacing: 1,
-                        fontWeight: FontWeight.bold,
-                      ),
+                          fontSize: 9.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white),
                     ),
                   ],
                 ),
@@ -1276,16 +1258,13 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(
-                      Icons.emoji_transportation_rounded,
-                      size: 25.sp,
-                      color: Colors.pink,
-                    ),
+                    Icon(Icons.emoji_transportation_rounded,
+                        size: 25.sp, color: Colors.white),
                     // Image.asset("assets/accomo.png",height: 12.w,width: 12.w,color: Colors.orange,fit: BoxFit.cover,),
                     SizedBox(
                       height: 0.5.h,
@@ -1294,11 +1273,11 @@ class _drawer1State extends State<drawer1> {
                       "Upload my itinerary",
                       textAlign: TextAlign.center,
                       style: TextStyle(
-                        fontSize: 9.sp,
-                        fontFamily: 'sofi',
-                        letterSpacing: 1,
-                        fontWeight: FontWeight.bold,
-                      ),
+                          fontSize: 9.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white),
                     ),
                   ],
                 ),
@@ -1313,7 +1292,7 @@ class _drawer1State extends State<drawer1> {
   other() {
     return Container(
       height: 94.w,
-      width: 94 .w,
+      width: 94.w,
       child: Stack(
         children: [
           Positioned(
@@ -1328,15 +1307,16 @@ class _drawer1State extends State<drawer1> {
                 alignment: Alignment.center,
                 height: 24.w,
                 width: 24.w,
-                decoration: BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                decoration:
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
-                   crossAxisAlignment: CrossAxisAlignment.center,
-                   mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.center,
+                  mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     Icon(
                       Icons.favorite_outlined,
                       size: 25.sp,
-                      color: Colors.red,
+                      color: Colors.white,
                     ),
                     // Image.asset("assets/venue.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.green,),
                     SizedBox(
@@ -1345,11 +1325,11 @@ class _drawer1State extends State<drawer1> {
                     Text(
                       "My Favourite",
                       style: TextStyle(
-                        fontSize: 8.sp,
-                        fontFamily: 'sofi',
-                        letterSpacing: 1,
-                        fontWeight: FontWeight.bold,
-                      ),
+                          fontSize: 8.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white),
                     ),
                   ],
                 ),
@@ -1371,7 +1351,7 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -1379,7 +1359,7 @@ class _drawer1State extends State<drawer1> {
                     Icon(
                       Icons.chat,
                       size: 25.sp,
-                      color: Colors.blue,
+                      color: Colors.white,
                     ),
                     // Image.asset("assets/chat.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.blue),
                     SizedBox(
@@ -1388,11 +1368,11 @@ class _drawer1State extends State<drawer1> {
                     Text(
                       "Chat",
                       style: TextStyle(
-                        fontSize: 8.sp,
-                        fontFamily: 'sofi',
-                        letterSpacing: 1,
-                        fontWeight: FontWeight.bold,
-                      ),
+                          fontSize: 8.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white),
                     ),
                   ],
                 ),
@@ -1405,15 +1385,14 @@ class _drawer1State extends State<drawer1> {
             child: GestureDetector(
               onTap: () {
                 Get.back();
-                Get.to(BookingList()
-                );
+                Get.to(BookingList());
               },
               child: Container(
                 alignment: Alignment.center,
                 height: 28.w,
                 width: 28.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -1421,7 +1400,7 @@ class _drawer1State extends State<drawer1> {
                     Icon(
                       Icons.bookmark_outline,
                       size: 25.sp,
-                      color: Colors.orange,
+                      color: Colors.white,
                     ),
                     // Image.asset("assets/home.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.orange),
                     SizedBox(
@@ -1431,11 +1410,11 @@ class _drawer1State extends State<drawer1> {
                       "Booking Detail",
                       textAlign: TextAlign.center,
                       style: TextStyle(
-                        fontSize: 8.sp,
-                        fontFamily: 'sofi',
-                        letterSpacing: 1,
-                        fontWeight: FontWeight.bold,
-                      ),
+                          fontSize: 8.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white),
                     ),
                   ],
                 ),
@@ -1455,7 +1434,7 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -1463,7 +1442,7 @@ class _drawer1State extends State<drawer1> {
                     Icon(
                       Icons.room_preferences,
                       size: 25.sp,
-                      color: Colors.blue,
+                      color: Colors.white,
                     ),
                     // Image.asset("assets/chat.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.blue),
                     SizedBox(
@@ -1472,11 +1451,11 @@ class _drawer1State extends State<drawer1> {
                     Text(
                       "Room Detail",
                       style: TextStyle(
-                        fontSize: 8.sp,
-                        fontFamily: 'sofi',
-                        letterSpacing: 1,
-                        fontWeight: FontWeight.bold,
-                      ),
+                          fontSize: 8.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white),
                     ),
                   ],
                 ),
@@ -1495,16 +1474,13 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(
-                      Icons.attach_money_outlined,
-                      size: 25.sp,
-                      color: Colors.blue,
-                    ),
+                    Icon(Icons.attach_money_outlined,
+                        size: 25.sp, color: Colors.white),
                     // Image.asset("assets/accomo.png",height: 12.w,width: 12.w,color: Colors.orange,fit: BoxFit.cover,),
                     SizedBox(
                       height: 0.5.h,
@@ -1513,11 +1489,11 @@ class _drawer1State extends State<drawer1> {
                       "Budget",
                       textAlign: TextAlign.center,
                       style: TextStyle(
-                        fontSize: 8.sp,
-                        fontFamily: 'sofi',
-                        letterSpacing: 1,
-                        fontWeight: FontWeight.bold,
-                      ),
+                          fontSize: 8.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white),
                     ),
                   ],
                 ),
@@ -1525,9 +1501,7 @@ class _drawer1State extends State<drawer1> {
             ),
           ),
 
-
-        //   seettings
-
+          //   seettings
 
           Positioned(
             top: 60.w,
@@ -1542,16 +1516,13 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(
-                      CupertinoIcons.lock_circle,
-                      size: 23.sp,
-                      color: Colors.red,
-                    ),
+                    Icon(CupertinoIcons.lock_circle,
+                        size: 23.sp, color: Colors.white),
                     // Image.asset("assets/venue.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.green,),
                     SizedBox(
                       height: 0.5.h,
@@ -1562,11 +1533,11 @@ class _drawer1State extends State<drawer1> {
                         "Change Password",
                         textAlign: TextAlign.center,
                         style: TextStyle(
-                          fontSize: 8.sp,
-                          fontFamily: 'sofi',
-                          letterSpacing: 1,
-                          fontWeight: FontWeight.bold,
-                        ),
+                            fontSize: 8.sp,
+                            fontFamily: 'sofi',
+                            letterSpacing: 1,
+                            fontWeight: FontWeight.bold,
+                            color: Colors.white),
                       ),
                     ),
                   ],
@@ -1574,7 +1545,6 @@ class _drawer1State extends State<drawer1> {
               ),
             ),
           ),
-
 
           Positioned(
             top: 35.w,
@@ -1585,7 +1555,7 @@ class _drawer1State extends State<drawer1> {
                 Get.to(
                   Webviewscreen(
                     paymentsurl:
-                    'https://wedding.londontechequity.co.uk/portal',
+                        'https://wedding.londontechequity.co.uk/portal',
                     title: 'Privacy Policy',
                   ),
                 );
@@ -1595,16 +1565,13 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(
-                      CupertinoIcons.lock_shield,
-                      size: 23.sp,
-                      color: Colors.green,
-                    ),
+                    Icon(CupertinoIcons.lock_shield,
+                        size: 23.sp, color: Colors.white),
                     // Image.asset("assets/supplier.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.red),
                     SizedBox(
                       height: 0.5.h,
@@ -1613,11 +1580,11 @@ class _drawer1State extends State<drawer1> {
                       "Privacy Policy",
                       textAlign: TextAlign.center,
                       style: TextStyle(
-                        fontSize: 8.sp,
-                        fontFamily: 'sofi',
-                        letterSpacing: 1,
-                        fontWeight: FontWeight.bold,
-                      ),
+                          fontSize: 8.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white),
                     ),
                   ],
                 ),
@@ -1637,16 +1604,13 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(
-                      CupertinoIcons.person,
-                      size: 23.sp,
-                      color: Colors.blue,
-                    ),
+                    Icon(CupertinoIcons.person,
+                        size: 23.sp, color: Colors.white),
                     // Image.asset("assets/chat.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.blue),
                     SizedBox(
                       height: 0.5.h,
@@ -1654,11 +1618,11 @@ class _drawer1State extends State<drawer1> {
                     Text(
                       "My Profile",
                       style: TextStyle(
-                        fontSize: 8.sp,
-                        fontFamily: 'sofi',
-                        letterSpacing: 1,
-                        fontWeight: FontWeight.bold,
-                      ),
+                          fontSize: 8.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white),
                     ),
                   ],
                 ),
@@ -1674,7 +1638,7 @@ class _drawer1State extends State<drawer1> {
                 Get.to(
                   Webviewscreen(
                     paymentsurl:
-                    'https://wedding.londontechequity.co.uk/portal',
+                        'https://wedding.londontechequity.co.uk/portal',
                     title: 'User Policy',
                   ),
                 );
@@ -1683,16 +1647,13 @@ class _drawer1State extends State<drawer1> {
                 height: 25.w,
                 width: 24.w,
                 decoration:
-                BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(
-                      CupertinoIcons.doc_append,
-                      size: 21.sp,
-                      color: Colors.orange,
-                    ),
+                    Icon(CupertinoIcons.doc_append,
+                        size: 21.sp, color: Colors.white),
                     // Image.asset("assets/accomo.png",height: 12.w,width: 12.w,color: Colors.orange,fit: BoxFit.cover,),
                     SizedBox(
                       height: 0.5.h,
@@ -1701,20 +1662,17 @@ class _drawer1State extends State<drawer1> {
                       "User Policy",
                       textAlign: TextAlign.center,
                       style: TextStyle(
-                        fontSize: 8.sp,
-                        fontFamily: 'sofi',
-                        letterSpacing: 1,
-                        fontWeight: FontWeight.bold,
-                      ),
+                          fontSize: 8.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white),
                     ),
                   ],
                 ),
               ),
             ),
           )
-
-
-
         ],
       ),
     );
@@ -1741,16 +1699,13 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(
-                      CupertinoIcons.lock_circle,
-                      size: 23.sp,
-                      color: Colors.red,
-                    ),
+                    Icon(CupertinoIcons.lock_circle,
+                        size: 23.sp, color: Colors.white),
                     // Image.asset("assets/venue.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.green,),
                     SizedBox(
                       height: 0.5.h,
@@ -1761,11 +1716,11 @@ class _drawer1State extends State<drawer1> {
                         "Change Password",
                         textAlign: TextAlign.center,
                         style: TextStyle(
-                          fontSize: 8.sp,
-                          fontFamily: 'sofi',
-                          letterSpacing: 1,
-                          fontWeight: FontWeight.bold,
-                        ),
+                            fontSize: 8.sp,
+                            fontFamily: 'sofi',
+                            letterSpacing: 1,
+                            fontWeight: FontWeight.bold,
+                            color: Colors.white),
                       ),
                     ),
                   ],
@@ -1792,16 +1747,13 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(
-                      CupertinoIcons.lock_shield,
-                      size: 23.sp,
-                      color: Colors.green,
-                    ),
+                    Icon(CupertinoIcons.lock_shield,
+                        size: 23.sp, color: Colors.white),
                     // Image.asset("assets/supplier.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.red),
                     SizedBox(
                       height: 0.5.h,
@@ -1810,11 +1762,11 @@ class _drawer1State extends State<drawer1> {
                       "Privacy Policy",
                       textAlign: TextAlign.center,
                       style: TextStyle(
-                        fontSize: 8.sp,
-                        fontFamily: 'sofi',
-                        letterSpacing: 1,
-                        fontWeight: FontWeight.bold,
-                      ),
+                          fontSize: 8.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white),
                     ),
                   ],
                 ),
@@ -1834,16 +1786,13 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(
-                      CupertinoIcons.person,
-                      size: 23.sp,
-                      color: Colors.blue,
-                    ),
+                    Icon(CupertinoIcons.person,
+                        size: 23.sp, color: Colors.white),
                     // Image.asset("assets/chat.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.blue),
                     SizedBox(
                       height: 0.5.h,
@@ -1851,11 +1800,11 @@ class _drawer1State extends State<drawer1> {
                     Text(
                       "My Profile",
                       style: TextStyle(
-                        fontSize: 8.sp,
-                        fontFamily: 'sofi',
-                        letterSpacing: 1,
-                        fontWeight: FontWeight.bold,
-                      ),
+                          fontSize: 8.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white),
                     ),
                   ],
                 ),
@@ -1880,16 +1829,13 @@ class _drawer1State extends State<drawer1> {
                 height: 25.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(
-                      CupertinoIcons.doc_append,
-                      size: 21.sp,
-                      color: Colors.orange,
-                    ),
+                    Icon(CupertinoIcons.doc_append,
+                        size: 21.sp, color: Colors.white),
                     // Image.asset("assets/accomo.png",height: 12.w,width: 12.w,color: Colors.orange,fit: BoxFit.cover,),
                     SizedBox(
                       height: 0.5.h,
@@ -1898,11 +1844,11 @@ class _drawer1State extends State<drawer1> {
                       "User Policy",
                       textAlign: TextAlign.center,
                       style: TextStyle(
-                        fontSize: 8.sp,
-                        fontFamily: 'sofi',
-                        letterSpacing: 1,
-                        fontWeight: FontWeight.bold,
-                      ),
+                          fontSize: 8.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white),
                     ),
                   ],
                 ),
@@ -1935,16 +1881,12 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(
-                      Icons.people,
-                      size: 25.sp,
-                      color: Colors.green,
-                    ),
+                    Icon(Icons.people, size: 25.sp, color: Colors.white),
                     // Image.asset("assets/venue.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.green,),
                     SizedBox(
                       height: 0.5.h,
@@ -1952,11 +1894,11 @@ class _drawer1State extends State<drawer1> {
                     Text(
                       "My Suppliers",
                       style: TextStyle(
-                        fontSize: 9.sp,
-                        fontFamily: 'sofi',
-                        letterSpacing: 1,
-                        fontWeight: FontWeight.bold,
-                      ),
+                          fontSize: 9.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white),
                     ),
                   ],
                 ),
@@ -1976,16 +1918,12 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(
-                      Icons.person,
-                      size: 25.sp,
-                      color: Colors.deepOrangeAccent,
-                    ),
+                    Icon(Icons.person, size: 25.sp, color: Colors.white),
                     // Image.asset("assets/venue.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.green,),
                     SizedBox(
                       height: 0.5.h,
@@ -1994,11 +1932,11 @@ class _drawer1State extends State<drawer1> {
                       "Approved Suppliers",
                       textAlign: TextAlign.center,
                       style: TextStyle(
-                        fontSize: 9.sp,
-                        fontFamily: 'sofi',
-                        letterSpacing: 1,
-                        fontWeight: FontWeight.bold,
-                      ),
+                          fontSize: 9.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white),
                     ),
                   ],
                 ),
@@ -2018,16 +1956,12 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(
-                      Icons.support_agent,
-                      size: 25.sp,
-                      color: Colors.red,
-                    ),
+                    Icon(Icons.support_agent, size: 25.sp, color: Colors.white),
                     // Image.asset("assets/supplier.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.red),
                     SizedBox(
                       height: 0.5.h,
@@ -2038,11 +1972,11 @@ class _drawer1State extends State<drawer1> {
                         "Request Supplier",
                         textAlign: TextAlign.center,
                         style: TextStyle(
-                          fontSize: 9.sp,
-                          fontFamily: 'sofi',
-                          letterSpacing: 1,
-                          fontWeight: FontWeight.bold,
-                        ),
+                            fontSize: 9.sp,
+                            fontFamily: 'sofi',
+                            letterSpacing: 1,
+                            fontWeight: FontWeight.bold,
+                            color: Colors.white),
                       ),
                     ),
                   ],
@@ -2062,16 +1996,13 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(
-                      Icons.person_search_outlined,
-                      size: 25.sp,
-                      color: Colors.blue,
-                    ),
+                    Icon(Icons.person_search_outlined,
+                        size: 25.sp, color: Colors.white),
                     // Image.asset("assets/accomo.png",height: 12.w,width: 12.w,color: Colors.orange,fit: BoxFit.cover,),
                     SizedBox(
                       height: 0.5.h,
@@ -2080,11 +2011,11 @@ class _drawer1State extends State<drawer1> {
                       "Pending Supplier Requests",
                       textAlign: TextAlign.center,
                       style: TextStyle(
-                        fontSize: 9.sp,
-                        fontFamily: 'sofi',
-                        letterSpacing: 1,
-                        fontWeight: FontWeight.bold,
-                      ),
+                          fontSize: 9.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white),
                     ),
                   ],
                 ),
@@ -2140,7 +2071,4 @@ class _drawer1State extends State<drawer1> {
       }
     });
   }
-
-
-
 }

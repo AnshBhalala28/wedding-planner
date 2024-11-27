@@ -83,7 +83,7 @@ class _AllEventSpacesState extends State<AllEventSpaces> {
                               ),
                             )
                           : Container(
-                              height: more ? 57.h : 72.h,
+                              height: more ? 72.h : 72.h,
                               padding: EdgeInsets.symmetric(horizontal: 2.w),
                               child: ListView.builder(
                                 padding: EdgeInsets.zero,

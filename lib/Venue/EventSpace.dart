@@ -110,7 +110,7 @@ class _EventSpaceState extends State<EventSpace> {
                                         children: [
                                           Container(
                                             width: 90.w,
-                                            height: 10.h,
+                                            height: 12.h,
                                             padding: EdgeInsets.only(left: 2.w),
                                             decoration: BoxDecoration(
                                               borderRadius:
@@ -378,7 +378,7 @@ class _EventSpaceState extends State<EventSpace> {
                                           margin: EdgeInsets.symmetric(
                                               vertical: 0.5.h),
                                           width: 90.w,
-                                          height: 10.h,
+                                          height: 12.h,
                                           decoration: BoxDecoration(
                                             borderRadius:
                                                 BorderRadius.circular(15),

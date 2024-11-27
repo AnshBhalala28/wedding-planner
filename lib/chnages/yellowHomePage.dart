@@ -61,7 +61,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
     unreadnotiap();
     approvedsuppliers();
     checklistap();
-    // meetingap();
+    meetingap();
   }
 
   bool istap = false;
@@ -76,7 +76,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
       isLoading: isLoading,
       scaffold: Scaffold(
         resizeToAvoidBottomInset: false,
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         key: scaffoldKey10,
         extendBody: true,
         drawer: drawer1(),
@@ -861,7 +861,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                               fontWeight: FontWeight.bold,
                             ),
                           ))
-                          :Container(
+                          : Container(
                         height: 25.h,
                         child: ListView.builder(
                           padding: EdgeInsets.zero,
@@ -1026,7 +1026,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                           ),
                         ],
                       ),
-                      meetingmodal?.meetingsByDate == null ||
+                      meetingmodal?.meetingsByDate != null ||
                               meetingmodal?.meetingsByDate?.length == 0
                           ? Container(
                               height: 20.h,
@@ -1053,7 +1053,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                       viewmeetingapi(meetingmodal
                                               ?.meetingsByDate?[index].id ??
                                           "");
-                                      addmeetttttingdialog();
+
                                     },
                                     child: Container(
                                       padding: EdgeInsets.symmetric(
@@ -1527,212 +1527,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
     });
   }
 
-  addmeetttttingdialog() {
-    showModalBottomSheet(
-      backgroundColor: Colors.grey.shade100,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.only(
-          topRight: Radius.circular(15),
-          topLeft: Radius.circular(15),
-        ),
-      ),
-      context: context,
-      builder: (context) {
-        return Stack(
-          children: [
-            Container(
-                // width: 80.w,
-                // height: 70.h,
-                child: Padding(
-                    padding:
-                        EdgeInsets.symmetric(vertical: 2.h, horizontal: 3.w),
-                    child: SingleChildScrollView(
-                      child: Column(
-                        // mainAxisAlignment: MainAxisAlignment.start,
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        // mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Center(
-                            child: Text(
-                              "Meeting Detail",
-                              textAlign: TextAlign.center,
-                              style: TextStyle(
-                                  fontSize: 18.sp,
-                                  fontFamily: 'sofi',
-                                  color: Colors.blue,
-                                  fontWeight: FontWeight.bold,
-                                  height: 0.17.h,
-                                  letterSpacing: 1),
-                            ),
-                          ),
-                          SizedBox(height: 2.h),
-                          Row(
-                            children: [
-                              Icon(
-                                Icons.edit,
-                                color: Colors.blue,
-                                size: 15.sp,
-                              ),
-                              SizedBox(width: 2.w),
-                              Text(
-                                "State Date : ",
-                                textAlign: TextAlign.center,
-                                style: TextStyle(
-                                    fontSize: 16.sp,
-                                    fontFamily: 'sofi',
-                                    color: Colors.black,
-                                    fontWeight: FontWeight.bold,
-                                    height: 0.17.h,
-                                    letterSpacing: 1),
-                              ),
-                              SizedBox(width: 2.w),
-                              Text(
-                                viewmeetinmodal?.data?.startTime == "" ||
-                                        viewmeetinmodal?.data?.startTime == null
-                                    ? "N/A"
-                                    : viewmeetinmodal?.data?.startTime ?? "",
-                                textAlign: TextAlign.center,
-                                style: TextStyle(
-                                    fontSize: 14.sp,
-                                    fontFamily: 'sofi',
-                                    color: Colors.black.withOpacity(0.7),
-                                    fontWeight: FontWeight.bold,
-                                    height: 0.17.h,
-                                    letterSpacing: 1),
-                              ),
-                            ],
-                          ),
-                          SizedBox(height: 1.h),
-                          Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            mainAxisAlignment: MainAxisAlignment.start,
-                            children: [
-                              Row(
-                                children: [
-                                  Icon(
-                                    Icons.description,
-                                    color: Colors.blue,
-                                    size: 15.sp,
-                                  ),
-                                  SizedBox(width: 2.w),
-                                  Text(
-                                    "Description : ",
-                                    textAlign: TextAlign.center,
-                                    style: TextStyle(
-                                        fontSize: 16.sp,
-                                        fontFamily: 'sofi',
-                                        color: Colors.black,
-                                        fontWeight: FontWeight.bold,
-                                        height: 0.17.h,
-                                        letterSpacing: 1),
-                                  ),
-                                ],
-                              ),
-                              SizedBox(height: 1.h),
-                              Text(
-                                viewmeetinmodal?.data?.taskDesc == "" ||
-                                        viewmeetinmodal?.data?.taskDesc == null
-                                    ? "N/A"
-                                    : viewmeetinmodal?.data?.taskDesc ?? "",
-                                textAlign: TextAlign.center,
-                                style: TextStyle(
-                                    fontSize: 14.sp,
-                                    fontFamily: 'sofi',
-                                    color: Colors.black.withOpacity(0.7),
-                                    fontWeight: FontWeight.bold,
-                                    height: 0.17.h,
-                                    letterSpacing: 1),
-                              ),
-                            ],
-                          ),
-                          SizedBox(height: 2.h),
-                          Row(
-                            children: [
-                              Icon(
-                                Icons.calendar_month,
-                                color: Colors.blue,
-                                size: 15.sp,
-                              ),
-                              SizedBox(width: 2.w),
-                              Text(
-                                "Start Time : ",
-                                textAlign: TextAlign.center,
-                                style: TextStyle(
-                                    fontSize: 16.sp,
-                                    fontFamily: 'sofi',
-                                    color: Colors.black,
-                                    fontWeight: FontWeight.bold,
-                                    height: 0.17.h,
-                                    letterSpacing: 1),
-                              ),
-                              SizedBox(width: 2.w),
-                              Text(
-                                viewmeetinmodal?.data?.endTime == "" ||
-                                        viewmeetinmodal?.data?.endTime == null
-                                    ? "N/A"
-                                    : viewmeetinmodal?.data?.endTime ?? "",
-                                style: TextStyle(
-                                    fontSize: 16.sp,
-                                    fontFamily: 'sofi',
-                                    color: Colors.black,
-                                    fontWeight: FontWeight.bold,
-                                    height: 0.17.h,
-                                    letterSpacing: 1),
-                              ),
-                            ],
-                          ),
-                          SizedBox(height: 1.h),
-                          Row(
-                            children: [
-                              Icon(
-                                Icons.info,
-                                color: Colors.blue,
-                              ),
-                              SizedBox(width: 2.w),
-                              Text(
-                                "Status : ",
-                                textAlign: TextAlign.center,
-                                style: TextStyle(
-                                    fontSize: 16.sp,
-                                    fontFamily: 'sofi',
-                                    color: Colors.black.withOpacity(0.7),
-                                    fontWeight: FontWeight.bold,
-                                    height: 0.17.h,
-                                    letterSpacing: 1),
-                              ),
-                              SizedBox(width: 2.w),
-                              Text(
-                                viewmeetinmodal?.data?.isCompleted == "0"
-                                    ? "Pending"
-                                    : "Completed",
-                                textAlign: TextAlign.center,
-                                style: TextStyle(
-                                    fontSize: 14.sp,
-                                    fontFamily: 'sofi',
-                                    color: Colors.black.withOpacity(0.7),
-                                    fontWeight: FontWeight.bold,
-                                    height: 0.17.h,
-                                    letterSpacing: 1),
-                              ),
-                            ],
-                          ),
-                          SizedBox(height: 1.5.h),
-                        ],
-                      ),
-                    ))),
-            Positioned(
-                top: 1.1.h,
-                right: 0,
-                child: IconButton(
-                    onPressed: () {
-                      Get.back();
-                    },
-                    icon: Icon(CupertinoIcons.clear_circled_solid)))
-          ],
-        );
-      },
-    );
-  }
+
 
   viewmeetingapi(String value) {
     final Map<String, String> data = {};
@@ -1780,26 +1575,26 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
     });
   }
 
-  // meetingap() {
-  //   checkInternet().then((internet) async {
-  //     if (internet) {
-  //       taskprovider().meetingapi(date1[sel1!]).then((response) async {
-  //         meetingmodal = MeetingModal.fromJson(json.decode(response.body));
-  //         if (response.statusCode == 200 && viewpostmodal?.status == "1") {
-  //           setState(() {
-  //             isLoading = false;
-  //           });
-  //         } else {
-  //           setState(() {
-  //             isLoading = false;
-  //           });
-  //         }
-  //       });
-  //     } else {
-  //       buildErrorDialog(context, 'Error', "Internet Required");
-  //     }
-  //   });
-  // }
+  meetingap() {
+    checkInternet().then((internet) async {
+      if (internet) {
+        taskprovider().meetingapi(userData?.user?.id).then((response) async {
+          meetingmodal = MeetingModal.fromJson(json.decode(response.body));
+          if (response.statusCode == 200 && viewpostmodal?.status == "1") {
+            setState(() {
+              isLoading = false;
+            });
+          } else {
+            setState(() {
+              isLoading = false;
+            });
+          }
+        });
+      } else {
+        buildErrorDialog(context, 'Error', "Internet Required");
+      }
+    });
+  }
 
   showdetail() {
     showModalBottomSheet(
