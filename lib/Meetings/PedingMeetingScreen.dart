@@ -358,7 +358,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                                       Icon(
                                                         Icons.alarm,
                                                         size: 18.sp,
-                                                        color: Colors.blue,
+                                                        color: buttoncolor,
                                                       ),
                                                       SizedBox(
                                                         width: 1.w,

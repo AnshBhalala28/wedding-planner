@@ -56,7 +56,7 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
       isLoading: isLoading,
       scaffold: Scaffold(
         extendBody: true,
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         drawer: drawer1(),
         key: scaffoldKey23,
         body: isLoading
@@ -87,7 +87,7 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
                               height: 5.h,
                               width: 52.w,
                               decoration: BoxDecoration(
-                                  color: Colors.blue,
+                                  color: buttoncolor,
                                   borderRadius: BorderRadius.circular(90)),
                               child: Row(
                                 crossAxisAlignment: CrossAxisAlignment.center,
@@ -301,7 +301,7 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
                                                         height: 4.5.h,
                                                         width: 22.w,
                                                         decoration: BoxDecoration(
-                                                            color: Colors.blue,
+                                                            color: buttoncolor,
                                                             borderRadius:
                                                                 BorderRadius
                                                                     .circular(
@@ -338,7 +338,7 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
                                                         height: 4.5.h,
                                                         width: 22.w,
                                                         decoration: BoxDecoration(
-                                                            color: Colors.blue,
+                                                            color: buttoncolor,
                                                             borderRadius:
                                                                 BorderRadius
                                                                     .circular(
@@ -389,7 +389,7 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
                                       height: 5.h,
                                       width: 38.w,
                                       decoration: BoxDecoration(
-                                          color: Colors.blue,
+                                          color: buttoncolor,
                                           borderRadius:
                                               BorderRadius.circular(90)),
                                       child: Text(

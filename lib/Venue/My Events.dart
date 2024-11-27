@@ -1024,7 +1024,7 @@ class _My_EventState extends State<My_Event> {
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(7),
-                                                        color: Colors.blue),
+                                                        color:buttoncolor),
                                                     child: Icon(
                                                       CupertinoIcons.mail,
                                                       color: Colors.white,
@@ -1044,7 +1044,7 @@ class _My_EventState extends State<My_Event> {
                                                         'Event Email : ',
                                                         style: TextStyle(
                                                             fontSize: 17.sp,
-                                                            color: Colors.blue,
+                                                            color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
                                                             fontWeight:
@@ -1115,7 +1115,7 @@ class _My_EventState extends State<My_Event> {
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(7),
-                                                        color: Colors.blue),
+                                                        color: buttoncolor),
                                                     child: Icon(
                                                       CupertinoIcons.phone,
                                                       color: Colors.white,
@@ -1135,7 +1135,7 @@ class _My_EventState extends State<My_Event> {
                                                         'Contact : ',
                                                         style: TextStyle(
                                                             fontSize: 17.sp,
-                                                            color: Colors.blue,
+                                                            color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
                                                             fontWeight:
@@ -1201,7 +1201,7 @@ class _My_EventState extends State<My_Event> {
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(7),
-                                                        color: Colors.blue),
+                                                        color: buttoncolor),
                                                     child: Icon(
                                                       CupertinoIcons
                                                           .person_2_square_stack,
@@ -1222,7 +1222,7 @@ class _My_EventState extends State<My_Event> {
                                                         'Guests : ',
                                                         style: TextStyle(
                                                             fontSize: 17.sp,
-                                                            color: Colors.blue,
+                                                            color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
                                                             fontWeight:
@@ -1288,7 +1288,7 @@ class _My_EventState extends State<My_Event> {
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(7),
-                                                        color: Colors.blue),
+                                                        color: buttoncolor),
                                                     child: Icon(
                                                       Icons
                                                           .bedroom_baby_outlined,
@@ -1309,7 +1309,7 @@ class _My_EventState extends State<My_Event> {
                                                         'Furniture Required :',
                                                         style: TextStyle(
                                                             fontSize: 17.sp,
-                                                            color: Colors.blue,
+                                                            color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
                                                             fontWeight:
@@ -1375,7 +1375,7 @@ class _My_EventState extends State<My_Event> {
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(7),
-                                                        color: Colors.blue),
+                                                        color: buttoncolor),
                                                     child: Icon(
                                                       Icons.people_alt_outlined,
                                                       color: Colors.white,
@@ -1395,7 +1395,7 @@ class _My_EventState extends State<My_Event> {
                                                         'Venue coordinator :',
                                                         style: TextStyle(
                                                             fontSize: 17.sp,
-                                                            color: Colors.blue,
+                                                            color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
                                                             fontWeight:
@@ -1444,7 +1444,7 @@ class _My_EventState extends State<My_Event> {
                                               'Team Members : ',
                                               style: TextStyle(
                                                   fontSize: 17.sp,
-                                                  color: Colors.blue,
+                                                  color: buttoncolor,
                                                   fontFamily: 'sofi',
                                                   letterSpacing: 1,
                                                   fontWeight: FontWeight.bold),
@@ -1534,8 +1534,7 @@ class _My_EventState extends State<My_Event> {
                                                               style: TextStyle(
                                                                   fontSize:
                                                                       17.sp,
-                                                                  color: Colors
-                                                                      .blue,
+                                                                  color: buttoncolor,
                                                                   fontFamily:
                                                                       'sofi',
                                                                   letterSpacing:

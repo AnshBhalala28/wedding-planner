@@ -45,7 +45,7 @@ class _MyDeliveriesCollentionsState extends State<MyDeliveriesCollentions> {
     return commanScreen(
       isLoading: isLoad,
       scaffold: Scaffold(
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         key: scaffoldKey24,
         drawer: drawer1(),
         body: isLoad
@@ -200,7 +200,7 @@ class _MyDeliveriesCollentionsState extends State<MyDeliveriesCollentions> {
                                                             horizontal: 3.w,
                                                             vertical: 1.3.h),
                                                     decoration: BoxDecoration(
-                                                        color: Colors.blue,
+                                                        color: buttoncolor,
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(90)),

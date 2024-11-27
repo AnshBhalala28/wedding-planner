@@ -68,7 +68,7 @@ class _MySupsState extends State<MySups> {
       isLoading: isLoading,
       scaffold: Scaffold(
         extendBody: true,
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         drawer: drawer1(),
         key: scaffoldKey25,
         body: isLoading
@@ -101,7 +101,7 @@ class _MySupsState extends State<MySups> {
                               height: 5.h,
                               width: 52.w,
                               decoration: BoxDecoration(
-                                  color: Colors.blue,
+                                  color: buttoncolor,
                                   borderRadius: BorderRadius.circular(90)),
                               child: Row(
                                 crossAxisAlignment: CrossAxisAlignment.center,
@@ -133,7 +133,7 @@ class _MySupsState extends State<MySups> {
                                 side: BorderSide(color: Colors.grey.shade300),
                                 borderRadius: BorderRadius.circular(10)),
                             icon: Icon(Icons.filter_alt_outlined,
-                                color: Colors.blue, size: 22.sp),
+                                color: buttoncolor, size: 22.sp),
                             itemBuilder: (context) {
                               return <PopupMenuEntry>[
                                 PopupMenuItem(
@@ -171,7 +171,7 @@ class _MySupsState extends State<MySups> {
                                                               fontSize: 15.sp,
                                                               letterSpacing: 1,
                                                               color:
-                                                                  Colors.blue),
+                                                              buttoncolor),
                                                         ),
                                                         InkWell(
                                                           onTap: () {
@@ -180,7 +180,7 @@ class _MySupsState extends State<MySups> {
                                                           child: Icon(
                                                               Icons.close,
                                                               color:
-                                                                  Colors.blue,size: 15.sp,),
+                                                              buttoncolor,size: 15.sp,),
                                                         ),
                                                       ],
                                                     ),
@@ -298,7 +298,7 @@ class _MySupsState extends State<MySups> {
                                     child: Text(
                                       'Supplier Type',
                                       style: TextStyle(
-                                        color: Colors.blue,
+                                        color: buttoncolor,
                                         fontSize: 13.sp,
                                         fontFamily: 'sofi',
                                         fontWeight: FontWeight.bold,

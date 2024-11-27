@@ -91,6 +91,7 @@ class _Check_listState extends State<Check_list> {
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
+        backgroundColor: bgcolor,
         key: scaffoldKey16,
         drawer: drawer1(),
         body: isLoading
@@ -138,7 +139,7 @@ class _Check_listState extends State<Check_list> {
                                             alignment: Alignment.center,
                                             decoration: BoxDecoration(
                                                 color: sel1 == index
-                                                    ? Colors.blue
+                                                    ? buttoncolor
                                                     : Colors.white,
                                                 borderRadius:
                                                     BorderRadius.circular(25)),
@@ -150,7 +151,7 @@ class _Check_listState extends State<Check_list> {
                                                     fontFamily: 'sofi',
                                                     color: sel1 == index
                                                         ? Colors.white
-                                                        : Colors.blue,
+                                                        : buttoncolor,
                                                     fontWeight: FontWeight.bold,
                                                     letterSpacing: 1)),
                                           ),

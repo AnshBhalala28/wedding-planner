@@ -62,7 +62,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
   Widget build(BuildContext context) {
     bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return Scaffold(
-      backgroundColor: Colors.grey.shade100,
+      backgroundColor: bgcolor,
       key: scaffoldKey28,
       drawer: drawer1(),
       body: Form(
@@ -95,7 +95,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
-                            color: Colors.blue),
+                            color: buttoncolor),
                       ),
                     ],
                   ),
@@ -164,7 +164,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
-                            color: Colors.blue),
+                            color: buttoncolor),
                       ),
                     ],
                   ),
@@ -236,7 +236,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
-                            color: Colors.blue),
+                            color: buttoncolor),
                       ),
                     ],
                   ),
@@ -307,7 +307,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
-                            color: Colors.blue),
+                            color: buttoncolor),
                       ),
                     ],
                   ),
@@ -393,7 +393,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
-                            color: Colors.blue),
+                            color: buttoncolor),
                       ),
                     ],
                   ),
@@ -464,7 +464,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
-                            color: Colors.blue),
+                            color: buttoncolor),
                       ),
                     ],
                   ),
@@ -694,7 +694,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
-                            color: Colors.blue),
+                            color: buttoncolor),
                       ),
                       InkWell(
                         onTap: () async {
@@ -709,7 +709,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                           width: 48.w,
                           alignment: Alignment.center,
                           decoration: BoxDecoration(
-                            color: Colors.blue,
+                            color: buttoncolor,
                             borderRadius: BorderRadius.circular(25.sp),
                           ),
                           child: Text(
@@ -764,7 +764,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
-                            color: Colors.blue),
+                            color: buttoncolor),
                       ),
                       InkWell(
                         onTap: () async {
@@ -791,7 +791,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                           width: 40.w,
                           alignment: Alignment.center,
                           decoration: BoxDecoration(
-                            color: Colors.blue,
+                            color: buttoncolor,
                             borderRadius: BorderRadius.circular(25.sp),
                           ),
                           child: Text(
@@ -977,7 +977,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                     width: 90.w,
                     height: 6.h,
                     decoration: BoxDecoration(
-                      color: Colors.blue,
+                      color: buttoncolor,
                       borderRadius: BorderRadius.circular(25.sp),
                     ),
                     child: Center(

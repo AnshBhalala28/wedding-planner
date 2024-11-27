@@ -533,7 +533,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                       style: TextStyle(
                                           fontSize: 17.sp,
                                           fontFamily: 'sofi',
-                                          color: Colors.blue,
+                                          color: buttoncolor,
                                           fontWeight: FontWeight.bold,
                                           height: 0.17.h,
                                           letterSpacing: 1),
@@ -566,7 +566,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                     decoration: InputDecoration(
                                       prefixIcon: Icon(
                                         Icons.title,
-                                        color: Colors.blue,size: 15.sp,
+                                        color: buttoncolor,size: 15.sp,
                                       ),
                                       border: InputBorder.none,
                                       fillColor: Colors.white,
@@ -645,7 +645,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                         fontFamily: 'Meta1', fontSize: isPhone?10.sp:15.sp,),
                                     decoration: InputDecoration(
                                       prefixIcon: Icon(Icons.calendar_month,size: 15.sp,
-                                          color: Colors.blue),
+                                          color: buttoncolor),
                                       border: InputBorder.none,
                                       fillColor: Colors.white,
                                       filled: true,
@@ -701,7 +701,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                         hint: Row(
                                           children: [
                                             Icon(Icons.access_time_rounded,
-                                                color: Colors.blue,size: 15.sp,),
+                                                color: buttoncolor,size: 15.sp,),
                                             SizedBox(width: 4.w),
                                             Text(
                                               'Select Time',
@@ -761,7 +761,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                           decoration: InputDecoration(
                                             prefixIcon: Icon(
                                                 Icons.access_time_rounded,
-                                                color: Colors.blue,size: 15.sp,),
+                                                color: buttoncolor,size: 15.sp,),
                                             border: InputBorder.none,
                                             fillColor: Colors.white,
                                             filled: true,
@@ -818,7 +818,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                         hint: Row(
                                           children: [
                                             Icon(Icons.place_outlined,
-                                                color: Colors.blue,size: 15.sp,),
+                                                color: buttoncolor,size: 15.sp,),
                                             SizedBox(width: 4.w),
                                             Text(
                                               'Select Meeting Place',
@@ -937,7 +937,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                                   decoration: InputDecoration(
                                                     prefixIcon: Icon(
                                                       Icons.call,
-                                                      color: Colors.blue,size: 15.sp,
+                                                      color: buttoncolor,size: 15.sp,
                                                     ),
                                                     border: InputBorder.none,
                                                     fillColor: Colors.white,
@@ -1019,7 +1019,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                     decoration: InputDecoration(
                                       prefixIcon: Icon(
                                         Icons.description,
-                                        color: Colors.blue,size: 15.sp,
+                                        color: buttoncolor,size: 15.sp,
                                       ),
                                       border: InputBorder.none,
                                       fillColor: Colors.white,
@@ -1064,7 +1064,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                           alignment: Alignment.center,
                                           padding: EdgeInsets.all(2.5.w),
                                           decoration: BoxDecoration(
-                                              color: Colors.blue,
+                                              color: buttoncolor,
                                               borderRadius:
                                                   BorderRadius.circular(25)),
                                           child: Row(
