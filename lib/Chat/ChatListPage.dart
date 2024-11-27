@@ -84,7 +84,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
       isLoading: isLoading,
       scaffold: Scaffold(
         resizeToAvoidBottomInset: false,
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         bottomNavigationBar: bottomnavbar(selit: widget.sele),
         extendBody: true,
         drawer: drawer1(),
@@ -288,7 +288,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                                             decoration:
                                                                 BoxDecoration(
                                                               color:
-                                                                  Colors.blue,
+                                                                  buttoncolor,
                                                               borderRadius:
                                                                   BorderRadius
                                                                       .circular(
@@ -330,7 +330,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                   },
                                   child: Icon(
                                     Icons.add,
-                                    color: Colors.blue,
+                                    color: buttoncolor,
                                     size: 22.sp,
                                   ))
                         ],
@@ -352,7 +352,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                   vertical: 1.8.h, horizontal: 11.w),
                               alignment: Alignment.center,
                               decoration: BoxDecoration(
-                                  color: sel1 == 1 ? Colors.blue : Colors.white,
+                                  color: sel1 == 1 ? buttoncolor : Colors.white,
                                   borderRadius: BorderRadius.circular(25)),
                               margin: EdgeInsets.symmetric(horizontal: 2.w),
                               child: Column(
@@ -364,7 +364,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                           fontFamily: 'sofi',
                                           color: sel1 == 1
                                               ? Colors.white
-                                              : Colors.blue,
+                                              : buttoncolor,
                                           fontWeight: FontWeight.bold,
                                           letterSpacing: 1)),
                                 ],
@@ -382,7 +382,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                   vertical: 1.8.h, horizontal: 11.w),
                               alignment: Alignment.center,
                               decoration: BoxDecoration(
-                                  color: sel1 == 2 ? Colors.blue : Colors.white,
+                                  color: sel1 == 2 ? buttoncolor : Colors.white,
                                   borderRadius: BorderRadius.circular(25)),
                               margin: EdgeInsets.symmetric(horizontal: 2.w),
                               child: Column(
@@ -394,7 +394,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                           fontFamily: 'sofi',
                                           color: sel1 == 2
                                               ? Colors.white
-                                              : Colors.blue,
+                                              : buttoncolor,
                                           fontWeight: FontWeight.bold,
                                           letterSpacing: 1)),
                                 ],

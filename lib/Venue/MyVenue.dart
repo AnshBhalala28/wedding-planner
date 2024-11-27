@@ -53,7 +53,7 @@ class _VenueViewState extends State<VenueView> {
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         key: scaffoldKey27,
         drawer: drawer1(),
         body: isLoading
@@ -143,7 +143,7 @@ class _VenueViewState extends State<VenueView> {
                                                           borderRadius:
                                                               BorderRadius
                                                                   .circular(7),
-                                                          color: Colors.blue),
+                                                          color: buttoncolor),
                                                       child: Icon(
                                                         Icons.person,
                                                         color: Colors.white,
@@ -164,7 +164,7 @@ class _VenueViewState extends State<VenueView> {
                                                           style: TextStyle(
                                                               fontSize: 17.sp,
                                                               color:
-                                                                  Colors.blue,
+                                                              buttoncolor,
                                                               fontFamily:
                                                                   'sofi',
                                                               letterSpacing: 1,
@@ -240,7 +240,7 @@ class _VenueViewState extends State<VenueView> {
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 CupertinoIcons.mail,
                                                 color: Colors.white,
@@ -258,7 +258,7 @@ class _VenueViewState extends State<VenueView> {
                                                   'Venue Email : ',
                                                   style: TextStyle(
                                                       fontSize: 17.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:
@@ -321,7 +321,7 @@ class _VenueViewState extends State<VenueView> {
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 Icons.home,
                                                 color: Colors.white,
@@ -339,7 +339,7 @@ class _VenueViewState extends State<VenueView> {
                                                   'Venue Address : ',
                                                   style: TextStyle(
                                                       fontSize: 17.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:
@@ -399,7 +399,7 @@ class _VenueViewState extends State<VenueView> {
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 CupertinoIcons.phone,
                                                 color: Colors.white,
@@ -417,7 +417,7 @@ class _VenueViewState extends State<VenueView> {
                                                   'Contact : ',
                                                   style: TextStyle(
                                                       fontSize: 17.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:
@@ -477,7 +477,7 @@ class _VenueViewState extends State<VenueView> {
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 Icons.email_outlined,
                                                 color: Colors.white,
@@ -495,7 +495,7 @@ class _VenueViewState extends State<VenueView> {
                                                   'Event Email : ',
                                                   style: TextStyle(
                                                       fontSize: 17.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:

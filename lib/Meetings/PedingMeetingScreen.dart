@@ -73,7 +73,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         extendBody: true,
         drawer: drawer1(),
         key: scaffoldKey14,
@@ -171,7 +171,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                               width: 21.w,
                               child: Card(
                                   color: sel1 == index
-                                      ? Colors.blue
+                                      ? buttoncolor
                                       : Colors.white,
                                   shape: RoundedRectangleBorder(
                                       borderRadius: BorderRadius.circular(10)),
@@ -191,7 +191,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                             letterSpacing: 1,
                                             color: sel1 == index
                                                 ? Colors.white
-                                                : Colors.blue),
+                                                : buttoncolor),
                                       ),
                                       SizedBox(height: 0.5.h),
                                       Text(
@@ -225,7 +225,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                             letterSpacing: 1,
                                             color: sel1 == index
                                                 ? Colors.white
-                                                : Colors.blue),
+                                                : buttoncolor),
                                       ),
                                     ],
                                   )),

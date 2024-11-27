@@ -46,7 +46,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         extendBody: true,
         bottomNavigationBar: bottomnavbar(selit: 0),
         drawer: drawer1(),
@@ -70,7 +70,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
                               },
                               icon: Icon(
                                 Icons.arrow_back_ios_new_rounded,
-                                color: Colors.blue,
+                                color: buttoncolor,
                                 size: 18.sp,
                               )),
                           Text(
@@ -88,7 +88,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
                               },
                               icon: Icon(
                                 Icons.menu_rounded,
-                                color: Colors.blue,
+                                color: buttoncolor,
                                 size: 18.sp,
                               ))
                         ],
@@ -106,7 +106,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
                                 style: TextStyle(
                                 fontSize: 27.sp,
                                 fontFamily: 'sofi',
-                                color: Colors.blue,
+                                color: buttoncolor,
                                 letterSpacing: 1,
                                 fontWeight: FontWeight.bold,
                               ),
@@ -118,14 +118,13 @@ class _NotificationScreenState extends State<NotificationScreen> {
                               width: isPhone?17.w:16.w,
                               decoration:BoxDecoration(
                                   borderRadius: BorderRadius.circular(9000),
-                                  border:
-                                      Border.all(color: Colors.blue, width: 3)),
+                                  border: Border.all(color: Colors.blue, width: 3)),
                               child: ClipRRect(
                                 borderRadius: BorderRadius.circular(9000),
                                 child: CachedNetworkImage(
                                   fit: BoxFit.cover,
                                   imageUrl:
-                                      userprofile?.userDetails?.profileImg ??
+                                  userprofile?.userDetails?.profileImg ??
                                           "",
                                   progressIndicatorBuilder:
                                       (context, url, progress) => Center(
@@ -133,7 +132,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
                                       ),
                                   errorWidget: (context, url, error) =>
                                       Image.asset(
-                                    'assets/user.png',
+                                    'assets/newlogo.jpeg',
                                   ),
                                 ),
                               ),

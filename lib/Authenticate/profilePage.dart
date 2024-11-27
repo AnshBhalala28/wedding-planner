@@ -55,8 +55,8 @@ class _MyProfileState extends State<MyProfile> {
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
+        backgroundColor: bgcolor,
         extendBody: true,
-
         resizeToAvoidBottomInset: false,
         drawer: drawer1(),
         key: scaffoldKey2,
@@ -66,7 +66,7 @@ class _MyProfileState extends State<MyProfile> {
             : Container(
                 decoration: BoxDecoration(
                     image:  DecorationImage(
-                  image:    isPhone?AssetImage(
+                  image: isPhone?AssetImage(
                     'assets/profile.png',
                   ):AssetImage(
                     'assets/bgch.png',
@@ -401,7 +401,7 @@ class _MyProfileState extends State<MyProfile> {
                           height: 5.5.h,
                           width: 40.w,
                           decoration: BoxDecoration(
-                              color: Colors.blue,
+                              color: buttoncolor,
                               borderRadius: BorderRadius.circular(90)),
                           child: Text(
                             'Edit Profile',
@@ -442,7 +442,7 @@ class _MyProfileState extends State<MyProfile> {
                                           decoration: BoxDecoration(
                                               borderRadius:
                                                   BorderRadius.circular(7),
-                                              color: Colors.blue),
+                                              color: buttoncolor),
                                           child: Icon(
                                             CupertinoIcons.money_dollar,
                                             color: Colors.white,
@@ -497,7 +497,7 @@ class _MyProfileState extends State<MyProfile> {
                                           decoration: BoxDecoration(
                                               borderRadius:
                                                   BorderRadius.circular(7),
-                                              color: Colors.blue),
+                                              color: buttoncolor),
                                           child: Icon(
                                             Icons.bookmark_outline_rounded,
                                             color: Colors.white,
@@ -553,7 +553,7 @@ class _MyProfileState extends State<MyProfile> {
                                           decoration: BoxDecoration(
                                               borderRadius:
                                                   BorderRadius.circular(7),
-                                              color: Colors.blue),
+                                              color: buttoncolor),
                                           child: Icon(
                                             CupertinoIcons.phone,
                                             color: Colors.white,
@@ -606,7 +606,8 @@ class _MyProfileState extends State<MyProfile> {
                                       decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(7),
-                                          color: Colors.blue),
+                                          color: buttoncolor
+                                      ),
                                       child: Icon(
                                         CupertinoIcons.home,
                                         color: Colors.white,
@@ -700,7 +701,7 @@ class _MyProfileState extends State<MyProfile> {
     letterSpacing: 2,
   );
   TextStyle mail = TextStyle(
-    color: Colors.blue,
+    color: buttoncolor,
     fontSize: 14.sp,
     fontFamily: 'sofi',
     fontWeight: FontWeight.w600,

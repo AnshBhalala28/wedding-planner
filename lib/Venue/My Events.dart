@@ -49,7 +49,7 @@ class _My_EventState extends State<My_Event> {
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         key: scaffoldKey27,
         drawer: drawer1(),
         body: isLoading
@@ -133,7 +133,8 @@ class _My_EventState extends State<My_Event> {
                                                                 BorderRadius
                                                                     .circular(
                                                                         7),
-                                                            color: Colors.blue),
+                                                            color: buttoncolor
+                                                        ),
                                                         child: Icon(
                                                           CupertinoIcons.person,
                                                           color: Colors.white,
@@ -154,7 +155,7 @@ class _My_EventState extends State<My_Event> {
                                                             style: TextStyle(
                                                                 fontSize: 17.sp,
                                                                 color:
-                                                                    Colors.blue,
+                                                                buttoncolor,
                                                                 fontFamily:
                                                                     'sofi',
                                                                 letterSpacing:
@@ -380,8 +381,7 @@ class _My_EventState extends State<My_Event> {
                                                                     BorderRadius
                                                                         .circular(
                                                                             7),
-                                                                color: Colors
-                                                                    .blue),
+                                                                color: buttoncolor),
                                                             child: Icon(
                                                               Icons
                                                                   .calendar_month,
@@ -404,8 +404,7 @@ class _My_EventState extends State<My_Event> {
                                                                 style: TextStyle(
                                                                     fontSize:
                                                                         17.sp,
-                                                                    color: Colors
-                                                                        .blue,
+                                                                    color: buttoncolor,
                                                                     fontFamily:
                                                                         'sofi',
                                                                     letterSpacing:
@@ -484,8 +483,7 @@ class _My_EventState extends State<My_Event> {
                                                                     BorderRadius
                                                                         .circular(
                                                                             7),
-                                                                color: Colors
-                                                                    .blue),
+                                                                color: buttoncolor),
                                                             child: Icon(
                                                               CupertinoIcons
                                                                   .info,
@@ -508,8 +506,7 @@ class _My_EventState extends State<My_Event> {
                                                                 style: TextStyle(
                                                                     fontSize:
                                                                         17.sp,
-                                                                    color: Colors
-                                                                        .blue,
+                                                                    color: buttoncolor,
                                                                     fontFamily:
                                                                         'sofi',
                                                                     letterSpacing:
@@ -591,8 +588,7 @@ class _My_EventState extends State<My_Event> {
                                                                     BorderRadius
                                                                         .circular(
                                                                             7),
-                                                                color: Colors
-                                                                    .blue),
+                                                                color: buttoncolor),
                                                             child: Icon(
                                                               CupertinoIcons
                                                                   .ellipsis_vertical_circle,
@@ -615,8 +611,7 @@ class _My_EventState extends State<My_Event> {
                                                                 style: TextStyle(
                                                                     fontSize:
                                                                         17.sp,
-                                                                    color: Colors
-                                                                        .blue,
+                                                                    color: buttoncolor,
                                                                     fontFamily:
                                                                         'sofi',
                                                                     letterSpacing:
@@ -698,8 +693,7 @@ class _My_EventState extends State<My_Event> {
                                                                 BorderRadius
                                                                     .circular(
                                                                     7),
-                                                                color: Colors
-                                                                    .blue),
+                                                                color: buttoncolor),
                                                             child: Icon(
                                                               CupertinoIcons
                                                                   .book_fill,
@@ -722,8 +716,7 @@ class _My_EventState extends State<My_Event> {
                                                                 style: TextStyle(
                                                                     fontSize:
                                                                     17.sp,
-                                                                    color: Colors
-                                                                        .blue,
+                                                                    color: buttoncolor,
                                                                     fontFamily:
                                                                     'sofi',
                                                                     letterSpacing:
@@ -805,8 +798,7 @@ class _My_EventState extends State<My_Event> {
                                                                 BorderRadius
                                                                     .circular(
                                                                     7),
-                                                                color: Colors
-                                                                    .blue),
+                                                                color: buttoncolor),
                                                             child: Icon(
                                                               CupertinoIcons
                                                                   .chat_bubble,
@@ -829,8 +821,7 @@ class _My_EventState extends State<My_Event> {
                                                                 style: TextStyle(
                                                                     fontSize:
                                                                     17.sp,
-                                                                    color: Colors
-                                                                        .blue,
+                                                                    color: buttoncolor,
                                                                     fontFamily:
                                                                     'sofi',
                                                                     letterSpacing:
@@ -882,7 +873,7 @@ class _My_EventState extends State<My_Event> {
                                                   'Event Space Timings :',
                                                   style: TextStyle(
                                                       fontSize: 17.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:
@@ -950,7 +941,7 @@ class _My_EventState extends State<My_Event> {
                                                                         decoration: BoxDecoration(
                                                                             borderRadius:
                                                                                 BorderRadius.circular(7),
-                                                                            color: Colors.blue),
+                                                                            color: buttoncolor),
                                                                         child:
                                                                             Icon(
                                                                           Icons
@@ -975,7 +966,7 @@ class _My_EventState extends State<My_Event> {
                                                                                 '',
                                                                             style: TextStyle(
                                                                                 fontSize: 17.sp,
-                                                                                color: Colors.blue,
+                                                                                color: buttoncolor,
                                                                                 fontFamily: 'sofi',
                                                                                 letterSpacing: 1,
                                                                                 fontWeight: FontWeight.bold),

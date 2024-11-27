@@ -47,7 +47,7 @@ class _AllEventSpacesState extends State<AllEventSpaces> {
       isLoading: isLoading,
       scaffold: Scaffold(
         extendBody: true,
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         drawer: drawer1(),
         key: scaffoldKey23,
         body: isLoading
@@ -234,7 +234,7 @@ class _AllEventSpacesState extends State<AllEventSpaces> {
                                                         EdgeInsets.symmetric(
                                                             horizontal: 2.w),
                                                     decoration: BoxDecoration(
-                                                        color: Colors.blue,
+                                                        color: buttoncolor,
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(90)),
@@ -282,7 +282,7 @@ class _AllEventSpacesState extends State<AllEventSpaces> {
                                       height: 5.h,
                                       width: 38.w,
                                       decoration: BoxDecoration(
-                                          color: Colors.blue,
+                                          color: buttoncolor,
                                           borderRadius:
                                               BorderRadius.circular(90)),
                                       child: Text(

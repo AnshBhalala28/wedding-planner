@@ -36,7 +36,7 @@ class _ChangePasswordState extends State<ChangePassword> {
       key: scaffoldKey1,
       extendBody: true,
       drawer: drawer1(),
-      backgroundColor: Colors.grey.shade100,
+      backgroundColor: bgcolor,
       body: SingleChildScrollView(
         child: Form(
           key: _formKey,
@@ -54,10 +54,22 @@ class _ChangePasswordState extends State<ChangePassword> {
                     }),
                 // headerwid(text: ""),
                 Container(
-                  height: 30.h,
-                  width: 100.w,
-                  child: Lottie.asset('assets/pl.json'),
+                    height:60.w,
+                    width: 60.w,
+                    decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(20.0)
+                    ),
+                    child: ClipRRect(
+                        borderRadius: BorderRadius.circular(20.0),
+                        child: Image.asset('assets/newlogo.jpeg')
+                    )
+                  // Lottie.asset('assets/pl.json'),
                 ),
+                // Container(
+                //   height: 30.h,
+                //   width: 100.w,
+                //   child: Lottie.asset('assets/pl.json'),
+                // ),
                 Row(
                   children: [
                     Text(
@@ -92,22 +104,22 @@ class _ChangePasswordState extends State<ChangePassword> {
                           decoration: InputDecoration(
                             hintText: 'Enter Old Password',
                             enabledBorder: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
                             disabledBorder: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
                             focusedBorder: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
                             border: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
-                            fillColor: Colors.white,
+                            fillColor: textfieldcolor,
                             filled: true,
                             errorStyle: TextStyle(
                                 fontSize: 12.sp,
@@ -156,21 +168,21 @@ class _ChangePasswordState extends State<ChangePassword> {
                           decoration: InputDecoration(
                             hintText: 'Enter New Password',
                             enabledBorder: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
                             disabledBorder: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
                             focusedBorder: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
-                            fillColor: Colors.white,
+                            fillColor: textfieldcolor,
                             filled: true,
                             border: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
                             errorStyle: TextStyle(
@@ -220,22 +232,22 @@ class _ChangePasswordState extends State<ChangePassword> {
                           decoration: InputDecoration(
                             hintText: 'Enter Confirm Password',
                             enabledBorder: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
                             disabledBorder: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
                             focusedBorder: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
                             border: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
-                            fillColor: Colors.white,
+                            fillColor: textfieldcolor,
                             filled: true,
                             errorStyle: TextStyle(
                                 fontSize: 12.sp,
@@ -277,7 +289,7 @@ class _ChangePasswordState extends State<ChangePassword> {
                     width: 90.w,
                     height: 7.h,
                     decoration: BoxDecoration(
-                      color: Colors.blue,
+                      color: buttoncolor,
                       borderRadius: BorderRadius.circular(25.sp),
                     ),
                     child: Center(

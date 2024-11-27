@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:sizer/sizer.dart';
 
+import '../widgets/const.dart';
 import '../widgets/drawer.dart';
 import '../widgets/headerwidget.dart';
 
@@ -17,7 +18,7 @@ class _ExampleItineraryState extends State<ExampleItinerary> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.grey.shade100,
+      backgroundColor: bgcolor,
       key: scaffoldKey165,
       drawer: drawer1(),
       body: SingleChildScrollView(

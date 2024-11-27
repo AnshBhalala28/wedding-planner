@@ -39,7 +39,7 @@ class _FloorDetalisScreenState extends State<FloorDetalisScreen> {
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         key: scaffoldKey26,
         drawer: drawer1(),
         body: isLoading

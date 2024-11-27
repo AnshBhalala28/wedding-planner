@@ -82,7 +82,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         extendBody: true,
         drawer: drawer1(),
         key: scaffoldKey14,
@@ -138,7 +138,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(25),
-                                          color: Colors.blue,
+                                          color: buttoncolor,
                                         ),
                                         child: Center(
                                             child: Icon(
@@ -187,7 +187,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                 width: 21.w,
                                 child: Card(
                                     color: sel1 == index
-                                        ? Colors.blue
+                                        ? buttoncolor
                                         : Colors.white,
                                     shape: RoundedRectangleBorder(
                                         borderRadius:
@@ -210,7 +210,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                               letterSpacing: 1,
                                               color: sel1 == index
                                                   ? Colors.white
-                                                  : Colors.blue),
+                                                  : buttoncolor),
                                         ),
                                         SizedBox(height: 0.5.h),
                                         Text(
@@ -244,7 +244,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                               letterSpacing: 1,
                                               color: sel1 == index
                                                   ? Colors.white
-                                                  : Colors.blue),
+                                                  : buttoncolor),
                                         ),
                                       ],
                                     )),

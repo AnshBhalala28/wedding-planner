@@ -1,4 +1,5 @@
 import 'package:connectivity/connectivity.dart';
+import 'package:flutter/material.dart';
 import 'package:wedding_planner/Modal/AddguestModal.dart';
 import 'package:wedding_planner/Modal/AddtobudgetModal.dart';
 import 'package:wedding_planner/Modal/AddtofavouriteModal.dart';
@@ -169,5 +170,12 @@ GetSuppliersServiceModal? getsuppliersservicemodal;
 PedingDeliveryCollecationModal? pedingseliverycollecationmodal;
 PedingMeetinModal? pedingmeetinmodal;
 ViewMeetinModal? viewmeetinmodal;
+
+
+/// color string
+const Color bgcolor = Color(0xffdae0db);
+const Color textfieldcolor = Color(0xffecf3ef);
+const Color buttoncolor = Color(0xff563C5B);
+
 
 const String baseUrl = 'https://wedding.londontechequity.co.uk/portal/api';

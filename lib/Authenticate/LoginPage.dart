@@ -30,6 +30,7 @@ class _LoginPageState extends State<LoginPage> {
   Widget build(BuildContext context) {
     bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return Scaffold(
+      backgroundColor: bgcolor,
       body: SingleChildScrollView(
         child: Form(
           key: _formKey,
@@ -49,17 +50,25 @@ class _LoginPageState extends State<LoginPage> {
                       child: Container(
                         child: Icon(
                           Icons.arrow_back_ios_new_rounded,
-                          color: Colors.blue,
+                          color: buttoncolor,
                           size: 23.sp,
                         ),
                       ),
                     ),
                   ],
                 ),
+                SizedBox(height: 3.h,),
                 Container(
-                  height: 30.h,
-                  width: 100.w,
-                  child: Lottie.asset('assets/pl.json'),
+                  height:60.w,
+                  width: 60.w,
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(20.0)
+                  ),
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.circular(20.0),
+                      child: Image.asset('assets/newlogo.jpeg')
+                  )
+                  // Lottie.asset('assets/pl.json'),
                 ),
                 SizedBox(
                   height: 2.h,
@@ -96,23 +105,23 @@ class _LoginPageState extends State<LoginPage> {
                             hintText: 'Enter Email Address',
                             enabledBorder: OutlineInputBorder(
                               borderSide: BorderSide(
-                                color: Colors.white,
+                                color: textfieldcolor,
                               ),
                               borderRadius: BorderRadius.circular(90),
                             ),
                             disabledBorder: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
                             focusedBorder: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
                             border: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
-                            fillColor: Colors.white,
+                            fillColor: textfieldcolor,
                             filled: true,
                             errorStyle: TextStyle(
                                 fontSize: 12.sp,
@@ -165,22 +174,22 @@ class _LoginPageState extends State<LoginPage> {
                           decoration: InputDecoration(
                             hintText: 'Enter Password',
                             enabledBorder: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
                             disabledBorder: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
                             focusedBorder: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
                             border: OutlineInputBorder(
-                              borderSide: BorderSide(color: Colors.white),
+                              borderSide: BorderSide(color: textfieldcolor),
                               borderRadius: BorderRadius.circular(90),
                             ),
-                            fillColor: Colors.white,
+                            fillColor: textfieldcolor,
                             filled: true,
                             errorStyle: TextStyle(
                                 fontSize: 12.sp,
@@ -228,7 +237,7 @@ class _LoginPageState extends State<LoginPage> {
                               letterSpacing: 1,
                               fontFamily: 'sofi',
                               fontWeight: FontWeight.bold,
-                              color: Colors.blue),
+                              color: buttoncolor),
                         ))
                   ],
                 ),
@@ -243,7 +252,7 @@ class _LoginPageState extends State<LoginPage> {
                     width: 90.w,
                     height: 7.h,
                     decoration: BoxDecoration(
-                      color: Colors.blue,
+                      color: buttoncolor,
                       borderRadius: BorderRadius.circular(25.sp),
                     ),
                     child: Center(

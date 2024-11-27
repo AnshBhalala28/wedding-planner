@@ -21,7 +21,7 @@ Widget header({
               },
               icon: Icon(
                 Icons.arrow_back_ios_new_rounded,
-                color: Colors.blue,
+                color: buttoncolor,
                 size: 18.sp,
               )),
           Text(
@@ -30,7 +30,7 @@ Widget header({
               fontSize: 15.sp,
               fontFamily: 'sofi',
               letterSpacing: 1,
-              color: Colors.blue,
+              color: buttoncolor,
               fontWeight: FontWeight.bold,
             ),
           ),
@@ -44,7 +44,7 @@ Widget header({
                     splashRadius: 20.0,
                     icon: Icon(
                       Icons.notifications_none_rounded,
-                      color: Colors.blue,
+                      color: buttoncolor,
                       size: 18.sp,
                     ),
                     onOpened: () {},
@@ -213,7 +213,7 @@ Widget header({
                   onPressed: callback1,
                   icon: Icon(
                     Icons.menu_rounded,
-                    color: Colors.blue,
+                    color: buttoncolor,
                     size: 18.sp,
                   )),
             ],

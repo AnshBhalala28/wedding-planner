@@ -54,7 +54,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         key: scaffoldKey27,
         drawer: drawer1(),
         body: isLoading
@@ -124,7 +124,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                           borderRadius:
                                                               BorderRadius
                                                                   .circular(7),
-                                                          color: Colors.blue),
+                                                          color: buttoncolor),
                                                       child: Icon(
                                                         Icons.downloading,
                                                         color: Colors.white,
@@ -145,7 +145,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                           style: TextStyle(
                                                               fontSize: 17.sp,
                                                               color:
-                                                                  Colors.blue,
+                                                              buttoncolor,
                                                               fontFamily:
                                                                   'sofi',
                                                               letterSpacing: 1,
@@ -239,7 +239,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                           borderRadius:
                                                               BorderRadius
                                                                   .circular(7),
-                                                          color: Colors.blue),
+                                                          color: buttoncolor),
                                                       child: Icon(
                                                         Icons.local_parking,
                                                         color: Colors.white,
@@ -260,7 +260,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                           style: TextStyle(
                                                               fontSize: 17.sp,
                                                               color:
-                                                                  Colors.blue,
+                                                              buttoncolor,
                                                               fontFamily:
                                                                   'sofi',
                                                               letterSpacing: 1,
@@ -338,7 +338,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 Icons.ac_unit,
                                                 color: Colors.white,
@@ -356,7 +356,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                   'Furniture : ',
                                                   style: TextStyle(
                                                       fontSize: 17.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:
@@ -425,7 +425,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 Icons.soap_outlined,
                                                 color: Colors.white,
@@ -443,7 +443,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                   'Kitchen/Bar : ',
                                                   style: TextStyle(
                                                       fontSize: 17.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:
@@ -512,7 +512,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 Icons.surround_sound,
                                                 color: Colors.white,
@@ -530,7 +530,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                   'Sound Restrictions : ',
                                                   style: TextStyle(
                                                       fontSize: 17.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:
@@ -599,7 +599,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 Icons.fire_extinguisher,
                                                 color: Colors.white,
@@ -617,7 +617,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                   'Firesafety Restrictions: ',
                                                   style: TextStyle(
                                                       fontSize: 17.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:
@@ -686,7 +686,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 Icons.time_to_leave_outlined,
                                                 color: Colors.white,
@@ -704,7 +704,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                   'Suppliers Timings: ',
                                                   style: TextStyle(
                                                       fontSize: 17.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:
@@ -773,7 +773,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 Icons.timelapse_rounded,
                                                 color: Colors.white,
@@ -791,7 +791,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                   'Guest Timings: ',
                                                   style: TextStyle(
                                                       fontSize: 17.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:
@@ -860,7 +860,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 Icons.hotel_class,
                                                 color: Colors.white,
@@ -878,7 +878,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                   'Accommodation Details: ',
                                                   style: TextStyle(
                                                       fontSize: 17.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:
@@ -947,7 +947,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 Icons.rice_bowl,
                                                 color: Colors.white,
@@ -965,7 +965,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                   'Rigging Allowed: ',
                                                   style: TextStyle(
                                                       fontSize: 17.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:

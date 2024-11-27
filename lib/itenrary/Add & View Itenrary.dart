@@ -1,6 +1,5 @@
 import 'dart:convert';
 import 'dart:io';
-
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/cupertino.dart';
@@ -12,7 +11,6 @@ import 'package:wedding_planner/Modal/deleteItineraryModal.dart';
 import 'package:wedding_planner/Modal/itienraryModal.dart';
 import 'package:wedding_planner/widgets/drawer.dart';
 import 'package:wedding_planner/widgets/load.dart';
-
 import '../Modal/itenraryUploadModal.dart';
 import '../Provider/taskprovider.dart';
 import '../widgets/buildErrorDialog.dart';
@@ -22,7 +20,6 @@ import 'Itenrary Details.dart';
 
 class AddViewItenrary extends StatefulWidget {
   const AddViewItenrary({super.key});
-
   @override
   State<AddViewItenrary> createState() => _AddViewItenraryState();
 }
@@ -45,7 +42,7 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         key: scaffoldKey16,
         drawer: drawer1(),
         body: isLoading
@@ -98,7 +95,7 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                                 crossAxisAlignment: CrossAxisAlignment.center,
                                 children: [
                                   Image.asset('assets/Upload.png',
-                                      height: 27.h, color: Colors.blue),
+                                      height: 27.h, color: buttoncolor),
                                   SizedBox(height: 3.h),
                                   Row(
                                     mainAxisAlignment: MainAxisAlignment.center,
@@ -109,7 +106,7 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                                       Text(
                                         'Upload Your File / Image',
                                         style: TextStyle(
-                                            color: Colors.blue,
+                                            color: buttoncolor,
                                             fontSize: 15.5.sp,
                                             fontFamily: 'sofi',
                                             fontWeight: FontWeight.bold),

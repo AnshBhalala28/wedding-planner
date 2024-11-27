@@ -67,7 +67,7 @@ class _EventSpaceState extends State<EventSpace> {
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         key: scaffoldKey27,
         drawer: drawer1(),
         body: isLoading
@@ -129,7 +129,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                       borderRadius:
                                                           BorderRadius.circular(
                                                               7),
-                                                      color: Colors.blue),
+                                                      color: buttoncolor),
                                                   child: Icon(
                                                     CupertinoIcons.person,
                                                     color: Colors.white,
@@ -147,7 +147,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                       'Event Space Name : ',
                                                       style: TextStyle(
                                                           fontSize: 17.sp,
-                                                          color: Colors.blue,
+                                                          color: buttoncolor,
                                                           fontFamily: 'sofi',
                                                           letterSpacing: 1,
                                                           fontWeight:
@@ -194,7 +194,7 @@ class _EventSpaceState extends State<EventSpace> {
                                       Text("Capacity : ",
                                           style: TextStyle(
                                               fontSize: 17.sp,
-                                              color: Colors.blue,
+                                              color: buttoncolor,
                                               fontFamily: 'sofi',
                                               letterSpacing: 1,
                                               fontWeight: FontWeight.bold))
@@ -236,7 +236,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                     borderRadius:
                                                         BorderRadius.circular(
                                                             7),
-                                                    color: Colors.blue),
+                                                    color: buttoncolor),
                                                 child: Icon(
                                                   CupertinoIcons.person_2,
                                                   color: Colors.white,
@@ -256,7 +256,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                         'Name :- ',
                                                         style: TextStyle(
                                                             fontSize: 17.sp,
-                                                            color: Colors.blue,
+                                                            color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
                                                             fontWeight:
@@ -300,7 +300,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                         'Capacity :- ',
                                                         style: TextStyle(
                                                             fontSize: 17.sp,
-                                                            color: Colors.blue,
+                                                            color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
                                                             fontWeight:
@@ -351,7 +351,7 @@ class _EventSpaceState extends State<EventSpace> {
                                       Text("Fixed furniture :- ",
                                           style: TextStyle(
                                               fontSize: 17.sp,
-                                              color: Colors.blue,
+                                              color: buttoncolor,
                                               fontFamily: 'sofi',
                                               letterSpacing: 1,
                                               fontWeight: FontWeight.bold))
@@ -396,7 +396,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                     borderRadius:
                                                         BorderRadius.circular(
                                                             7),
-                                                    color: Colors.blue),
+                                                    color: buttoncolor),
                                                 child: Icon(
                                                   CupertinoIcons.person_2,
                                                   color: Colors.white,
@@ -416,7 +416,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                         'Name :- ',
                                                         style: TextStyle(
                                                             fontSize: 17.sp,
-                                                            color: Colors.blue,
+                                                            color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
                                                             fontWeight:
@@ -460,7 +460,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                         'ItemDetails :- ',
                                                         style: TextStyle(
                                                             fontSize: 17.sp,
-                                                            color: Colors.blue,
+                                                            color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
                                                             fontWeight:
@@ -519,7 +519,7 @@ class _EventSpaceState extends State<EventSpace> {
                                 Text("Floor Plans : ",
                                     style: TextStyle(
                                         fontSize: 17.sp,
-                                        color: Colors.blue,
+                                        color: buttoncolor,
                                         fontFamily: 'sofi',
                                         letterSpacing: 1,
                                         fontWeight: FontWeight.bold))
@@ -610,7 +610,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                       maxLines: 2,
                                                       style: TextStyle(
                                                         fontFamily: 'pop',
-                                                        color: Colors.blue,
+                                                        color: buttoncolor,
                                                         fontWeight:
                                                             FontWeight.bold,
                                                         fontSize: 13.sp,
@@ -688,7 +688,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                             timeInSecForIosWeb:
                                                                 1,
                                                             backgroundColor:
-                                                                Colors.blue,
+                                                            buttoncolor,
                                                             textColor:
                                                                 Colors.white,
                                                             fontSize: 13.sp);
@@ -701,7 +701,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                       maxLines: 2,
                                                       style: TextStyle(
                                                         fontFamily: 'pop',
-                                                        color: Colors.blue,
+                                                        color:buttoncolor,
                                                         fontWeight:
                                                             FontWeight.bold,
                                                         fontSize: 13.sp,

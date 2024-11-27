@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:sizer/sizer.dart';
 import 'package:wedding_planner/widgets/drawer.dart';
 
+import '../widgets/const.dart';
 import '../widgets/headerwidget.dart';
 
 class MyEvent extends StatefulWidget {
@@ -41,7 +42,7 @@ class _MyEventState extends State<MyEvent> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.grey.shade100,
+      backgroundColor: bgcolor,
       key: scaffoldKey27,
       drawer: drawer1(),
       body: Padding(

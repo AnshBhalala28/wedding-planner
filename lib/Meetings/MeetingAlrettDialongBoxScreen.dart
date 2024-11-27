@@ -35,7 +35,7 @@ class _MeetingAlrettscreenState extends State<MeetingAlrettscreen> {
 
   addmeetingdialog() {
     showModalBottomSheet(
-      backgroundColor: Colors.grey.shade100,
+      backgroundColor: bgcolor,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.only(
           topRight: Radius.circular(15),
@@ -76,7 +76,7 @@ class _MeetingAlrettscreenState extends State<MeetingAlrettscreen> {
                             children: [
                               Icon(
                                 Icons.edit,
-                                color: Colors.blue,
+                                color: buttoncolor,
                               ),
                               SizedBox(width: 2.w),
                               Text(
@@ -113,7 +113,7 @@ class _MeetingAlrettscreenState extends State<MeetingAlrettscreen> {
                                 children: [
                                   Icon(
                                     Icons.description,
-                                    color: Colors.blue,
+                                    color: buttoncolor,
                                   ),
                                   SizedBox(width: 2.w),
                                   Text(
@@ -148,7 +148,7 @@ class _MeetingAlrettscreenState extends State<MeetingAlrettscreen> {
                             children: [
                               Icon(
                                 Icons.calendar_month,
-                                color: Colors.blue,
+                                color: buttoncolor,
                               ),
                               SizedBox(width: 2.w),
                               Text(
@@ -171,7 +171,7 @@ class _MeetingAlrettscreenState extends State<MeetingAlrettscreen> {
                             children: [
                               Icon(
                                 Icons.info,
-                                color: Colors.blue,
+                                color: buttoncolor,
                               ),
                               SizedBox(width: 2.w),
                               Text(
