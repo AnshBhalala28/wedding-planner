@@ -3,11 +3,12 @@ import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:flutter_spinkit/flutter_spinkit.dart';
 import 'package:keyboard_dismisser/keyboard_dismisser.dart';
 import 'package:modal_progress_hud_nsn/modal_progress_hud_nsn.dart';
+import 'package:wedding_planner/widgets/const.dart';
 
 void configLoading() {
   EasyLoading.instance
     ..displayDuration = const Duration(milliseconds: 2000)
-    ..indicatorType = EasyLoadingIndicatorType.fadingCircle
+    ..indicatorType = EasyLoadingIndicatorType.chasingDots
     ..loadingStyle = EasyLoadingStyle.dark
     ..indicatorSize = 45.0
     ..radius = 10.0
@@ -22,21 +23,21 @@ void configLoading() {
 }
 
 Widget spinKit = Container(
-  decoration: const BoxDecoration(
+  decoration:  BoxDecoration(
     borderRadius: BorderRadius.all(Radius.elliptical(15.0, 15.0)),
     gradient: LinearGradient(
       begin: Alignment(-1.0, 1.0),
       end: Alignment(1.0, -1.0),
       colors: <Color>[
-        Colors.blue,
-        Colors.blue,
+        buttoncolor,
+        buttoncolor,
       ],
     ),
     // color: buttonColor,
   ),
   width: 90.0,
   height: 90.0,
-  child: const SpinKitChasingDots(
+  child:  SpinKitChasingDots(
     color: Colors.white,
     size: 40.0,
   ),

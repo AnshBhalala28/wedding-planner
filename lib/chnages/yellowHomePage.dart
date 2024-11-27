@@ -149,7 +149,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                                 fontFamily: 'sofi',
                                                 fontWeight: FontWeight.bold,
                                                 letterSpacing: 1,
-                                                color: Colors.blue),
+                                                color: buttoncolor),
                                           ),
                                         ),
                                         IconButton(
@@ -159,7 +159,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                           },
                                           icon: Icon(
                                             Icons.menu_rounded,
-                                            color: Colors.blue,
+                                            color: buttoncolor,
                                             size: 23.sp,
                                           ),
                                         ),
@@ -172,8 +172,8 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                       children: [
                                         Icon(Icons.date_range_outlined,
                                             size: 15.sp,
-                                            color:
-                                                Colors.black.withOpacity(0.75)),
+                                            color: Colors.black
+                                        ),
                                         SizedBox(width: 2.w),
                                         Padding(
                                           padding: EdgeInsets.only(top: 0.4.h),
@@ -1052,7 +1052,8 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                     onTap: () {
                                       viewmeetingapi(meetingmodal
                                               ?.meetingsByDate?[index].id ??
-                                          "");
+                                          ""
+                                      );
 
                                     },
                                     child: Container(
@@ -1527,8 +1528,6 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
     });
   }
 
-
-
   viewmeetingapi(String value) {
     final Map<String, String> data = {};
     data['meeting_id'] = value.toString();
@@ -1831,7 +1830,6 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
       }
     });
   }
-
 
   delet(id) {
     showModalBottomSheet(
