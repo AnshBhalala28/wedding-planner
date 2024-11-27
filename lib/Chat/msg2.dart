@@ -832,7 +832,7 @@ class _Msg2State extends State<Msg2> {
                             decoration: BoxDecoration(
                                 color: Colors.white,
                                 borderRadius: BorderRadius.circular(25)),
-                            width: isPhone?68.w:71.w,
+                            width: isPhone?65.w:65.w,
                             child: TextField(
                               controller: _msg,
                               style: TextStyle(

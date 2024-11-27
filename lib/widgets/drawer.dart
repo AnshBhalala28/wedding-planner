@@ -265,9 +265,11 @@ class _drawer1State extends State<drawer1> {
                         ),
                         child: Stack(
                           children: [
+
+                            // venue
                             Positioned(
-                              top: 35.w,
-                              left: 5.w,
+                              top: 60.w,
+                              left: 13.w,
                               child: GestureDetector(
                                 onTap: () {
                                   setState(() {
@@ -311,9 +313,12 @@ class _drawer1State extends State<drawer1> {
                                 ),
                               ),
                             ),
+
+
+                            // suppiler
                             Positioned(
-                              top: 35.w,
-                              right: 5.w,
+                              top: 10.w,
+                              right: 13.5.w,
                               child: GestureDetector(
                                 onTap: () {
                                   setState(() {
@@ -357,54 +362,62 @@ class _drawer1State extends State<drawer1> {
                                 ),
                               ),
                             ),
+
+
+                            // home
+                            // Positioned(
+                            //   top: 32.w,
+                            //   left: 35.w,
+                            //   child: GestureDetector(
+                            //     onTap: () {
+                            //       Get.back();
+                            //       Get.offAll(YellowHomeScreen(
+                            //         sele: 1,
+                            //       ));
+                            //     },
+                            //     child: Container(
+                            //       alignment: Alignment.center,
+                            //       height: 30.w,
+                            //       width: 30.w,
+                            //       decoration: BoxDecoration(
+                            //           shape: BoxShape.circle,
+                            //           color: Colors.white),
+                            //       child: Column(
+                            //         crossAxisAlignment:
+                            //             CrossAxisAlignment.center,
+                            //         mainAxisAlignment: MainAxisAlignment.center,
+                            //         children: [
+                            //           Icon(
+                            //             Icons.home,
+                            //             size: 30.sp,
+                            //             color: Colors.indigoAccent,
+                            //           ),
+                            //           // Image.asset("assets/home.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.orange),
+                            //           SizedBox(
+                            //             height: 1.h,
+                            //           ),
+                            //           Text(
+                            //             "Home",
+                            //             style: TextStyle(
+                            //               fontSize: 12.sp,
+                            //               fontFamily: 'sofi',
+                            //               letterSpacing: 1,
+                            //               fontWeight: FontWeight.bold,
+                            //             ),
+                            //           ),
+                            //         ],
+                            //       ),
+                            //     ),
+                            //   ),
+                            // ),
+
+                            //meetings
+
+
+
                             Positioned(
-                              top: 32.w,
-                              left: 35.w,
-                              child: GestureDetector(
-                                onTap: () {
-                                  Get.back();
-                                  Get.offAll(YellowHomeScreen(
-                                    sele: 1,
-                                  ));
-                                },
-                                child: Container(
-                                  alignment: Alignment.center,
-                                  height: 30.w,
-                                  width: 30.w,
-                                  decoration: BoxDecoration(
-                                      shape: BoxShape.circle,
-                                      color: Colors.white),
-                                  child: Column(
-                                    crossAxisAlignment:
-                                        CrossAxisAlignment.center,
-                                    mainAxisAlignment: MainAxisAlignment.center,
-                                    children: [
-                                      Icon(
-                                        Icons.home,
-                                        size: 30.sp,
-                                        color: Colors.indigoAccent,
-                                      ),
-                                      // Image.asset("assets/home.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.orange),
-                                      SizedBox(
-                                        height: 1.h,
-                                      ),
-                                      Text(
-                                        "Home",
-                                        style: TextStyle(
-                                          fontSize: 12.sp,
-                                          fontFamily: 'sofi',
-                                          letterSpacing: 1,
-                                          fontWeight: FontWeight.bold,
-                                        ),
-                                      ),
-                                    ],
-                                  ),
-                                ),
-                              ),
-                            ),
-                            Positioned(
-                              top: 10.w,
-                              left: 13.5.w,
+                              top: 35.w,
+                              left: 5.w,
                               child: GestureDetector(
                                 onTap: () {
                                   setState(() {
@@ -448,6 +461,9 @@ class _drawer1State extends State<drawer1> {
                                 ),
                               ),
                             ),
+
+
+                            //Itinerary
                             Positioned(
                               left: 37.7.w,
                               child: GestureDetector(
@@ -493,9 +509,13 @@ class _drawer1State extends State<drawer1> {
                                 ),
                               ),
                             ),
+
+
+
+                            // My Event
                             Positioned(
-                              top: 10.w,
-                              right: 13.5.w,
+                              top: 30.w,
+                              left: 35.w,
                               child: GestureDetector(
                                 onTap: () {
                                   Get.back();
@@ -505,8 +525,8 @@ class _drawer1State extends State<drawer1> {
                                 },
                                 child: Container(
                                   alignment: Alignment.center,
-                                  height: 24.w,
-                                  width: 24.w,
+                                  height: 30.w,
+                                  width: 30.w,
                                   decoration: BoxDecoration(
                                       shape: BoxShape.circle,
                                       color: Colors.white),
@@ -535,9 +555,12 @@ class _drawer1State extends State<drawer1> {
                                 ),
                               ),
                             ),
+
+
+                            // Others
                             Positioned(
-                              bottom: 9.5.w,
-                              left: 13.w,
+                              top: 10.w,
+                              left: 13.5.w,
                               child: GestureDetector(
                                 onTap: () {
                                   setState(() {
@@ -581,9 +604,13 @@ class _drawer1State extends State<drawer1> {
                                 ),
                               ),
                             ),
+
+
+
+                            // Settings
                             Positioned(
                               bottom: 9.5.w,
-                              right: 13.w,
+                              right: 80.w,
                               child: GestureDetector(
                                 onTap: () {
                                   setState(() {
@@ -627,9 +654,60 @@ class _drawer1State extends State<drawer1> {
                                 ),
                               ),
                             ),
+
+                            // Accommodation New ADD
                             Positioned(
-                              bottom: 0.5.w,
-                              right: 38.w,
+                                bottom: 9.5.w,
+                                right: 13.w,
+                              child: GestureDetector(
+                                onTap: () {
+                                  setState(() {
+                                    show = !show;
+                                    vari = 7;
+                                  });
+                                  delivery();
+                                },
+                                child: Container(
+                                  height: 24.w,
+                                  width: 24.w,
+                                  decoration: BoxDecoration(
+                                      shape: BoxShape.circle,
+                                      color: Colors.white),
+                                  child: Column(
+                                    crossAxisAlignment:
+                                    CrossAxisAlignment.center,
+                                    mainAxisAlignment: MainAxisAlignment.center,
+                                    children: [
+                                      Icon(
+                                        CupertinoIcons.home,
+                                        size: 25.sp,
+                                        color: Colors.green,
+                                      ),
+                                      // Image.asset("assets/accomo.png",height: 12.w,width: 12.w,color: Colors.orange,fit: BoxFit.cover,),
+
+                                      Padding(
+                                        padding:  EdgeInsets.all(8.0),
+                                        child: Text(
+                                          "Accommodation",
+                                          textAlign: TextAlign.center,
+                                          style: TextStyle(
+                                            fontSize: 11.sp,
+                                            fontFamily: 'sofi',
+                                            letterSpacing: 1,
+                                            fontWeight: FontWeight.bold,
+                                          ),
+                                        ),
+                                      ),
+                                    ],
+                                  ),
+                                ),
+                              ),
+                            ),
+
+                            // Delivery/Collection
+                            Positioned(
+                              top: 35.w,
+                              right: 5.w,
                               child: GestureDetector(
                                 onTap: () {
                                   setState(() {
@@ -672,7 +750,53 @@ class _drawer1State extends State<drawer1> {
                                   ),
                                 ),
                               ),
-                            )
+                            ),
+
+
+
+                          //   Contracts new ADD
+                            Positioned(
+                              top: 65.w,
+                              right: 38.w,
+                              child: GestureDetector(
+                                onTap: () {
+                                  Get.back();
+                                  Get.to(
+                                    My_Event(),
+                                  );
+                                },
+                                child: Container(
+                                  alignment: Alignment.center,
+                                  height: 24.w,
+                                  width: 24.w,
+                                  decoration: BoxDecoration(
+                                      shape: BoxShape.circle,
+                                      color: Colors.white),
+                                  child: Column(
+                                    crossAxisAlignment:
+                                    CrossAxisAlignment.center,
+                                    mainAxisAlignment: MainAxisAlignment.center,
+                                    children: [
+                                      Icon(
+                                        CupertinoIcons.calendar,
+                                        size: 23.sp,
+                                        color: Colors.deepOrangeAccent,
+                                      ),
+                                      SizedBox(height: 0.5.h),
+                                      Text(
+                                        "Contracts",
+                                        style: TextStyle(
+                                          fontSize: 10.sp,
+                                          fontFamily: 'sofi',
+                                          letterSpacing: 1,
+                                          fontWeight: FontWeight.bold,
+                                        ),
+                                      ),
+                                    ],
+                                  ),
+                                ),
+                              ),
+                            ),
                           ],
                         ),
                       )
@@ -724,7 +848,8 @@ class _drawer1State extends State<drawer1> {
                                         SizedBox(
                                           width: 2.w,
                                         ),
-                                        Text("Logout",
+                                        Text(
+                                            "Logout",
                                             style: TextStyle(
                                               fontSize: 17.sp,
                                               fontWeight: FontWeight.bold,
@@ -1187,15 +1312,13 @@ class _drawer1State extends State<drawer1> {
 
   other() {
     return Container(
-      height: 86.w,
-      width: 86.w,
-      decoration: BoxDecoration(
-          shape: BoxShape.circle, color: Colors.white.withOpacity(0.4)),
+      height: 94.w,
+      width: 94 .w,
       child: Stack(
         children: [
           Positioned(
-            top: 11.w,
-            left: 19.w,
+            top: 5.w,
+            left: 37.7.w,
             child: GestureDetector(
               onTap: () {
                 Get.back();
@@ -1205,8 +1328,7 @@ class _drawer1State extends State<drawer1> {
                 alignment: Alignment.center,
                 height: 24.w,
                 width: 24.w,
-                decoration:
-                    BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                decoration: BoxDecoration(shape: BoxShape.circle, color: Colors.white),
                 child: Column(
                    crossAxisAlignment: CrossAxisAlignment.center,
                    mainAxisAlignment: MainAxisAlignment.center,
@@ -1235,8 +1357,8 @@ class _drawer1State extends State<drawer1> {
             ),
           ),
           Positioned(
-            top: 11.w,
-            right: 19.w,
+            top: 10.w,
+            right: 13.5.w,
             child: GestureDetector(
               onTap: () {
                 Get.back();
@@ -1278,8 +1400,8 @@ class _drawer1State extends State<drawer1> {
             ),
           ),
           Positioned(
-            top: 29.w,
-            left: 36.w,
+            top: 34.w,
+            left: 35.w,
             child: GestureDetector(
               onTap: () {
                 Get.back();
@@ -1321,8 +1443,8 @@ class _drawer1State extends State<drawer1> {
             ),
           ),
           Positioned(
-            bottom: 11.w,
-            left: 19.w,
+            bottom: 9.5.w,
+            right: 13.w,
             child: GestureDetector(
               onTap: () {
                 Get.back();
@@ -1362,8 +1484,8 @@ class _drawer1State extends State<drawer1> {
             ),
           ),
           Positioned(
-            bottom: 11.w,
-            right: 19.w,
+            top: 65.w,
+            right: 38.w,
             child: GestureDetector(
               onTap: () {
                 Get.back();
@@ -1401,7 +1523,198 @@ class _drawer1State extends State<drawer1> {
                 ),
               ),
             ),
+          ),
+
+
+        //   seettings
+
+
+          Positioned(
+            top: 60.w,
+            left: 13.w,
+            child: GestureDetector(
+              onTap: () {
+                Get.back();
+                Get.to(ChangePassword());
+              },
+              child: Container(
+                alignment: Alignment.center,
+                height: 24.w,
+                width: 24.w,
+                decoration:
+                BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.center,
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Icon(
+                      CupertinoIcons.lock_circle,
+                      size: 23.sp,
+                      color: Colors.red,
+                    ),
+                    // Image.asset("assets/venue.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.green,),
+                    SizedBox(
+                      height: 0.5.h,
+                    ),
+                    SizedBox(
+                      width: 22.w,
+                      child: Text(
+                        "Change Password",
+                        textAlign: TextAlign.center,
+                        style: TextStyle(
+                          fontSize: 8.sp,
+                          fontFamily: 'sofi',
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+
+
+          Positioned(
+            top: 35.w,
+            left: 5.w,
+            child: GestureDetector(
+              onTap: () {
+                Get.back();
+                Get.to(
+                  Webviewscreen(
+                    paymentsurl:
+                    'https://wedding.londontechequity.co.uk/portal',
+                    title: 'Privacy Policy',
+                  ),
+                );
+              },
+              child: Container(
+                alignment: Alignment.center,
+                height: 24.w,
+                width: 24.w,
+                decoration:
+                BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.center,
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Icon(
+                      CupertinoIcons.lock_shield,
+                      size: 23.sp,
+                      color: Colors.green,
+                    ),
+                    // Image.asset("assets/supplier.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.red),
+                    SizedBox(
+                      height: 0.5.h,
+                    ),
+                    Text(
+                      "Privacy Policy",
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                        fontSize: 8.sp,
+                        fontFamily: 'sofi',
+                        letterSpacing: 1,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+          Positioned(
+            top: 10.w,
+            left: 13.5.w,
+            child: GestureDetector(
+              onTap: () {
+                Get.back();
+                Get.to(MyProfile());
+              },
+              child: Container(
+                alignment: Alignment.center,
+                height: 24.w,
+                width: 24.w,
+                decoration:
+                BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.center,
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Icon(
+                      CupertinoIcons.person,
+                      size: 23.sp,
+                      color: Colors.blue,
+                    ),
+                    // Image.asset("assets/chat.png",fit: BoxFit.cover,height: 10.w,width: 10.w,color: Colors.blue),
+                    SizedBox(
+                      height: 0.5.h,
+                    ),
+                    Text(
+                      "My Profile",
+                      style: TextStyle(
+                        fontSize: 8.sp,
+                        fontFamily: 'sofi',
+                        letterSpacing: 1,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+          Positioned(
+            top: 35.w,
+            right: 8.w,
+            child: GestureDetector(
+              onTap: () {
+                Get.back();
+                Get.to(
+                  Webviewscreen(
+                    paymentsurl:
+                    'https://wedding.londontechequity.co.uk/portal',
+                    title: 'User Policy',
+                  ),
+                );
+              },
+              child: Container(
+                height: 25.w,
+                width: 24.w,
+                decoration:
+                BoxDecoration(shape: BoxShape.circle, color: Colors.white),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.center,
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Icon(
+                      CupertinoIcons.doc_append,
+                      size: 21.sp,
+                      color: Colors.orange,
+                    ),
+                    // Image.asset("assets/accomo.png",height: 12.w,width: 12.w,color: Colors.orange,fit: BoxFit.cover,),
+                    SizedBox(
+                      height: 0.5.h,
+                    ),
+                    Text(
+                      "User Policy",
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                        fontSize: 8.sp,
+                        fontFamily: 'sofi',
+                        letterSpacing: 1,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
           )
+
+
+
         ],
       ),
     );

@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
-
+import 'package:flutter/widgets.dart';
+import 'package:wedding_planner/Modal/removetodoModal.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
@@ -21,6 +22,10 @@ import 'package:wedding_planner/widgets/const.dart';
 import 'package:wedding_planner/widgets/drawer.dart';
 import 'package:wedding_planner/widgets/load.dart';
 
+import '../Modal/CheckListModal.dart';
+import '../Modal/MeetingModal.dart';
+import '../Modal/ViewMeetinModal.dart';
+import '../Modal/markcompletedmodal.dart';
 import '../Others/Check List.dart';
 
 class YellowHomeScreen extends StatefulWidget {
@@ -37,6 +42,9 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
   int sel = 1;
   int sel1 = 0;
   int? fav;
+  int? var1;
+  int? val;
+  List<String> date1 = [];
 
   final GlobalKey<ScaffoldState> scaffoldKey10 = GlobalKey<ScaffoldState>();
 
@@ -52,10 +60,11 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
     notificationap();
     unreadnotiap();
     approvedsuppliers();
+    checklistap();
+    // meetingap();
   }
 
   bool istap = false;
-
   int? mydata;
   bool isLoading = true;
   List<String> type = ["My Suppliers", "To Do", "Meeting"];
@@ -112,9 +121,16 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                                         homemodal?.events
                                                                 ?.groomName ==
                                                             null
-                                                    ? homemodal?.events?.companyNames?.length==0 ?"N/A":(homemodal?.events
-                                                            ?.companyNames?[0])
-                                                        .toString()
+                                                    ? homemodal
+                                                                ?.events
+                                                                ?.companyNames
+                                                                ?.length ==
+                                                            0
+                                                        ? "N/A"
+                                                        : (homemodal?.events
+                                                                    ?.companyNames?[
+                                                                0])
+                                                            .toString()
                                                     : (homemodal
                                                             ?.events?.groomName)
                                                         .toString()) +
@@ -196,611 +212,1013 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                       SizedBox(
                         height: 2.h,
                       ),
-                      _search.text != ''
-                          ? suppliersearchmodal?.suppliers?.length == 0
-                              ? Container(
-                                  height: 55.h,
-                                  alignment: Alignment.center,
-                                  child: Text(
-                                    "No Suppliers Available",
-                                    style: TextStyle(
-                                        fontSize: 17.sp,
-                                        fontWeight: FontWeight.bold,
-                                        letterSpacing: 1,
-                                        fontFamily: 'sofi',
-                                        color: Colors.black),
-                                  ),
-                                )
-                              : Container(
-                                  width: MediaQuery.of(context).size.width,
-                                  height: isPhone ? 47.h : 49.5.h,
-                                  child: ListView.builder(
-                                      padding: EdgeInsets.zero,
-                                      scrollDirection: Axis.horizontal,
-                                      itemCount: suppliersearchmodal
-                                          ?.suppliers?.length,
-                                      itemBuilder: (context, index) {
-                                        return Container(
-                                          width: 80.w,
-                                          margin: EdgeInsets.symmetric(
-                                              horizontal: 2.w, vertical: 1.h),
-                                          padding: EdgeInsets.all(1.w),
-                                          decoration: BoxDecoration(
-                                              borderRadius:
-                                                  BorderRadius.circular(25),
-                                              color: Colors.white),
-                                          child: Stack(
-                                            children: [
-                                              Column(
-                                                crossAxisAlignment:
-                                                    CrossAxisAlignment.start,
-                                                children: [
-                                                  SizedBox(
-                                                    height: 0.20.h,
-                                                  ),
-                                                  Container(
-                                                    padding:
-                                                        EdgeInsets.all(2.w),
-                                                    width: 85.w,
-                                                    margin:
-                                                        EdgeInsets.symmetric(
-                                                            horizontal: 1.0),
+                      // _search.text != ''
+                      //     ? suppliersearchmodal?.suppliers?.length == 0
+                      //         ? Container(
+                      //             height: 55.h,
+                      //             alignment: Alignment.center,
+                      //             child: Text(
+                      //               "No Suppliers Available",
+                      //               style: TextStyle(
+                      //                   fontSize: 17.sp,
+                      //                   fontWeight: FontWeight.bold,
+                      //                   letterSpacing: 1,
+                      //                   fontFamily: 'sofi',
+                      //                   color: Colors.black),
+                      //             ),
+                      //           )
+                      //         : Container(
+                      //             width: MediaQuery.of(context).size.width,
+                      //             height: isPhone ? 47.h : 49.5.h,
+                      //             child: ListView.builder(
+                      //                 padding: EdgeInsets.zero,
+                      //                 scrollDirection: Axis.horizontal,
+                      //                 itemCount: suppliersearchmodal
+                      //                     ?.suppliers?.length,
+                      //                 itemBuilder: (context, index) {
+                      //                   return Container(
+                      //                     width: 80.w,
+                      //                     margin: EdgeInsets.symmetric(
+                      //                         horizontal: 2.w, vertical: 1.h),
+                      //                     padding: EdgeInsets.all(1.w),
+                      //                     decoration: BoxDecoration(
+                      //                         borderRadius:
+                      //                             BorderRadius.circular(25),
+                      //                         color: Colors.white),
+                      //                     child: Stack(
+                      //                       children: [
+                      //                         Column(
+                      //                           crossAxisAlignment:
+                      //                               CrossAxisAlignment.start,
+                      //                           children: [
+                      //                             SizedBox(
+                      //                               height: 0.20.h,
+                      //                             ),
+                      //                             Container(
+                      //                               padding:
+                      //                                   EdgeInsets.all(2.w),
+                      //                               width: 85.w,
+                      //                               margin:
+                      //                                   EdgeInsets.symmetric(
+                      //                                       horizontal: 1.0),
+                      //                               child: ClipRRect(
+                      //                                 borderRadius:
+                      //                                     BorderRadius.circular(
+                      //                                         15),
+                      //                                 child: ClipRRect(
+                      //                                   borderRadius:
+                      //                                       BorderRadius
+                      //                                           .circular(15),
+                      //                                   child:
+                      //                                       CachedNetworkImage(
+                      //                                     width: 80.w,
+                      //                                     height: 20.h,
+                      //                                     fit: BoxFit.cover,
+                      //                                     imageUrl: suppliersearchmodal
+                      //                                             ?.suppliers?[
+                      //                                                 index]
+                      //                                             .images?[0] ??
+                      //                                         '',
+                      //                                     progressIndicatorBuilder:
+                      //                                         (context, url,
+                      //                                                 progress) =>
+                      //                                             Center(
+                      //                                                 child:
+                      //                                                     CircularProgressIndicator()),
+                      //                                     errorWidget: (context,
+                      //                                             url, error) =>
+                      //                                         Image.asset(
+                      //                                       'assets/defimg.jpg',
+                      //                                       height: 20.h,
+                      //                                       fit: BoxFit.cover,
+                      //                                     ),
+                      //                                   ),
+                      //                                 ),
+                      //                               ),
+                      //                             ),
+                      //                             SizedBox(
+                      //                               height: 1.5.h,
+                      //                             ),
+                      //                             Padding(
+                      //                               padding: EdgeInsets.only(
+                      //                                   left: 3.w),
+                      //                               child: Text(
+                      //                                   suppliersearchmodal
+                      //                                                   ?.suppliers?[
+                      //                                                       index]
+                      //                                                   .name ==
+                      //                                               '' ||
+                      //                                           suppliersearchmodal
+                      //                                                   ?.suppliers?[
+                      //                                                       index]
+                      //                                                   .name ==
+                      //                                               null
+                      //                                       ? 'N/A'
+                      //                                       : suppliersearchmodal
+                      //                                               ?.suppliers?[
+                      //                                                   index]
+                      //                                               .name ??
+                      //                                           "",
+                      //                                   style: TextStyle(
+                      //                                       fontSize: 14.5.sp,
+                      //                                       fontFamily: 'sofi',
+                      //                                       fontWeight:
+                      //                                           FontWeight.bold,
+                      //                                       color: Colors.black,
+                      //                                       letterSpacing: 1)),
+                      //                             ),
+                      //                             SizedBox(
+                      //                               height: 1.5.h,
+                      //                             ),
+                      //                             Padding(
+                      //                               padding: EdgeInsets.only(
+                      //                                   left: 3.w),
+                      //                               child: Text(
+                      //                                 suppliersearchmodal
+                      //                                         ?.suppliers?[
+                      //                                             index]
+                      //                                         .service ??
+                      //                                     "",
+                      //                                 maxLines: 2,
+                      //                                 overflow:
+                      //                                     TextOverflow.ellipsis,
+                      //                                 style: TextStyle(
+                      //                                     fontSize: 14.5.sp,
+                      //                                     fontFamily: 'sofi',
+                      //                                     color: Colors.black54,
+                      //                                     letterSpacing: 1),
+                      //                               ),
+                      //                             ),
+                      //                             SizedBox(
+                      //                               height: 4.h,
+                      //                             ),
+                      //                             Row(
+                      //                               mainAxisAlignment:
+                      //                                   MainAxisAlignment
+                      //                                       .center,
+                      //                               children: [
+                      //                                 GestureDetector(
+                      //                                   onTap: () {
+                      //                                     Get.to(
+                      //                                         SupplierfourScreen(
+                      //                                       suppid:
+                      //                                           suppliersearchmodal
+                      //                                               ?.suppliers?[
+                      //                                                   index]
+                      //                                               .id,
+                      //                                       catid:
+                      //                                           suppliersearchmodal
+                      //                                               ?.suppliers?[
+                      //                                                   index]
+                      //                                               .categoryId,
+                      //                                       service:
+                      //                                           suppliersearchmodal
+                      //                                               ?.suppliers?[
+                      //                                                   index]
+                      //                                               .service,
+                      //                                     ));
+                      //                                   },
+                      //                                   child: Container(
+                      //                                     width: 50.w,
+                      //                                     padding: EdgeInsets
+                      //                                         .symmetric(
+                      //                                             vertical: 1.h,
+                      //                                             horizontal:
+                      //                                                 5.w),
+                      //                                     alignment:
+                      //                                         Alignment.center,
+                      //                                     decoration: BoxDecoration(
+                      //                                         color:
+                      //                                             Colors.blue,
+                      //                                         borderRadius:
+                      //                                             BorderRadius
+                      //                                                 .circular(
+                      //                                                     25)),
+                      //                                     child: Center(
+                      //                                       child: Text(
+                      //                                           "View Detail",
+                      //                                           style: TextStyle(
+                      //                                               fontSize:
+                      //                                                   17.sp,
+                      //                                               fontFamily:
+                      //                                                   'sofi',
+                      //                                               color: Colors
+                      //                                                   .white,
+                      //                                               letterSpacing:
+                      //                                                   1)),
+                      //                                     ),
+                      //                                   ),
+                      //                                 ),
+                      //                               ],
+                      //                             ),
+                      //                             SizedBox(
+                      //                               height: 1.5.h,
+                      //                             ),
+                      //                           ],
+                      //                         ),
+                      //                         Positioned(
+                      //                             left: 65.w,
+                      //                             top: 1.5.h,
+                      //                             child: Container(
+                      //                               height: 10.w,
+                      //                               width: 10.w,
+                      //                               alignment: Alignment.center,
+                      //                               decoration: BoxDecoration(
+                      //                                   color: Colors.blue,
+                      //                                   borderRadius:
+                      //                                       BorderRadius
+                      //                                           .circular(10)),
+                      //                               child: Center(
+                      //                                 child: InkWell(
+                      //                                     onTap: () {
+                      //                                       setState(() {
+                      //                                         mydata = index;
+                      //                                         fav = suppliersearchmodal
+                      //                                                     ?.suppliers?[
+                      //                                                         index]
+                      //                                                     .fav ==
+                      //                                                 "1"
+                      //                                             ? 0
+                      //                                             : 1;
+                      //                                       });
+                      //
+                      //                                       favourite();
+                      //                                     },
+                      //                                     child: suppliersearchmodal
+                      //                                                 ?.suppliers?[
+                      //                                                     index]
+                      //                                                 .fav ==
+                      //                                             "1"
+                      //                                         ? Icon(
+                      //                                             Icons
+                      //                                                 .favorite,
+                      //                                             color: Colors
+                      //                                                 .white,
+                      //                                             size: 20.sp,
+                      //                                           )
+                      //                                         : Icon(
+                      //                                             Icons
+                      //                                                 .favorite_border,
+                      //                                             color: Colors
+                      //                                                 .white,
+                      //                                             size: 20.sp,
+                      //                                           )),
+                      //                               ),
+                      //                             ))
+                      //                       ],
+                      //                     ),
+                      //                   );
+                      //                 }))
+                      //     : Column(
+                      //         children: [
+                      //           SizedBox(
+                      //             height: 3.h,
+                      //           ),
+                      //           Container(
+                      //             height: isPhone ? 4.5.h : 6.h,
+                      //             width: MediaQuery.of(context).size.width,
+                      //             child: ListView.builder(
+                      //                 scrollDirection: Axis.horizontal,
+                      //                 physics: NeverScrollableScrollPhysics(),
+                      //                 itemCount: 3,
+                      //                 itemBuilder: (context, index) {
+                      //                   return InkWell(
+                      //                     onTap: () {
+                      //                       setState(() {
+                      //                         sel1 = index;
+                      //                       });
+                      //                       sel1 == 1
+                      //                           ? Get.to(Check_list())
+                      //                           : sel1 == 2
+                      //                               ? Get.to(MeetingsPage())
+                      //                               : Container();
+                      //                     },
+                      //                     child: Container(
+                      //                       padding: EdgeInsets.symmetric(
+                      //                           vertical: 1.h, horizontal: 3.w),
+                      //                       alignment: Alignment.center,
+                      //                       decoration: BoxDecoration(
+                      //                           color: sel1 == index
+                      //                               ? Colors.blue
+                      //                               : Colors.white,
+                      //                           borderRadius:
+                      //                               BorderRadius.circular(25)),
+                      //                       margin: EdgeInsets.symmetric(
+                      //                           horizontal: 2.w),
+                      //                       child: Text(type[index],
+                      //                           style: TextStyle(
+                      //                               fontSize: 14.sp,
+                      //                               fontFamily: 'sofi',
+                      //                               color: sel1 == index
+                      //                                   ? Colors.white
+                      //                                   : Colors.blue,
+                      //                               fontWeight: FontWeight.bold,
+                      //                               letterSpacing: 1)),
+                      //                     ),
+                      //                   );
+                      //                 }),
+                      //           ),
+                      //           SizedBox(
+                      //             height: 3.h,
+                      //           ),
+                      //         ],
+                      //       ),
+                      SizedBox(
+                        height: 2.h,
+                      ),
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                        children: [
+                          Text(
+                            "Event Countdown",
+                            style: TextStyle(
+                                fontSize: 14.sp,
+                                fontWeight: FontWeight.bold,
+                                letterSpacing: 1,
+                                fontFamily: 'sofi',
+                                color: Colors.black),
+                          ),
+                          Text(
+                            "View All",
+                            style: TextStyle(
+                                fontSize: 12.sp,
+                                fontWeight: FontWeight.bold,
+                                letterSpacing: 1,
+                                fontFamily: 'sofi',
+                                color: Colors.black),
+                          ),
+                        ],
+                      ),
+                      approvedsuppliersmodal?.suppliers?.length == 0 ||
+                              approvedsuppliersmodal?.suppliers?.length == null
+                          ? Container(
+                              height: 45.h,
+                              alignment: Alignment.center,
+                              child: Text(
+                                "No Suppliers Available",
+                                style: TextStyle(
+                                    fontSize: 17.sp,
+                                    fontWeight: FontWeight.bold,
+                                    letterSpacing: 1,
+                                    fontFamily: 'sofi',
+                                    color: Colors.black),
+                              ),
+                            )
+                          : SizedBox(
+                              height: isPhone ? 45.h : 49.5.h,
+                              child: ListView.builder(
+                                  scrollDirection: Axis.horizontal,
+                                  itemBuilder: (context, index) {
+                                    return Container(
+                                      width: 80.w,
+                                      margin:
+                                          EdgeInsets.symmetric(horizontal: 2.w),
+                                      padding: EdgeInsets.all(1.w),
+                                      decoration: BoxDecoration(
+                                          borderRadius:
+                                              BorderRadius.circular(25),
+                                          color: Colors.white),
+                                      child: Stack(
+                                        children: [
+                                          GestureDetector(
+                                            onTap: () {
+                                              Get.to(SupplierfourScreen(
+                                                suppid: approvedsuppliersmodal
+                                                    ?.suppliers?[index].id,
+                                                catid: approvedsuppliersmodal
+                                                    ?.suppliers?[index]
+                                                    .categoryId,
+                                                service: approvedsuppliersmodal
+                                                    ?.suppliers?[index]
+                                                    .categoryName,
+                                              ));
+                                            },
+                                            child: Column(
+                                              crossAxisAlignment:
+                                                  CrossAxisAlignment.start,
+                                              children: [
+                                                SizedBox(
+                                                  height: 0.20.h,
+                                                ),
+                                                Container(
+                                                  padding: EdgeInsets.all(2.w),
+                                                  width: 85.w,
+                                                  margin: EdgeInsets.symmetric(
+                                                      horizontal: 1.0),
+                                                  child: ClipRRect(
+                                                    borderRadius:
+                                                        BorderRadius.circular(
+                                                            15),
                                                     child: ClipRRect(
                                                       borderRadius:
                                                           BorderRadius.circular(
                                                               15),
-                                                      child: ClipRRect(
-                                                        borderRadius:
-                                                            BorderRadius
-                                                                .circular(15),
-                                                        child:
-                                                            CachedNetworkImage(
-                                                          width: 80.w,
+                                                      child: CachedNetworkImage(
+                                                        width: 80.w,
+                                                        height: 20.h,
+                                                        fit: BoxFit.cover,
+                                                        imageUrl:
+                                                            approvedsuppliersmodal
+                                                                    ?.suppliers?[
+                                                                        index]
+                                                                    .profile ??
+                                                                "",
+                                                        progressIndicatorBuilder:
+                                                            (context, url,
+                                                                    progress) =>
+                                                                Center(
+                                                                    child:
+                                                                        CircularProgressIndicator()),
+                                                        errorWidget: (context,
+                                                                url, error) =>
+                                                            Image.asset(
+                                                          'assets/defimg.jpg',
                                                           height: 20.h,
                                                           fit: BoxFit.cover,
-                                                          imageUrl: suppliersearchmodal
-                                                                  ?.suppliers?[
-                                                                      index]
-                                                                  .images?[0] ??
-                                                              '',
-                                                          progressIndicatorBuilder:
-                                                              (context, url,
-                                                                      progress) =>
-                                                                  Center(
-                                                                      child:
-                                                                          CircularProgressIndicator()),
-                                                          errorWidget: (context,
-                                                                  url, error) =>
-                                                              Image.asset(
-                                                            'assets/defimg.jpg',
-                                                            height: 20.h,
-                                                            fit: BoxFit.cover,
-                                                          ),
                                                         ),
                                                       ),
                                                     ),
                                                   ),
-                                                  SizedBox(
-                                                    height: 1.5.h,
-                                                  ),
-                                                  Padding(
-                                                    padding: EdgeInsets.only(
-                                                        left: 3.w),
-                                                    child: Text(
-                                                        suppliersearchmodal
-                                                                        ?.suppliers?[
-                                                                            index]
-                                                                        .name ==
-                                                                    '' ||
-                                                                suppliersearchmodal
-                                                                        ?.suppliers?[
-                                                                            index]
-                                                                        .name ==
-                                                                    null
-                                                            ? 'N/A'
-                                                            : suppliersearchmodal
-                                                                    ?.suppliers?[
-                                                                        index]
-                                                                    .name ??
-                                                                "",
-                                                            style:TextStyle(
-                                                            fontSize: 14.5.sp,
-                                                            fontFamily: 'sofi',
-                                                            fontWeight:
-                                                            FontWeight.bold,
-                                                            color: Colors.black,
-                                                            letterSpacing: 1)
-                                                    ),
-                                                  ),
-                                                  SizedBox(
-                                                    height: 1.5.h,
-                                                  ),
-                                                  Padding(
-                                                    padding: EdgeInsets.only(
-                                                        left: 3.w),
-                                                    child: Text(
-                                                        suppliersearchmodal
-                                                                ?.suppliers?[
-                                                                    index]
-                                                                .service ??
-                                                            "",
-                                                        maxLines: 2,
-                                                        overflow: TextOverflow
-                                                            .ellipsis,
-                                                        style: TextStyle(
-                                                            fontSize: 14.5.sp,
-                                                            fontFamily: 'sofi',
-                                                            color:Colors.black54,
-                                                            letterSpacing: 1),
-                                                    ),
-                                                  ),
-                                                  SizedBox(
-                                                    height: 4.h,
-                                                  ),
-                                                  Row(
-                                                    mainAxisAlignment:
-                                                        MainAxisAlignment
-                                                            .center,
-                                                    children: [
-                                                      GestureDetector(
-                                                        onTap: () {
-                                                          Get.to(
-                                                              SupplierfourScreen(
-                                                            suppid:
-                                                                suppliersearchmodal
-                                                                    ?.suppliers?[
-                                                                        index]
-                                                                    .id,
-                                                            catid:
-                                                                suppliersearchmodal
-                                                                    ?.suppliers?[
-                                                                        index]
-                                                                    .categoryId,
-                                                            service:
-                                                                suppliersearchmodal
-                                                                    ?.suppliers?[
-                                                                        index]
-                                                                    .service,
-                                                          ));
-                                                        },
-                                                        child: Container(
-                                                          width: 50.w,
-                                                          padding: EdgeInsets
-                                                              .symmetric(
-                                                                  vertical: 1.h,
-                                                                  horizontal:
-                                                                      5.w),
-                                                          alignment:
-                                                              Alignment.center,
-                                                          decoration: BoxDecoration(
-                                                              color:
-                                                                  Colors.blue,
-                                                              borderRadius:
-                                                                  BorderRadius
-                                                                      .circular(
-                                                                          25)),
-                                                          child: Center(
-                                                            child: Text(
-                                                                "View Detail",
-                                                                style: TextStyle(
-                                                                    fontSize:
-                                                                        17.sp,
-                                                                    fontFamily:
-                                                                        'sofi',
-                                                                    color: Colors
-                                                                        .white,
-                                                                    letterSpacing:
-                                                                        1)),
-                                                          ),
-                                                        ),
-                                                      ),
-                                                    ],
-                                                  ),
-                                                  SizedBox(
-                                                    height: 1.5.h,
-                                                  ),
-                                                ],
-                                              ),
-                                              Positioned(
-                                                  left: 65.w,
-                                                  top: 1.5.h,
-                                                  child: Container(
-                                                    height: 10.w,
-                                                    width: 10.w,
-                                                    alignment: Alignment.center,
-                                                    decoration: BoxDecoration(
-                                                        color: Colors.blue,
-                                                        borderRadius:
-                                                            BorderRadius
-                                                                .circular(10)),
-                                                    child: Center(
-                                                      child: InkWell(
-                                                          onTap: () {
-                                                            setState(() {
-                                                              mydata = index;
-                                                              fav = suppliersearchmodal
-                                                                          ?.suppliers?[
-                                                                              index]
-                                                                          .fav ==
-                                                                      "1"
-                                                                  ? 0
-                                                                  : 1;
-                                                            });
-
-                                                            favourite();
-                                                          },
-                                                          child: suppliersearchmodal
+                                                ),
+                                                SizedBox(
+                                                  height: 1.5.h,
+                                                ),
+                                                Padding(
+                                                  padding: EdgeInsets.only(
+                                                      left: 3.w),
+                                                  child: Text(
+                                                      approvedsuppliersmodal
                                                                       ?.suppliers?[
                                                                           index]
-                                                                      .fav ==
-                                                                  "1"
-                                                              ? Icon(
-                                                                  Icons
-                                                                      .favorite,
-                                                                  color: Colors
-                                                                      .white,
-                                                                  size: 20.sp,
-                                                                )
-                                                              : Icon(
-                                                                  Icons
-                                                                      .favorite_border,
-                                                                  color: Colors
-                                                                      .white,
-                                                                  size: 20.sp,
-                                                                )),
-                                                    ),
-                                                  ))
-                                            ],
-                                          ),
-                                        );
-                                      }))
-                          : Column(
-                              children: [
-                                SizedBox(
-                                  height: 3.h,
-                                ),
-                                Container(
-                                  height: isPhone ? 4.5.h : 6.h,
-                                  width: MediaQuery.of(context).size.width,
-                                  child: ListView.builder(
-                                      scrollDirection: Axis.horizontal,
-                                      physics: NeverScrollableScrollPhysics(),
-                                      itemCount: 3,
-                                      itemBuilder: (context, index) {
-                                        return InkWell(
-                                          onTap: () {
-                                            setState(() {
-                                              sel1 = index;
-                                            });
-                                            sel1 == 1
-                                                ? Get.to(Check_list())
-                                                : sel1 == 2
-                                                    ? Get.to(MeetingsPage())
-                                                    : Container();
-                                          },
-                                          child: Container(
-                                            padding: EdgeInsets.symmetric(
-                                                vertical: 1.h, horizontal: 3.w),
-                                            alignment: Alignment.center,
-                                            decoration: BoxDecoration(
-                                                color: sel1 == index
-                                                    ? Colors.blue
-                                                    : Colors.white,
-                                                borderRadius:
-                                                    BorderRadius.circular(25)),
-                                            margin: EdgeInsets.symmetric(
-                                                horizontal: 2.w),
-                                            child: Text(type[index],
-                                                style: TextStyle(
-                                                    fontSize: 14.sp,
-                                                    fontFamily: 'sofi',
-                                                    color: sel1 == index
-                                                        ? Colors.white
-                                                        : Colors.blue,
-                                                    fontWeight: FontWeight.bold,
-                                                    letterSpacing: 1)),
-                                          ),
-                                        );
-                                      }),
-                                ),
-                                SizedBox(
-                                  height: 3.h,
-                                ),
-                                approvedsuppliersmodal?.suppliers?.length == 0 ||
-                                    approvedsuppliersmodal?.suppliers?.length == null
-                                    ? Container(
-                                        height: 45.h,
-                                        alignment: Alignment.center,
-                                        child: Text(
-                                          "No Suppliers Available",
-                                          style: TextStyle(
-                                              fontSize: 17.sp,
-                                              fontWeight: FontWeight.bold,
-                                              letterSpacing: 1,
-                                              fontFamily: 'sofi',
-                                              color: Colors.black),
-                                        ),
-                                      )
-                                    : SizedBox(
-                                        height: isPhone ? 45.h : 49.5.h,
-                                        child: ListView.builder(
-                                            scrollDirection: Axis.horizontal,
-                                            itemBuilder: (context, index) {
-                                              return Container(
-                                                width: 80.w,
-                                                margin: EdgeInsets.symmetric(
-                                                    horizontal: 2.w),
-                                                padding: EdgeInsets.all(1.w),
-                                                decoration: BoxDecoration(
-                                                    borderRadius:
-                                                        BorderRadius.circular(
-                                                            25),
-                                                    color: Colors.white),
-                                                child: Stack(
+                                                                      .name ==
+                                                                  '' ||
+                                                              approvedsuppliersmodal
+                                                                      ?.suppliers?[
+                                                                          index]
+                                                                      .name ==
+                                                                  null
+                                                          ? 'N/A'
+                                                          : approvedsuppliersmodal
+                                                                  ?.suppliers?[
+                                                                      index]
+                                                                  .name ??
+                                                              "",
+                                                      style: TextStyle(
+                                                          fontSize: 14.5.sp,
+                                                          fontFamily: 'sofi',
+                                                          fontWeight:
+                                                              FontWeight.bold,
+                                                          color: Colors.black,
+                                                          letterSpacing: 1)),
+                                                ),
+                                                SizedBox(
+                                                  height: 1.5.h,
+                                                ),
+                                                Padding(
+                                                  padding: EdgeInsets.only(
+                                                      left: 3.w),
+                                                  child: Text(
+                                                      approvedsuppliersmodal
+                                                              ?.suppliers?[
+                                                                  index]
+                                                              .categoryName ??
+                                                          "",
+                                                      maxLines: 2,
+                                                      overflow:
+                                                          TextOverflow.ellipsis,
+                                                      style: TextStyle(
+                                                          fontSize: 14.5.sp,
+                                                          fontFamily: 'sofi',
+                                                          color: Colors.black54,
+                                                          letterSpacing: 1)),
+                                                ),
+                                                SizedBox(
+                                                  height: 4.h,
+                                                ),
+                                                Row(
+                                                  mainAxisAlignment:
+                                                      MainAxisAlignment.center,
                                                   children: [
                                                     GestureDetector(
                                                       onTap: () {
                                                         Get.to(
                                                             SupplierfourScreen(
-                                                          suppid: approvedsuppliersmodal
-                                                              ?.suppliers?[
-                                                                  index]
-                                                              .id,
-                                                          catid: approvedsuppliersmodal
-                                                              ?.suppliers?[
-                                                                  index]
-                                                              .categoryId,
-                                                          service: approvedsuppliersmodal
-                                                              ?.suppliers?[
-                                                                  index]
-                                                              .categoryName,
+                                                          suppid:
+                                                              approvedsuppliersmodal
+                                                                  ?.suppliers?[
+                                                                      index]
+                                                                  .id,
+                                                          catid:
+                                                              approvedsuppliersmodal
+                                                                  ?.suppliers?[
+                                                                      index]
+                                                                  .categoryId,
+                                                          service:
+                                                              approvedsuppliersmodal
+                                                                  ?.suppliers?[
+                                                                      index]
+                                                                  .categoryName,
                                                         ));
                                                       },
-                                                      child: Column(
-                                                        crossAxisAlignment:
-                                                            CrossAxisAlignment
-                                                                .start,
-                                                        children: [
-                                                          SizedBox(
-                                                            height: 0.20.h,
-                                                          ),
-                                                          Container(
-                                                            padding:
-                                                                EdgeInsets.all(
-                                                                    2.w),
-                                                            width: 85.w,
-                                                            margin: EdgeInsets
-                                                                .symmetric(
-                                                                    horizontal:
-                                                                        1.0),
-                                                            child: ClipRRect(
-                                                              borderRadius:
-                                                                  BorderRadius
-                                                                      .circular(
-                                                                          15),
-                                                              child: ClipRRect(
-                                                                borderRadius:
-                                                                    BorderRadius
-                                                                        .circular(
-                                                                            15),
-                                                                child:
-                                                                    CachedNetworkImage(
-                                                                  width: 80.w,
-                                                                  height: 20.h,
-                                                                  fit: BoxFit
-                                                                      .cover,
-                                                                  imageUrl:  approvedsuppliersmodal
-                                                                      ?.suppliers?[
-                                                                  index]
-                                                                      .profile ??
-                                                                      "",
-                                                                  progressIndicatorBuilder: (context,
-                                                                          url,
-                                                                          progress) =>
-                                                                      Center(
-                                                                          child:
-                                                                              CircularProgressIndicator()),
-                                                                  errorWidget: (context,
-                                                                          url,
-                                                                          error) =>
-                                                                      Image
-                                                                          .asset(
-                                                                    'assets/defimg.jpg',
-                                                                    height:
-                                                                        20.h,
-                                                                    fit: BoxFit
-                                                                        .cover,
-                                                                  ),
-                                                                ),
-                                                              ),
-                                                            ),
-                                                          ),
-                                                          SizedBox(
-                                                            height: 1.5.h,
-                                                          ),
-                                                          Padding(
-                                                            padding:
-                                                                EdgeInsets.only(
-                                                                    left: 3.w),
-                                                            child: Text(
-                                                                approvedsuppliersmodal?.suppliers?[index].name ==
-                                                                            '' ||
-                                                                    approvedsuppliersmodal?.suppliers?[index].name ==
-                                                                            null
-                                                                    ? 'N/A'
-                                                                    : approvedsuppliersmodal
-                                                                            ?.suppliers?[
-                                                                                index]
-                                                                            .name ??
-                                                                        "",
-                                                                style: TextStyle(
-                                                                    fontSize:
-                                                                        14.5.sp,
-                                                                    fontFamily:
-                                                                        'sofi',
-                                                                    fontWeight:
-                                                                        FontWeight
-                                                                            .bold,
-                                                                    color: Colors
-                                                                        .black,
-                                                                    letterSpacing:
-                                                                        1)),
-                                                          ),
-                                                          SizedBox(
-                                                            height: 1.5.h,
-                                                          ),
-                                                          Padding(
-                                                            padding:
-                                                                EdgeInsets.only(
-                                                                    left: 3.w),
-                                                            child: Text(
-                                                                approvedsuppliersmodal
-                                                                        ?.suppliers?[
-                                                                            index]
-                                                                        .categoryName ??
-                                                                    "",
-                                                                maxLines: 2,
-                                                                overflow:
-                                                                    TextOverflow
-                                                                        .ellipsis,
-                                                                style: TextStyle(
-                                                                    fontSize:
-                                                                        14.5.sp,
-                                                                    fontFamily:
-                                                                        'sofi',
-                                                                    color: Colors
-                                                                        .black54,
-                                                                    letterSpacing:
-                                                                        1)),
-                                                          ),
-                                                          SizedBox(
-                                                            height: 4.h,
-                                                          ),
-                                                          Row(
-                                                            mainAxisAlignment:
-                                                                MainAxisAlignment
-                                                                    .center,
-                                                            children: [
-                                                              GestureDetector(
-                                                                onTap: () {
-                                                                  Get.to(
-                                                                      SupplierfourScreen(
-                                                                    suppid: approvedsuppliersmodal
-                                                                        ?.suppliers?[
-                                                                            index]
-                                                                        .id,
-                                                                    catid: approvedsuppliersmodal
-                                                                        ?.suppliers?[
-                                                                            index]
-                                                                        .categoryId,
-                                                                    service: approvedsuppliersmodal
-                                                                        ?.suppliers?[
-                                                                            index]
-                                                                        .categoryName,
-                                                                  ));
-                                                                },
-                                                                child:
-                                                                    Container(
-                                                                  width: 50.w,
-                                                                  padding: EdgeInsets.symmetric(
-                                                                      vertical:
-                                                                          1.h,
-                                                                      horizontal:
-                                                                          5.w),
-                                                                  alignment:
-                                                                      Alignment
-                                                                          .center,
-                                                                  decoration: BoxDecoration(
-                                                                      color: Colors
-                                                                          .blue,
-                                                                      borderRadius:
-                                                                          BorderRadius.circular(
-                                                                              25)),
-                                                                  child: Center(
-                                                                    child: Text(
-                                                                        "View Detail",
-                                                                        style: TextStyle(
-                                                                            fontSize: 17
-                                                                                .sp,
-                                                                            fontFamily:
-                                                                                'sofi',
-                                                                            color:
-                                                                                Colors.white,
-                                                                            letterSpacing: 1)),
-                                                                  ),
-                                                                ),
-                                                              ),
-                                                            ],
-                                                          ),
-                                                          SizedBox(
-                                                            height: 1.5.h,
-                                                          ),
-                                                        ],
+                                                      child: Container(
+                                                        width: 50.w,
+                                                        padding: EdgeInsets
+                                                            .symmetric(
+                                                                vertical: 1.h,
+                                                                horizontal:
+                                                                    5.w),
+                                                        alignment:
+                                                            Alignment.center,
+                                                        decoration: BoxDecoration(
+                                                            color: Colors.blue,
+                                                            borderRadius:
+                                                                BorderRadius
+                                                                    .circular(
+                                                                        25)),
+                                                        child: Center(
+                                                          child: Text(
+                                                              "View Detail",
+                                                              style: TextStyle(
+                                                                  fontSize:
+                                                                      17.sp,
+                                                                  fontFamily:
+                                                                      'sofi',
+                                                                  color: Colors
+                                                                      .white,
+                                                                  letterSpacing:
+                                                                      1)),
+                                                        ),
                                                       ),
                                                     ),
-                                                    Positioned(
-                                                        left: 64.w,
-                                                        top: 2.h,
-                                                        child: Container(
-                                                          height: 10.w,
-                                                          width: 10.w,
-                                                          alignment:
-                                                              Alignment.center,
-                                                          decoration: BoxDecoration(
-                                                              color:
-                                                                  Colors.blue,
-                                                              borderRadius:
-                                                                  BorderRadius
-                                                                      .circular(
-                                                                          10)),
-                                                          child: Center(
-                                                            child: InkWell(
-                                                                onTap: () {
-                                                                  setState(() {
-                                                                    mydata =
-                                                                        index;
-                                                                    fav = homemodal
-                                                                                ?.suppliers?[index]
-                                                                                .fav ==
-                                                                            "1"
-                                                                        ? 0
-                                                                        : 1;
-                                                                  });
-
-                                                                  favourite();
-                                                                },
-                                                                child: homemodal
-                                                                            ?.suppliers?[
-                                                                                index]
-                                                                            .fav ==
-                                                                        "1"
-                                                                    ? Icon(
-                                                                        Icons
-                                                                            .favorite,
-                                                                        color: Colors
-                                                                            .white,
-                                                                        size:
-                                                                            20.sp,
-                                                                      )
-                                                                    : Icon(
-                                                                        Icons
-                                                                            .favorite_border,
-                                                                        color: Colors
-                                                                            .white,
-                                                                        size:
-                                                                            20.sp,
-                                                                      )),
-                                                          ),
-                                                        ))
                                                   ],
                                                 ),
-                                              );
-                                            },
-                                            itemCount:
-                                            approvedsuppliersmodal?.suppliers?.length),
+                                                SizedBox(
+                                                  height: 1.5.h,
+                                                ),
+                                              ],
+                                            ),
+                                          ),
+                                          Positioned(
+                                              left: 64.w,
+                                              top: 2.h,
+                                              child: Container(
+                                                height: 10.w,
+                                                width: 10.w,
+                                                alignment: Alignment.center,
+                                                decoration: BoxDecoration(
+                                                    color: Colors.blue,
+                                                    borderRadius:
+                                                        BorderRadius.circular(
+                                                            10)),
+                                                child: Center(
+                                                  child: InkWell(
+                                                      onTap: () {
+                                                        setState(() {
+                                                          mydata = index;
+                                                          fav = homemodal
+                                                                      ?.suppliers?[
+                                                                          index]
+                                                                      .fav ==
+                                                                  "1"
+                                                              ? 0
+                                                              : 1;
+                                                        });
+
+                                                        favourite();
+                                                      },
+                                                      child: homemodal
+                                                                  ?.suppliers?[
+                                                                      index]
+                                                                  .fav ==
+                                                              "1"
+                                                          ? Icon(
+                                                              Icons.favorite,
+                                                              color:
+                                                                  Colors.white,
+                                                              size: 20.sp,
+                                                            )
+                                                          : Icon(
+                                                              Icons
+                                                                  .favorite_border,
+                                                              color:
+                                                                  Colors.white,
+                                                              size: 20.sp,
+                                                            )),
+                                                ),
+                                              ))
+                                        ],
                                       ),
-                              ],
+                                    );
+                                  },
+                                  itemCount: approvedsuppliersmodal
+                                      ?.suppliers?.length),
+                            ),
+                      SizedBox(
+                        height: 2.h,
+                      ),
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                        children: [
+                          Text(
+                            "Task Checklist",
+                            style: TextStyle(
+                                fontSize: 14.sp,
+                                fontWeight: FontWeight.bold,
+                                letterSpacing: 1,
+                                fontFamily: 'sofi',
+                                color: Colors.black),
+                          ),
+                          GestureDetector(
+                            onTap: (){
+                              Get.to(Check_list());
+                            },
+                            child: Text(
+                              "View All",
+                              style: TextStyle(
+                                  fontSize: 12.sp,
+                                  fontWeight: FontWeight.bold,
+                                  letterSpacing: 1,
+                                  fontFamily: 'sofi',
+                                  color: Colors.black),
+                            ),
+                          ),
+                        ],
+                      ),
+                      checklistmodal?.todayAlerts?.length ==
+                          0 ||
+                          checklistmodal
+                              ?.todayAlerts?.length ==
+                              null
+                          ? Container(
+                          alignment: Alignment.center,
+                          height: 40.h,
+                          child: Text(
+                            "No Checklist Added",
+                            style: TextStyle(
+                              fontSize: 15.sp,
+                              fontFamily: 'sofi',
+                              letterSpacing: 1,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ))
+                          :Container(
+                        height: 25.h,
+                        child: ListView.builder(
+                          padding: EdgeInsets.zero,
+                          itemCount: (checklistmodal
+                              ?.todayAlerts?.length),
+                          itemBuilder: (context, index) {
+                            return GestureDetector(
+                              onTap: () {
+                                setState(() {
+                                  var1 = index;
+                                });
+                                showdetail();
+                              },
+                              child: Container(
+                                child: Card(
+                                  elevation: 2,
+                                  shape:
+                                  RoundedRectangleBorder(
+                                      borderRadius:
+                                      BorderRadius
+                                          .circular(
+                                          8)),
+                                  child: Padding(
+                                    padding: EdgeInsets
+                                        .symmetric(
+                                        vertical: 1.h,
+                                        horizontal:
+                                        1.w),
+                                    child: Row(
+                                      mainAxisAlignment:
+                                      MainAxisAlignment
+                                          .spaceAround,
+                                      crossAxisAlignment:
+                                      CrossAxisAlignment
+                                          .center,
+                                      children: [
+                                        InkWell(
+                                            onTap: () {
+                                              setState(
+                                                      () {
+                                                    val = checklistmodal?.todayAlerts?[index].isCompleted ==
+                                                        "1"
+                                                        ? 0
+                                                        : 1;
+                                                  });
+                                              markreadap(
+                                                  val,
+                                                  checklistmodal
+                                                      ?.todayAlerts?[index]
+                                                      .id);
+                                            },
+                                            child: (checklistmodal
+                                                ?.todayAlerts?[index]
+                                                .isCompleted ==
+                                                "1")
+                                                ? Icon(
+                                              Icons
+                                                  .check_box_rounded,
+                                              color:
+                                              Colors.blue,
+                                              size:
+                                              22.sp,
+                                            )
+                                                : Icon(
+                                              Icons
+                                                  .check_box_outline_blank_rounded,
+                                              color:
+                                              Colors.black54,
+                                              size:
+                                              22.sp,
+                                            )),
+                                        SizedBox(
+                                            width: 3.w),
+                                        Container(
+                                          width: 65.w,
+                                          child: Text(
+                                            (checklistmodal?.todayAlerts?[index].taskTitle) ==
+                                                "" ||
+                                                (checklistmodal?.todayAlerts?[index].taskTitle) ==
+                                                    null
+                                                ? "N/A"
+                                                : (checklistmodal
+                                                ?.todayAlerts?[index]
+                                                .taskTitle)
+                                                .toString(),
+                                            style: TextStyle(
+                                                color: (checklistmodal?.todayAlerts?[index].isCompleted ==
+                                                    "1"
+                                                    ? Colors
+                                                    .blue
+                                                    : Colors
+                                                    .black87),
+                                                decoration: (checklistmodal?.todayAlerts?[index].isCompleted ==
+                                                    "1"
+                                                    ? TextDecoration
+                                                    .lineThrough
+                                                    : TextDecoration
+                                                    .none),
+                                                decorationColor:
+                                                Colors
+                                                    .blue,
+                                                decorationThickness:
+                                                2,
+                                                fontSize:
+                                                13.sp,
+                                                fontFamily:
+                                                'sofi',
+                                                fontWeight:
+                                                FontWeight
+                                                    .w600),
+                                          ),
+                                        ),
+                                        IconButton(
+                                            onPressed:
+                                                () {
+                                              delet(checklistmodal
+                                                  ?.todayAlerts?[
+                                              index]
+                                                  .id);
+                                            },
+                                            icon: Icon(
+                                              Icons
+                                                  .delete_forever,
+                                              color: Colors
+                                                  .red,size: 13.sp,
+                                            ))
+                                      ],
+                                    ),
+                                  ),
+                                ),
+                              ),
+                            );
+                          },
+                        ),
+                      ),
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                        children: [
+                          Text(
+                            "Upcoming Meetings",
+                            style: TextStyle(
+                                fontSize: 14.sp,
+                                fontWeight: FontWeight.bold,
+                                letterSpacing: 1,
+                                fontFamily: 'sofi',
+                                color: Colors.black
+                            ),
+                          ),
+                          GestureDetector(
+                            onTap: (){
+                              Get.to(MeetingsPage());
+                            },
+                            child: Text(
+                              "View All",
+                              style: TextStyle(
+                                  fontSize: 12.sp,
+                                  fontWeight: FontWeight.bold,
+                                  letterSpacing: 1,
+                                  fontFamily: 'sofi',
+                                  color: Colors.black),
+                            ),
+                          ),
+                        ],
+                      ),
+                      meetingmodal?.meetingsByDate == null ||
+                              meetingmodal?.meetingsByDate?.length == 0
+                          ? Container(
+                              height: 20.h,
+                              alignment: Alignment.center,
+                              child: Text(
+                                "No Meetings Available",
+                                style: TextStyle(
+                                  fontSize: 18.sp,
+                                  fontFamily: 'sofi',
+                                  fontWeight: FontWeight.w900,
+                                  letterSpacing: 1,
+                                  color: Colors.black,
+                                ),
+                              ),
                             )
+                          : Container(
+                              height: 30.h,
+                              child: ListView.builder(
+                                padding: EdgeInsets.zero,
+                                itemCount: meetingmodal?.meetingsByDate?.length,
+                                itemBuilder: (context, index) {
+                                  return InkWell(
+                                    onTap: () {
+                                      viewmeetingapi(meetingmodal
+                                              ?.meetingsByDate?[index].id ??
+                                          "");
+                                      addmeetttttingdialog();
+                                    },
+                                    child: Container(
+                                      padding: EdgeInsets.symmetric(
+                                          horizontal: 2.w, vertical: 1.h),
+                                      margin:
+                                          EdgeInsets.symmetric(vertical: 1.h),
+                                      decoration: BoxDecoration(
+                                        color: Colors.white,
+                                        borderRadius: BorderRadius.circular(20),
+                                      ),
+                                      child: Row(
+                                        mainAxisAlignment:
+                                            MainAxisAlignment.spaceBetween,
+                                        crossAxisAlignment:
+                                            CrossAxisAlignment.center,
+                                        children: [
+                                          Container(
+                                            height: 10.h,
+                                            child: Column(
+                                              children: [
+                                                Container(
+                                                  height: 2.5.h,
+                                                  width: 5.w,
+                                                  decoration: BoxDecoration(
+                                                      gradient: LinearGradient(
+                                                        begin:
+                                                            Alignment.topCenter,
+                                                        end: Alignment
+                                                            .bottomCenter,
+                                                        colors: [
+                                                          Colors.blue,
+                                                          Colors.blue.shade500,
+                                                          Colors.blue.shade300,
+                                                          Colors.blue.shade200,
+                                                          Colors.white12
+                                                        ],
+                                                      ),
+                                                      shape: BoxShape.circle),
+                                                ),
+                                                Container(
+                                                  height: 7.h,
+                                                  width: 1.w,
+                                                  decoration: BoxDecoration(
+                                                    borderRadius:
+                                                        BorderRadius.only(
+                                                      topLeft:
+                                                          Radius.circular(10),
+                                                      topRight:
+                                                          Radius.circular(10),
+                                                    ),
+                                                    gradient: LinearGradient(
+                                                      begin:
+                                                          Alignment.topCenter,
+                                                      end: Alignment
+                                                          .bottomCenter,
+                                                      colors: [
+                                                        Colors.blue,
+                                                        Colors.lightBlueAccent,
+                                                        Colors.white
+                                                      ],
+                                                    ),
+                                                  ),
+                                                ),
+                                              ],
+                                            ),
+                                          ),
+                                          Container(
+                                            height: 10.h,
+                                            child: Column(
+                                              mainAxisAlignment:
+                                                  MainAxisAlignment.center,
+                                              crossAxisAlignment:
+                                                  CrossAxisAlignment.start,
+                                              children: [
+                                                Row(
+                                                  mainAxisAlignment:
+                                                      MainAxisAlignment
+                                                          .spaceAround,
+                                                  children: [
+                                                    Icon(
+                                                      Icons.alarm,
+                                                      size: 18.sp,
+                                                      color: Colors.blue,
+                                                    ),
+                                                    SizedBox(
+                                                      width: 1.w,
+                                                    ),
+                                                    Text(
+                                                      meetingmodal
+                                                                      ?.meetingsByDate?[
+                                                                          index]
+                                                                      .endTime ==
+                                                                  '' ||
+                                                              meetingmodal
+                                                                      ?.meetingsByDate?[
+                                                                          index]
+                                                                      .endTime ==
+                                                                  null
+                                                          ? 'N/A'
+                                                          : meetingmodal
+                                                                  ?.meetingsByDate?[
+                                                                      index]
+                                                                  .endTime ??
+                                                              "",
+                                                      style: TextStyle(
+                                                        fontSize: 12.sp,
+                                                        fontFamily: 'sofi',
+                                                        fontWeight:
+                                                            FontWeight.bold,
+                                                        letterSpacing: 1,
+                                                        color: Colors.black
+                                                            .withOpacity(0.75),
+                                                      ),
+                                                    ),
+                                                  ],
+                                                ),
+                                                SizedBox(
+                                                  height: 1.h,
+                                                ),
+                                                Container(
+                                                  width: 81.w,
+                                                  child: Text(
+                                                    meetingmodal
+                                                        ?.meetingsByDate?[
+                                                            index]
+                                                                    .taskDesc ==
+                                                                '' ||
+                                                            meetingmodal
+                                                                    ?.meetingsByDate?[
+                                                                        index]
+                                                                    .taskDesc ==
+                                                                null
+                                                        ? 'N/A'
+                                                        : meetingmodal
+                                                                ?.meetingsByDate?[
+                                                                    index]
+                                                                .taskDesc ??
+                                                            "",
+                                                    style: TextStyle(
+                                                      fontSize: 12.sp,
+                                                      fontFamily: 'sofi',
+                                                      fontWeight:
+                                                          FontWeight.bold,
+                                                      letterSpacing: 1,
+                                                      color: Colors.black
+                                                          .withOpacity(0.75),
+                                                    ),
+                                                  ),
+                                                ),
+                                                SizedBox(
+                                                  height: 0.5.h,
+                                                )
+                                              ],
+                                            ),
+                                          ),
+                                        ],
+                                      ),
+                                    ),
+                                  );
+                                },
+                              ),
+                            ),
+                      SizedBox(
+                        height: 8.h,
+                      ),
                     ],
                   ),
                 ),
@@ -1084,8 +1502,6 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
     });
   }
 
-
-
   approvedsuppliers() {
     checkInternet().then((internet) async {
       if (internet) {
@@ -1098,12 +1514,10 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
             print("done");
             setState(() {
               isLoading = false;
-
             });
           } else {
             setState(() {
               isLoading = false;
-
             });
           }
         });
@@ -1112,5 +1526,653 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
       }
     });
   }
+
+  addmeetttttingdialog() {
+    showModalBottomSheet(
+      backgroundColor: Colors.grey.shade100,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.only(
+          topRight: Radius.circular(15),
+          topLeft: Radius.circular(15),
+        ),
+      ),
+      context: context,
+      builder: (context) {
+        return Stack(
+          children: [
+            Container(
+                // width: 80.w,
+                // height: 70.h,
+                child: Padding(
+                    padding:
+                        EdgeInsets.symmetric(vertical: 2.h, horizontal: 3.w),
+                    child: SingleChildScrollView(
+                      child: Column(
+                        // mainAxisAlignment: MainAxisAlignment.start,
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        // mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Center(
+                            child: Text(
+                              "Meeting Detail",
+                              textAlign: TextAlign.center,
+                              style: TextStyle(
+                                  fontSize: 18.sp,
+                                  fontFamily: 'sofi',
+                                  color: Colors.blue,
+                                  fontWeight: FontWeight.bold,
+                                  height: 0.17.h,
+                                  letterSpacing: 1),
+                            ),
+                          ),
+                          SizedBox(height: 2.h),
+                          Row(
+                            children: [
+                              Icon(
+                                Icons.edit,
+                                color: Colors.blue,
+                                size: 15.sp,
+                              ),
+                              SizedBox(width: 2.w),
+                              Text(
+                                "State Date : ",
+                                textAlign: TextAlign.center,
+                                style: TextStyle(
+                                    fontSize: 16.sp,
+                                    fontFamily: 'sofi',
+                                    color: Colors.black,
+                                    fontWeight: FontWeight.bold,
+                                    height: 0.17.h,
+                                    letterSpacing: 1),
+                              ),
+                              SizedBox(width: 2.w),
+                              Text(
+                                viewmeetinmodal?.data?.startTime == "" ||
+                                        viewmeetinmodal?.data?.startTime == null
+                                    ? "N/A"
+                                    : viewmeetinmodal?.data?.startTime ?? "",
+                                textAlign: TextAlign.center,
+                                style: TextStyle(
+                                    fontSize: 14.sp,
+                                    fontFamily: 'sofi',
+                                    color: Colors.black.withOpacity(0.7),
+                                    fontWeight: FontWeight.bold,
+                                    height: 0.17.h,
+                                    letterSpacing: 1),
+                              ),
+                            ],
+                          ),
+                          SizedBox(height: 1.h),
+                          Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            mainAxisAlignment: MainAxisAlignment.start,
+                            children: [
+                              Row(
+                                children: [
+                                  Icon(
+                                    Icons.description,
+                                    color: Colors.blue,
+                                    size: 15.sp,
+                                  ),
+                                  SizedBox(width: 2.w),
+                                  Text(
+                                    "Description : ",
+                                    textAlign: TextAlign.center,
+                                    style: TextStyle(
+                                        fontSize: 16.sp,
+                                        fontFamily: 'sofi',
+                                        color: Colors.black,
+                                        fontWeight: FontWeight.bold,
+                                        height: 0.17.h,
+                                        letterSpacing: 1),
+                                  ),
+                                ],
+                              ),
+                              SizedBox(height: 1.h),
+                              Text(
+                                viewmeetinmodal?.data?.taskDesc == "" ||
+                                        viewmeetinmodal?.data?.taskDesc == null
+                                    ? "N/A"
+                                    : viewmeetinmodal?.data?.taskDesc ?? "",
+                                textAlign: TextAlign.center,
+                                style: TextStyle(
+                                    fontSize: 14.sp,
+                                    fontFamily: 'sofi',
+                                    color: Colors.black.withOpacity(0.7),
+                                    fontWeight: FontWeight.bold,
+                                    height: 0.17.h,
+                                    letterSpacing: 1),
+                              ),
+                            ],
+                          ),
+                          SizedBox(height: 2.h),
+                          Row(
+                            children: [
+                              Icon(
+                                Icons.calendar_month,
+                                color: Colors.blue,
+                                size: 15.sp,
+                              ),
+                              SizedBox(width: 2.w),
+                              Text(
+                                "Start Time : ",
+                                textAlign: TextAlign.center,
+                                style: TextStyle(
+                                    fontSize: 16.sp,
+                                    fontFamily: 'sofi',
+                                    color: Colors.black,
+                                    fontWeight: FontWeight.bold,
+                                    height: 0.17.h,
+                                    letterSpacing: 1),
+                              ),
+                              SizedBox(width: 2.w),
+                              Text(
+                                viewmeetinmodal?.data?.endTime == "" ||
+                                        viewmeetinmodal?.data?.endTime == null
+                                    ? "N/A"
+                                    : viewmeetinmodal?.data?.endTime ?? "",
+                                style: TextStyle(
+                                    fontSize: 16.sp,
+                                    fontFamily: 'sofi',
+                                    color: Colors.black,
+                                    fontWeight: FontWeight.bold,
+                                    height: 0.17.h,
+                                    letterSpacing: 1),
+                              ),
+                            ],
+                          ),
+                          SizedBox(height: 1.h),
+                          Row(
+                            children: [
+                              Icon(
+                                Icons.info,
+                                color: Colors.blue,
+                              ),
+                              SizedBox(width: 2.w),
+                              Text(
+                                "Status : ",
+                                textAlign: TextAlign.center,
+                                style: TextStyle(
+                                    fontSize: 16.sp,
+                                    fontFamily: 'sofi',
+                                    color: Colors.black.withOpacity(0.7),
+                                    fontWeight: FontWeight.bold,
+                                    height: 0.17.h,
+                                    letterSpacing: 1),
+                              ),
+                              SizedBox(width: 2.w),
+                              Text(
+                                viewmeetinmodal?.data?.isCompleted == "0"
+                                    ? "Pending"
+                                    : "Completed",
+                                textAlign: TextAlign.center,
+                                style: TextStyle(
+                                    fontSize: 14.sp,
+                                    fontFamily: 'sofi',
+                                    color: Colors.black.withOpacity(0.7),
+                                    fontWeight: FontWeight.bold,
+                                    height: 0.17.h,
+                                    letterSpacing: 1),
+                              ),
+                            ],
+                          ),
+                          SizedBox(height: 1.5.h),
+                        ],
+                      ),
+                    ))),
+            Positioned(
+                top: 1.1.h,
+                right: 0,
+                child: IconButton(
+                    onPressed: () {
+                      Get.back();
+                    },
+                    icon: Icon(CupertinoIcons.clear_circled_solid)))
+          ],
+        );
+      },
+    );
+  }
+
+  viewmeetingapi(String value) {
+    final Map<String, String> data = {};
+    data['meeting_id'] = value.toString();
+    print(data);
+    checkInternet().then((internet) async {
+      if (internet) {
+        taskprovider().viewmeetingapi(data).then((response) async {
+          viewmeetinmodal =
+              ViewMeetinModal.fromJson(json.decode(response.body));
+          if (response.statusCode == 200 && viewmeetinmodal?.status == 1) {
+            print("done api");
+            setState(() {});
+          } else {
+            buildErrorDialog(
+                context, " Error", (viewmeetinmodal?.message ?? "").toString());
+            setState(() {});
+          }
+        });
+      } else {
+        buildErrorDialog(context, 'Error', "Internet Required");
+      }
+    });
+  }
+
+  checklistap() {
+    checkInternet().then((internet) async {
+      if (internet) {
+        taskprovider().checklistapi().then((response) async {
+          checklistmodal = CheckListModal.fromJson(json.decode(response.body));
+          if (response.statusCode == 200 && checklistmodal?.status == "1") {
+            print(checklistmodal?.todayAlerts?[0].taskTitle);
+            setState(() {
+              isLoading = false;
+            });
+          } else {
+            setState(() {
+              isLoading = false;
+            });
+          }
+        });
+      } else {
+        buildErrorDialog(context, 'Error', "Internet Required");
+      }
+    });
+  }
+
+  // meetingap() {
+  //   checkInternet().then((internet) async {
+  //     if (internet) {
+  //       taskprovider().meetingapi(date1[sel1!]).then((response) async {
+  //         meetingmodal = MeetingModal.fromJson(json.decode(response.body));
+  //         if (response.statusCode == 200 && viewpostmodal?.status == "1") {
+  //           setState(() {
+  //             isLoading = false;
+  //           });
+  //         } else {
+  //           setState(() {
+  //             isLoading = false;
+  //           });
+  //         }
+  //       });
+  //     } else {
+  //       buildErrorDialog(context, 'Error', "Internet Required");
+  //     }
+  //   });
+  // }
+
+  showdetail() {
+    showModalBottomSheet(
+      backgroundColor: Colors.grey.shade100,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.only(
+          topRight: Radius.circular(15),
+          topLeft: Radius.circular(15),
+        ),
+      ),
+      context: context,
+      builder: (context) {
+        return Stack(
+          children: [
+            Container(
+              // width: 80.w,
+              // height: 70.h,
+                child: Padding(
+                    padding:
+                    EdgeInsets.symmetric(vertical: 2.h, horizontal: 3.w),
+                    child: SingleChildScrollView(
+                      child: Form(
+                        key: formKey,
+                        child: Column(
+                          // mainAxisAlignment: MainAxisAlignment.start,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          // mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Center(
+                              child: Text(
+                                "Checklist Detail",
+                                textAlign: TextAlign.center,
+                                style: TextStyle(
+                                    fontSize: 18.sp,
+                                    fontFamily: 'sofi',
+                                    color: Colors.blue,
+                                    fontWeight: FontWeight.bold,
+                                    height: 0.17.h,
+                                    letterSpacing: 1),
+                              ),
+                            ),
+                            SizedBox(height: 2.h),
+                            Row(
+                              children: [
+                                Icon(
+                                  Icons.edit,
+                                  color: Colors.blue,
+                                  size: 15.sp,
+                                ),
+                                SizedBox(width: 2.w),
+                                Text(
+                                  "Title : ",
+                                  textAlign: TextAlign.center,
+                                  style: TextStyle(
+                                      fontSize: 16.sp,
+                                      fontFamily: 'sofi',
+                                      color: Colors.black,
+                                      fontWeight: FontWeight.bold,
+                                      height: 0.17.h,
+                                      letterSpacing: 1),
+                                ),
+                                SizedBox(width: 2.w),
+                                Text(
+                                 (checklistmodal?.todayAlerts?[var1!]
+                                      .taskTitle)
+                                      .toString(),
+
+                                  textAlign: TextAlign.center,
+                                  style: TextStyle(
+                                      fontSize: 14.sp,
+                                      fontFamily: 'sofi',
+                                      color: Colors.black.withOpacity(0.7),
+                                      fontWeight: FontWeight.bold,
+                                      height: 0.17.h,
+                                      letterSpacing: 1),
+                                ),
+                              ],
+                            ),
+                            SizedBox(height: 1.h),
+                            Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              mainAxisAlignment: MainAxisAlignment.start,
+                              children: [
+                                Row(
+                                  children: [
+                                    Icon(
+                                      Icons.description,
+                                      color: Colors.blue,  size: 15.sp,
+                                    ),
+                                    SizedBox(width: 2.w),
+                                    Text(
+                                      "Description : ",
+                                      textAlign: TextAlign.center,
+                                      style: TextStyle(
+                                          fontSize: 16.sp,
+                                          fontFamily: 'sofi',
+                                          color: Colors.black,
+                                          fontWeight: FontWeight.bold,
+                                          height: 0.17.h,
+                                          letterSpacing: 1),
+                                    ),
+                                  ],
+                                ),
+                                SizedBox(height: 1.h),
+                                Text(
+                                 (checklistmodal?.todayAlerts?[var1!]
+                                      .taskDesc)
+                                      .toString(),
+
+                                  textAlign: TextAlign.center,
+                                  style: TextStyle(
+                                      fontSize: 14.sp,
+                                      fontFamily: 'sofi',
+                                      color: Colors.black.withOpacity(0.7),
+                                      fontWeight: FontWeight.bold,
+                                      height: 0.17.h,
+                                      letterSpacing: 1),
+                                ),
+                              ],
+                            ),
+                            SizedBox(height: 2.h),
+                            Row(
+                              children: [
+                                Icon(
+                                  Icons.calendar_month,
+                                  color: Colors.blue,
+                                  size: 15.sp,
+                                ),
+                                SizedBox(width: 2.w),
+                                Text(
+                                  "Start date : ",
+                                  textAlign: TextAlign.center,
+                                  style: TextStyle(
+                                      fontSize: 16.sp,
+                                      fontFamily: 'sofi',
+                                      color: Colors.black,
+                                      fontWeight: FontWeight.bold,
+                                      height: 0.17.h,
+                                      letterSpacing: 1),
+                                ),
+                                SizedBox(width: 2.w),
+                                Text(
+                                  (checklistmodal?.todayAlerts?[var1!]
+                                      .startTime)
+                                      .toString(),
+
+                                  textAlign: TextAlign.center,
+                                  style: TextStyle(
+                                      fontSize: 14.sp,
+                                      fontFamily: 'sofi',
+                                      color: Colors.black.withOpacity(0.7),
+                                      fontWeight: FontWeight.bold,
+                                      height: 0.17.h,
+                                      letterSpacing: 1),
+                                ),
+                              ],
+                            ),
+                            SizedBox(height: 1.h),
+                            Row(
+                              children: [
+                                Icon(
+                                  Icons.info,
+                                  color: Colors.blue,
+                                ),
+                                SizedBox(width: 2.w),
+                                Text(
+                                  "Status : ",
+                                  textAlign: TextAlign.center,
+                                  style: TextStyle(
+                                      fontSize: 16.sp,
+                                      fontFamily: 'sofi',
+                                      color: Colors.black,
+                                      fontWeight: FontWeight.bold,
+                                      height: 0.17.h,
+                                      letterSpacing: 1),
+                                ),
+                                SizedBox(width: 2.w),
+                                Text(
+                            (checklistmodal?.todayAlerts?[var1!]
+                                      .isCompleted) ==
+                                      '0'
+                                      ? 'Pending'
+                                      : 'Completed',
+
+                                  textAlign: TextAlign.center,
+                                  style: TextStyle(
+                                      fontSize: 14.sp,
+                                      fontFamily: 'sofi',
+                                      color: Colors.black.withOpacity(0.7),
+                                      fontWeight: FontWeight.bold,
+                                      height: 0.17.h,
+                                      letterSpacing: 1),
+                                ),
+                              ],
+                            ),
+                            SizedBox(height: 1.5.h),
+                          ],
+                        ),
+                      ),
+                    ))),
+            Positioned(
+                top: 1.1.h,
+                right: 0,
+                child: IconButton(
+                    onPressed: () {
+                      Get.back();
+                    },
+                    icon: Icon(CupertinoIcons.clear_circled_solid, size: 15.sp,)))
+          ],
+        );
+      },
+    );
+  }
+
+  markreadap(value, id) {
+    final Map<String, String> data = {};
+    data['isCompleted'] = value.toString();
+
+    checkInternet().then((internet) async {
+      if (internet) {
+        taskprovider().markcompletedapi(data, id).then((response) async {
+          markcompletemodal =
+              MarkcompletedModal.fromJson(json.decode(response.body));
+          if (response.statusCode == 200 && markcompletemodal?.status == "1") {
+            checklistap();
+
+          } else {
+            buildErrorDialog(
+                context, "Login Error", (userData?.message).toString());
+          }
+        });
+      } else {
+        buildErrorDialog(context, 'Error', "Internet Required");
+      }
+    });
+  }
+
+
+  delet(id) {
+    showModalBottomSheet(
+      backgroundColor: Colors.grey.shade100,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.only(
+          topRight: Radius.circular(15),
+          topLeft: Radius.circular(15),
+        ),
+      ),
+      context: context,
+      builder: (context) {
+        return Stack(
+          children: [
+            Container(
+              child: Padding(
+                padding: EdgeInsets.symmetric(vertical: 3.h, horizontal: 3.w),
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.start,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    SizedBox(height: 3.h),
+                    Text(
+                      'Are You Sure You Want to Delete This Task ?',
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                          fontSize: 16.sp,
+                          fontFamily: 'sofi',
+                          color: Colors.black,
+                          fontWeight: FontWeight.bold,
+                          height: 0.17.h,
+                          letterSpacing: 1),
+                    ),
+                    SizedBox(height: 3.h),
+                    Padding(
+                      padding: EdgeInsets.symmetric(horizontal: 2.5.w),
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.start,
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Row(
+                            crossAxisAlignment: CrossAxisAlignment.center,
+                            mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                            children: [
+                              InkWell(
+                                onTap: () {
+                                  Get.back();
+                                  deleteap(id);
+                                },
+                                child: Container(
+                                  width: 30.w,
+                                  alignment: Alignment.center,
+                                  padding: EdgeInsets.all(2.5.w),
+                                  decoration: BoxDecoration(
+                                      color: Colors.blue,
+                                      borderRadius: BorderRadius.circular(25)),
+                                  child: Text(
+                                    'Yes',
+                                    style: TextStyle(
+                                        fontSize: 13.sp,
+                                        fontFamily: 'sofi',
+                                        color: Colors.white,
+                                        fontWeight: FontWeight.bold,
+                                        letterSpacing: 1),
+                                  ),
+                                ),
+                              ),
+                              InkWell(
+                                onTap: () {
+                                  Get.back();
+                                },
+                                child: Container(
+                                  width: 30.w,
+                                  alignment: Alignment.center,
+                                  padding: EdgeInsets.all(2.5.w),
+                                  decoration: BoxDecoration(
+                                      border: Border.all(
+                                        color: Colors.white,
+                                      ),
+                                      color: Colors.white,
+                                      borderRadius: BorderRadius.circular(25)),
+                                  child: Text(
+                                    'No',
+                                    style: TextStyle(
+                                        fontSize: 13.sp,
+                                        fontFamily: 'sofi',
+                                        color: Colors.blue,
+                                        fontWeight: FontWeight.bold,
+                                        letterSpacing: 1),
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
+                          SizedBox(height: 2.h),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            Positioned(
+                right: 0,
+                child: IconButton(
+                    onPressed: () {
+                      Get.back();
+                    },
+                    icon: Icon(CupertinoIcons.clear_circled_solid)))
+          ],
+        );
+      },
+    );
+  }
+
+  deleteap(id) {
+    print("api");
+    print(id);
+    checkInternet().then((internet) async {
+      if (internet) {
+        taskprovider().removetodoapi(id).then((response) async {
+          removetodo = removeTodoModal.fromJson(json.decode(response.body));
+          if (response.statusCode == 200 && removetodo?.status == "1") {
+            checklistap();
+          } else {
+            buildErrorDialog(
+                context, "Login Error", (userData?.message).toString());
+          }
+        });
+      } else {
+        buildErrorDialog(context, 'Error', "Internet Required");
+      }
+    });
+  }
+
 
 }
