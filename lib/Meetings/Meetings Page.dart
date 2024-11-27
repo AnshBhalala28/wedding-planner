@@ -539,15 +539,15 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                           letterSpacing: 1),
                                     ),
                                   ),
-                                  Text(
-                                    'Title :',
-                                    style: TextStyle(
-                                        fontSize: 14.sp,
-                                        fontFamily: 'sofi',
-                                        color: Colors.black,
-                                        fontWeight: FontWeight.bold,
-                                        letterSpacing: 1),
-                                  ),
+                                  // Text(
+                                  //   'Title :',
+                                  //   style: TextStyle(
+                                  //       fontSize: 14.sp,
+                                  //       fontFamily: 'sofi',
+                                  //       color: Colors.black,
+                                  //       fontWeight: FontWeight.bold,
+                                  //       letterSpacing: 1),
+                                  // ),
                                   SizedBox(
                                     height: 1.h,
                                   ),
@@ -598,16 +598,16 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                     ),
                                   ),
                                   SizedBox(height: 1.h),
-                                  Text(
-                                    'Date :',
-                                    style:TextStyle(
-                                        fontSize: 14.sp,
-                                        fontFamily: 'sofi',
-                                        color: Colors.black,
-                                        fontWeight: FontWeight.bold,
-                                        letterSpacing: 1),
-                                  ),
-                                  SizedBox(height: 1.h),
+                                  // Text(
+                                  //   'Date :',
+                                  //   style:TextStyle(
+                                  //       fontSize: 14.sp,
+                                  //       fontFamily: 'sofi',
+                                  //       color: Colors.black,
+                                  //       fontWeight: FontWeight.bold,
+                                  //       letterSpacing: 1),
+                                  // ),
+                                  // SizedBox(height: 1.h),
                                   TextFormField(
                                     readOnly: true,
                                     controller: _start,
@@ -676,16 +676,16 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                     ),
                                   ),
                                   SizedBox(height: 2.h),
-                                  Text(
-                                    'Time :',
-                                    style: TextStyle(
-                                        fontSize: 14.sp,
-                                        fontFamily: 'sofi',
-                                        color: Colors.black,
-                                        fontWeight: FontWeight.bold,
-                                        letterSpacing: 1),
-                                  ),
-                                  SizedBox(height: 1.h),
+                                  // Text(
+                                  //   'Time :',
+                                  //   style: TextStyle(
+                                  //       fontSize: 14.sp,
+                                  //       fontFamily: 'sofi',
+                                  //       color: Colors.black,
+                                  //       fontWeight: FontWeight.bold,
+                                  //       letterSpacing: 1),
+                                  // ),
+                                  //SizedBox(height: 1.h),
                                   Container(
                                     width: 90.w,
                                     decoration: BoxDecoration(
@@ -793,16 +793,16 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                           ),
                                         ),
                                   SizedBox(height: 2.h),
-                                  Text(
-                                    'Meeting Place :',
-                                    style: TextStyle(
-                                        fontSize: 14.sp,
-                                        fontFamily: 'sofi',
-                                        color: Colors.black,
-                                        fontWeight: FontWeight.bold,
-                                        letterSpacing: 1),
-                                  ),
-                                  SizedBox(height: 1.h),
+                                  // Text(
+                                  //   'Meeting Place :',
+                                  //   style: TextStyle(
+                                  //       fontSize: 14.sp,
+                                  //       fontFamily: 'sofi',
+                                  //       color: Colors.black,
+                                  //       fontWeight: FontWeight.bold,
+                                  //       letterSpacing: 1),
+                                  // ),
+                                  // SizedBox(height: 1.h),
                                   Container(
                                     width: 90.w,
                                     decoration: BoxDecoration(
@@ -875,7 +875,8 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                               decoration: InputDecoration(
                                                 prefixIcon: Icon(
                                                   Icons.video_call_outlined,
-                                                  color: Colors.blue,size: 15.sp,
+                                                  color: buttoncolor
+                                                  ,size: 15.sp,
                                                 ),
                                                 border: InputBorder.none,
                                                 fillColor: Colors.white,
@@ -990,18 +991,18 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                                   ),
                                                 )
                                               : Container(),
-                                  SizedBox(height: 2.h),
-
-                                  Text(
-                                    'Comment :',
-                                    style: TextStyle(
-                                        fontSize: 14.sp,
-                                        fontFamily: 'sofi',
-                                        color: Colors.black,
-                                        fontWeight: FontWeight.bold,
-                                        letterSpacing: 1),
-                                  ),
                                   SizedBox(height: 1.h),
+
+                                  // Text(
+                                  //   'Comment :',
+                                  //   style: TextStyle(
+                                  //       fontSize: 14.sp,
+                                  //       fontFamily: 'sofi',
+                                  //       color: Colors.black,
+                                  //       fontWeight: FontWeight.bold,
+                                  //       letterSpacing: 1),
+                                  // ),
+                                  // SizedBox(height: 1.h),
                                   TextFormField(
 
                                     maxLines: 5,

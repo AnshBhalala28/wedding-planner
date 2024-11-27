@@ -843,7 +843,7 @@ class _Check_listState extends State<Check_list> {
                                                                 Icons
                                                                     .check_box_rounded,
                                                                 color:
-                                                                    Colors.blue,
+                                                                    buttoncolor,
                                                                 size: 22.sp,
                                                               )
                                                             : Icon(
@@ -879,7 +879,7 @@ class _Check_listState extends State<Check_list> {
                                                                             index]
                                                                         .isCompleted ==
                                                                     "1"
-                                                                ? Colors.blue
+                                                                ? buttoncolor
                                                                 : Colors
                                                                     .black87),
                                                             decoration: (searchchecklist
@@ -892,7 +892,7 @@ class _Check_listState extends State<Check_list> {
                                                                 : TextDecoration
                                                                     .none),
                                                             decorationColor:
-                                                                Colors.blue,
+                                                            buttoncolor,
                                                             decorationThickness:
                                                                 2,
                                                             fontSize: 13.sp,
@@ -943,7 +943,7 @@ class _Check_listState extends State<Check_list> {
                                 alignment: Alignment.center,
                                 padding: EdgeInsets.all(2.5.w),
                                 decoration: BoxDecoration(
-                                    color: Colors.blue,
+                                    color: buttoncolor,
                                     borderRadius: BorderRadius.circular(25)),
                                 child: Row(
                                   children: [
@@ -1160,7 +1160,7 @@ class _Check_listState extends State<Check_list> {
                                   alignment: Alignment.center,
                                   padding: EdgeInsets.all(2.5.w),
                                   decoration: BoxDecoration(
-                                      color: Colors.blue,
+                                      color: buttoncolor,
                                       borderRadius: BorderRadius.circular(25)),
                                   child: Text(
                                     'Yes',
@@ -1192,7 +1192,7 @@ class _Check_listState extends State<Check_list> {
                                     style: TextStyle(
                                         fontSize: 13.sp,
                                         fontFamily: 'sofi',
-                                        color: Colors.blue,
+                                        color: buttoncolor,
                                         fontWeight: FontWeight.bold,
                                         letterSpacing: 1),
                                   ),
@@ -1316,7 +1316,7 @@ class _Check_listState extends State<Check_list> {
                                   style: TextStyle(
                                       fontSize: 17.sp,
                                       fontFamily: 'sofi',
-                                      color: Colors.blue,
+                                      color: buttoncolor,
                                       fontWeight: FontWeight.bold,
                                       height: 0.17.h,
                                       letterSpacing: 1),
@@ -1348,7 +1348,7 @@ class _Check_listState extends State<Check_list> {
                                     fontFamily: 'Meta1',fontSize: isPhone?10.sp:15.sp,),
                                 decoration: InputDecoration(
                                   prefixIcon:
-                                      Icon(Icons.note_add, color: Colors.blue,size: 15.sp,),
+                                      Icon(Icons.note_add, color: buttoncolor,size: 15.sp,),
                                   border: InputBorder.none,
                                   fillColor: Colors.white,
                                   filled: true,
@@ -1405,7 +1405,7 @@ class _Check_listState extends State<Check_list> {
                                     decoration: InputDecoration(
                                       prefixIcon: Icon(
                                         Icons.description,
-                                        color: Colors.blue,size: 15.sp,
+                                        color: buttoncolor,size: 15.sp,
                                       ),
                                       border: InputBorder.none,
                                       fillColor: Colors.white,
@@ -1518,7 +1518,7 @@ class _Check_listState extends State<Check_list> {
                                     fontFamily: 'Meta1', fontSize: isPhone?10.sp:15.sp,),
                                 decoration: InputDecoration(
                                   prefixIcon: Icon(Icons.calendar_month,size: 15.sp,
-                                      color: Colors.blue,),
+                                      color: buttoncolor,),
                                   border: InputBorder.none,
                                   fillColor: Colors.white,
                                   filled: true,
@@ -1582,7 +1582,7 @@ class _Check_listState extends State<Check_list> {
                                       alignment: Alignment.center,
                                       padding: EdgeInsets.all(2.5.w),
                                       decoration: BoxDecoration(
-                                          color: Colors.blue,
+                                          color: buttoncolor,
                                           borderRadius:
                                               BorderRadius.circular(25)),
                                       child: Row(
@@ -1665,7 +1665,7 @@ class _Check_listState extends State<Check_list> {
                                 style: TextStyle(
                                     fontSize: 18.sp,
                                     fontFamily: 'sofi',
-                                    color: Colors.blue,
+                                    color: buttoncolor,
                                     fontWeight: FontWeight.bold,
                                     height: 0.17.h,
                                     letterSpacing: 1),
@@ -1676,7 +1676,7 @@ class _Check_listState extends State<Check_list> {
                               children: [
                                 Icon(
                                   Icons.edit,
-                                  color: Colors.blue,
+                                  color: buttoncolor,
                                   size: 15.sp,
                                 ),
                                 SizedBox(width: 2.w),
@@ -1728,7 +1728,7 @@ class _Check_listState extends State<Check_list> {
                                   children: [
                                     Icon(
                                       Icons.description,
-                                      color: Colors.blue,  size: 15.sp,
+                                      color: buttoncolor,  size: 15.sp,
                                     ),
                                     SizedBox(width: 2.w),
                                     Text(
@@ -1777,7 +1777,7 @@ class _Check_listState extends State<Check_list> {
                               children: [
                                 Icon(
                                   Icons.calendar_month,
-                                  color: Colors.blue,
+                                  color: buttoncolor,
                                   size: 15.sp,
                                 ),
                                 SizedBox(width: 2.w),
@@ -1825,7 +1825,7 @@ class _Check_listState extends State<Check_list> {
                               children: [
                                 Icon(
                                   Icons.info,
-                                  color: Colors.blue,
+                                  color: buttoncolor,
                                 ),
                                 SizedBox(width: 2.w),
                                 Text(
