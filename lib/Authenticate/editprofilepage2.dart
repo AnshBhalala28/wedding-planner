@@ -95,9 +95,9 @@ class _EditProfile2State extends State<EditProfile2> {
                 decoration: BoxDecoration(
                     image: DecorationImage(
                   image:  isPhone?AssetImage(
-                    'assets/profile.png',
+                    'assets/profile (1).png',
                   ):AssetImage(
-                    'assets/bgch.png',
+                    'assets/profile (1).png',
                   ),
                   fit: BoxFit.cover,
                 )),

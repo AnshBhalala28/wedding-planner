@@ -88,8 +88,9 @@ class _ThreadPageState extends State<ThreadPage> {
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
+        backgroundColor: bgcolor,
         appBar: AppBar(
-          backgroundColor: Colors.white,
+          backgroundColor: bgcolor,
           leadingWidth: 300.w,
           leading: Row(
             mainAxisAlignment: MainAxisAlignment.center,
@@ -105,7 +106,7 @@ class _ThreadPageState extends State<ThreadPage> {
                       },
                       icon: Icon(
                         Icons.arrow_back_ios_new_rounded,
-                        color: Colors.blue,
+                        color:buttoncolor,
                       )),
                   Container(
                     margin: EdgeInsets.symmetric(horizontal: 1.w),
@@ -336,7 +337,7 @@ class _ThreadPageState extends State<ThreadPage> {
                                                                     1.3.h),
                                                         decoration:
                                                             BoxDecoration(
-                                                          color: Colors.blue,
+                                                          color:buttoncolor,
                                                           borderRadius:
                                                               BorderRadius.only(
                                                             bottomLeft:
@@ -814,7 +815,7 @@ class _ThreadPageState extends State<ThreadPage> {
                               icon: Icon(
                                 Icons.attach_file,
                                 size: 20.sp,
-                                color: Colors.blue,
+                                color:buttoncolor,
                               )),
                           Container(
                             decoration: BoxDecoration(
@@ -862,7 +863,7 @@ class _ThreadPageState extends State<ThreadPage> {
                                   alignment: Alignment.center,
                                   padding: EdgeInsets.all(2.5.w),
                                   decoration: BoxDecoration(
-                                      color: Colors.blue,
+                                      color:buttoncolor,
                                       borderRadius: BorderRadius.circular(90)),
                                   child: Center(
                                       child: Icon(
@@ -975,7 +976,7 @@ class _ThreadPageState extends State<ThreadPage> {
                                       width: 50.0,
                                       decoration: BoxDecoration(
                                           shape: BoxShape.circle,
-                                          color: Colors.blue),
+                                          color:buttoncolor),
                                       child: Icon(
                                         Icons.video_camera_back,
                                         color: Colors.white,
@@ -1020,7 +1021,7 @@ class _ThreadPageState extends State<ThreadPage> {
                                       width: 50.0,
                                       decoration: BoxDecoration(
                                           shape: BoxShape.circle,
-                                          color: Colors.blue),
+                                          color:buttoncolor),
                                       child: Icon(
                                         Icons.photo,
                                         color: Colors.white,
@@ -1066,7 +1067,7 @@ class _ThreadPageState extends State<ThreadPage> {
                                       width: 50.0,
                                       decoration: BoxDecoration(
                                           shape: BoxShape.circle,
-                                          color: Colors.blue),
+                                          color:buttoncolor),
                                       child: Icon(
                                         Icons.contact_page,
                                         color: Colors.white,

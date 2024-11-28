@@ -991,8 +991,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                                                       BorderRadius
                                                                           .circular(
                                                                               8),
-                                                                  color: Colors
-                                                                      .blue),
+                                                                  color:buttoncolor),
                                                               child:
                                                                   Image.asset(
                                                                 "assets/bottom/5.png",

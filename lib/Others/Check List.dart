@@ -140,7 +140,7 @@ class _Check_listState extends State<Check_list> {
                                             decoration: BoxDecoration(
                                                 color: sel1 == index
                                                     ? buttoncolor
-                                                    : Colors.white,
+                                                    : textfieldcolor,
                                                 borderRadius:
                                                     BorderRadius.circular(25)),
                                             margin: EdgeInsets.symmetric(
@@ -150,7 +150,7 @@ class _Check_listState extends State<Check_list> {
                                                     fontSize: 14.5.sp,
                                                     fontFamily: 'sofi',
                                                     color: sel1 == index
-                                                        ? Colors.white
+                                                        ? textfieldcolor
                                                         : buttoncolor,
                                                     fontWeight: FontWeight.bold,
                                                     letterSpacing: 1)),
@@ -940,7 +940,7 @@ class _Check_listState extends State<Check_list> {
                                         child: Icon(
                                       CupertinoIcons.add,
                                       size: 18.sp,
-                                      color: Colors.white,
+                                      color: textfieldcolor,
                                     )),
                                     Text(
                                       "Add Check List",
@@ -948,7 +948,7 @@ class _Check_listState extends State<Check_list> {
                                         fontSize: 14.sp,
                                         fontFamily: 'sofi',
                                         letterSpacing: 1,
-                                        color: Colors.white,
+                                        color: textfieldcolor,
                                         fontWeight: FontWeight.bold,
                                       ),
                                     ),
@@ -994,8 +994,8 @@ class _Check_listState extends State<Check_list> {
       height: 6.5.h,
       padding: EdgeInsets.symmetric(horizontal: 7),
       decoration: BoxDecoration(
-        color: Colors.white,
-        border: Border.all(color: Colors.white),
+        color: textfieldcolor,
+        border: Border.all(color: textfieldcolor),
         borderRadius: BorderRadius.circular(65),
       ),
       child: TextField(
@@ -1156,7 +1156,7 @@ class _Check_listState extends State<Check_list> {
                                     style: TextStyle(
                                         fontSize: 13.sp,
                                         fontFamily: 'sofi',
-                                        color: Colors.white,
+                                        color: textfieldcolor,
                                         fontWeight: FontWeight.bold,
                                         letterSpacing: 1),
                                   ),
@@ -1172,9 +1172,9 @@ class _Check_listState extends State<Check_list> {
                                   padding: EdgeInsets.all(2.5.w),
                                   decoration: BoxDecoration(
                                       border: Border.all(
-                                        color: Colors.white,
+                                        color: textfieldcolor,
                                       ),
-                                      color: Colors.white,
+                                      color: textfieldcolor,
                                       borderRadius: BorderRadius.circular(25)),
                                   child: Text(
                                     'No',
@@ -1340,24 +1340,24 @@ class _Check_listState extends State<Check_list> {
                                   prefixIcon:
                                       Icon(Icons.note_add, color: buttoncolor,size: 15.sp,),
                                   border: InputBorder.none,
-                                  fillColor: Colors.white,
+                                  fillColor: textfieldcolor,
                                   filled: true,
                                   enabledBorder: OutlineInputBorder(
                                       borderRadius: BorderRadius.circular(25),
                                       borderSide:
-                                          BorderSide(color: Colors.white)),
+                                          BorderSide(color: textfieldcolor)),
                                   disabledBorder: OutlineInputBorder(
                                       borderRadius: BorderRadius.circular(25),
                                       borderSide:
-                                          BorderSide(color: Colors.white)),
+                                          BorderSide(color: textfieldcolor)),
                                   focusedBorder: OutlineInputBorder(
                                       borderRadius: BorderRadius.circular(25),
                                       borderSide:
-                                          BorderSide(color: Colors.white)),
+                                          BorderSide(color: textfieldcolor)),
                                   errorBorder: OutlineInputBorder(
                                       borderRadius: BorderRadius.circular(25),
                                       borderSide:
-                                          BorderSide(color: Colors.white)),
+                                          BorderSide(color: textfieldcolor)),
                                   hintText: 'Title',
                                   hintStyle: TextStyle(
                                       color: Colors.black.withOpacity(0.67),
@@ -1398,28 +1398,28 @@ class _Check_listState extends State<Check_list> {
                                         color: buttoncolor,size: 15.sp,
                                       ),
                                       border: InputBorder.none,
-                                      fillColor: Colors.white,
+                                      fillColor: textfieldcolor,
                                       filled: true,
                                       enabledBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
                                           borderSide:
-                                              BorderSide(color: Colors.white)),
+                                              BorderSide(color: textfieldcolor)),
                                       disabledBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
                                           borderSide:
-                                              BorderSide(color: Colors.white)),
+                                              BorderSide(color: textfieldcolor)),
                                       focusedBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
                                           borderSide:
-                                              BorderSide(color: Colors.white)),
+                                              BorderSide(color: textfieldcolor)),
                                       errorBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
                                           borderSide:
-                                              BorderSide(color: Colors.white)),
+                                              BorderSide(color: textfieldcolor)),
                                       hintText: 'Description',
                                       hintStyle: TextStyle(
                                           color: Colors.black.withOpacity(0.67),
@@ -1510,24 +1510,24 @@ class _Check_listState extends State<Check_list> {
                                   prefixIcon: Icon(Icons.calendar_month,size: 15.sp,
                                       color: buttoncolor,),
                                   border: InputBorder.none,
-                                  fillColor: Colors.white,
+                                  fillColor: textfieldcolor,
                                   filled: true,
                                   enabledBorder: OutlineInputBorder(
                                       borderRadius: BorderRadius.circular(25),
                                       borderSide:
-                                          BorderSide(color: Colors.white)),
+                                          BorderSide(color: textfieldcolor)),
                                   disabledBorder: OutlineInputBorder(
                                       borderRadius: BorderRadius.circular(25),
                                       borderSide:
-                                          BorderSide(color: Colors.white)),
+                                          BorderSide(color: textfieldcolor)),
                                   focusedBorder: OutlineInputBorder(
                                       borderRadius: BorderRadius.circular(25),
                                       borderSide:
-                                          BorderSide(color: Colors.white)),
+                                          BorderSide(color: textfieldcolor)),
                                   errorBorder: OutlineInputBorder(
                                       borderRadius: BorderRadius.circular(25),
                                       borderSide:
-                                          BorderSide(color: Colors.white)),
+                                          BorderSide(color: textfieldcolor)),
                                   hintText: 'Start date',
                                   hintStyle: TextStyle(
                                       color: Colors.black.withOpacity(0.67),
@@ -1582,7 +1582,7 @@ class _Check_listState extends State<Check_list> {
                                           Icon(
                                             CupertinoIcons.add,
                                             size: 17.sp,
-                                            color: Colors.white,
+                                            color: textfieldcolor,
                                           ),
                                           SizedBox(
                                             width: 2.w,
@@ -1592,7 +1592,7 @@ class _Check_listState extends State<Check_list> {
                                             style: TextStyle(
                                                 fontSize: 13.sp,
                                                 fontFamily: 'sofi',
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 fontWeight: FontWeight.bold,
                                                 letterSpacing: 1),
                                           ),

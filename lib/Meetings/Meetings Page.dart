@@ -144,7 +144,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                             child: Icon(
                                           Icons.add,
                                           size: 17.sp,
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ))),
                                     SizedBox(
                                       width: 2.w,
@@ -188,7 +188,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                 child: Card(
                                     color: sel1 == index
                                         ? buttoncolor
-                                        : Colors.white,
+                                        : textfieldcolor,
                                     shape: RoundedRectangleBorder(
                                         borderRadius:
                                             BorderRadius.circular(10)),
@@ -209,7 +209,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                               fontWeight: FontWeight.bold,
                                               letterSpacing: 1,
                                               color: sel1 == index
-                                                  ? Colors.white
+                                                  ? textfieldcolor
                                                   : buttoncolor),
                                         ),
                                         SizedBox(height: 0.5.h),
@@ -243,7 +243,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                               fontWeight: FontWeight.bold,
                                               letterSpacing: 1,
                                               color: sel1 == index
-                                                  ? Colors.white
+                                                  ? textfieldcolor
                                                   : buttoncolor),
                                         ),
                                       ],
@@ -295,7 +295,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                           margin: EdgeInsets.symmetric(
                                               vertical: 1.h),
                                           decoration: BoxDecoration(
-                                            color: Colors.white,
+                                            color: textfieldcolor,
                                             borderRadius:
                                                 BorderRadius.circular(20),
                                           ),
@@ -353,7 +353,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                                             buttoncolor,
                                                             Colors
                                                                 .white,
-                                                            Colors.white12
+                                                            textfieldcolor
                                                           ],
                                                         ),
                                                       ),
@@ -377,7 +377,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                                         Icon(
                                                           Icons.alarm,
                                                           size: 18.sp,
-                                                          color: Colors.blue,
+                                                          color: buttoncolor,
                                                         ),
                                                         SizedBox(
                                                           width: 1.w,
@@ -501,7 +501,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(16),
               ),
-              backgroundColor: Colors.grey.shade100,
+              backgroundColor: bgcolor,
               child: Stack(
                 children: [
                   Container(
@@ -566,28 +566,28 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                         color: buttoncolor,size: 15.sp,
                                       ),
                                       border: InputBorder.none,
-                                      fillColor: Colors.white,
+                                      fillColor: textfieldcolor,
                                       filled: true,
                                       enabledBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
                                           borderSide:
-                                              BorderSide(color: Colors.white)),
+                                              BorderSide(color: textfieldcolor)),
                                       disabledBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
                                           borderSide:
-                                              BorderSide(color: Colors.white)),
+                                              BorderSide(color: textfieldcolor)),
                                       focusedBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
                                           borderSide:
-                                              BorderSide(color: Colors.white)),
+                                              BorderSide(color: textfieldcolor)),
                                       errorBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
                                           borderSide:
-                                              BorderSide(color: Colors.white)),
+                                              BorderSide(color: textfieldcolor)),
                                       hintText: 'Title',
                                       hintStyle: TextStyle(
                                           color: Colors.black.withOpacity(0.67),
@@ -644,28 +644,28 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                       prefixIcon: Icon(Icons.calendar_month,size: 15.sp,
                                           color: buttoncolor),
                                       border: InputBorder.none,
-                                      fillColor: Colors.white,
+                                      fillColor: textfieldcolor,
                                       filled: true,
                                       enabledBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
                                           borderSide:
-                                              BorderSide(color: Colors.white)),
+                                              BorderSide(color: textfieldcolor)),
                                       disabledBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
                                           borderSide:
-                                              BorderSide(color: Colors.white)),
+                                              BorderSide(color: textfieldcolor)),
                                       focusedBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
                                           borderSide:
-                                              BorderSide(color: Colors.white)),
+                                              BorderSide(color: textfieldcolor)),
                                       errorBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
                                           borderSide:
-                                              BorderSide(color: Colors.white)),
+                                              BorderSide(color: textfieldcolor)),
                                       hintText: 'Date',
                                       hintStyle: TextStyle(
                                           color: Colors.black.withOpacity(0.67),
@@ -686,9 +686,9 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                   Container(
                                     width: 90.w,
                                     decoration: BoxDecoration(
-                                      color: Colors.white,
+                                      color: textfieldcolor,
                                       border: Border.all(
-                                          width: 1, color: Colors.white),
+                                          width: 1, color: textfieldcolor),
                                       borderRadius: BorderRadius.circular(50),
                                     ),
                                     padding: EdgeInsets.symmetric(
@@ -760,28 +760,28 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                                 Icons.access_time_rounded,
                                                 color: buttoncolor,size: 15.sp,),
                                             border: InputBorder.none,
-                                            fillColor: Colors.white,
+                                            fillColor: textfieldcolor,
                                             filled: true,
                                             enabledBorder: OutlineInputBorder(
                                                 borderRadius:
                                                     BorderRadius.circular(25),
                                                 borderSide: BorderSide(
-                                                    color: Colors.white)),
+                                                    color: textfieldcolor)),
                                             disabledBorder: OutlineInputBorder(
                                                 borderRadius:
                                                     BorderRadius.circular(25),
                                                 borderSide: BorderSide(
-                                                    color: Colors.white)),
+                                                    color: textfieldcolor)),
                                             focusedBorder: OutlineInputBorder(
                                                 borderRadius:
                                                     BorderRadius.circular(25),
                                                 borderSide: BorderSide(
-                                                    color: Colors.white)),
+                                                    color: textfieldcolor)),
                                             errorBorder: OutlineInputBorder(
                                                 borderRadius:
                                                     BorderRadius.circular(25),
                                                 borderSide: BorderSide(
-                                                    color: Colors.white)),
+                                                    color: textfieldcolor)),
                                             hintText: 'Select Time',
                                             hintStyle: TextStyle(
                                                 color: Colors.black
@@ -803,9 +803,9 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                   Container(
                                     width: 90.w,
                                     decoration: BoxDecoration(
-                                      color: Colors.white,
+                                      color: textfieldcolor,
                                       border: Border.all(
-                                          width: 1, color: Colors.white),
+                                          width: 1, color: textfieldcolor),
                                       borderRadius: BorderRadius.circular(50),
                                     ),
                                     padding: EdgeInsets.symmetric(
@@ -876,7 +876,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                                   ,size: 15.sp,
                                                 ),
                                                 border: InputBorder.none,
-                                                fillColor: Colors.white,
+                                                fillColor: textfieldcolor,
                                                 filled: true,
                                                 enabledBorder:
                                                     OutlineInputBorder(
@@ -885,7 +885,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                                                 .circular(25),
                                                         borderSide: BorderSide(
                                                             color:
-                                                                Colors.white)),
+                                                                textfieldcolor)),
                                                 disabledBorder:
                                                     OutlineInputBorder(
                                                         borderRadius:
@@ -893,7 +893,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                                                 .circular(25),
                                                         borderSide: BorderSide(
                                                             color:
-                                                                Colors.white)),
+                                                                textfieldcolor)),
                                                 focusedBorder:
                                                     OutlineInputBorder(
                                                         borderRadius:
@@ -901,13 +901,13 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                                                 .circular(25),
                                                         borderSide: BorderSide(
                                                             color:
-                                                                Colors.white)),
+                                                                textfieldcolor)),
                                                 errorBorder: OutlineInputBorder(
                                                     borderRadius:
                                                         BorderRadius.circular(
                                                             25),
                                                     borderSide: BorderSide(
-                                                        color: Colors.white)),
+                                                        color: textfieldcolor)),
                                                 hintText: 'Add Zoom Link',
                                                 hintStyle: TextStyle(
                                                     color: Colors.black
@@ -938,7 +938,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                                       color: buttoncolor,size: 15.sp,
                                                     ),
                                                     border: InputBorder.none,
-                                                    fillColor: Colors.white,
+                                                    fillColor: textfieldcolor,
                                                     filled: true,
                                                     enabledBorder:
                                                         OutlineInputBorder(
@@ -1020,28 +1020,28 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                         color: buttoncolor,size: 15.sp,
                                       ),
                                       border: InputBorder.none,
-                                      fillColor: Colors.white,
+                                      fillColor:textfieldcolor,
                                       filled: true,
                                       enabledBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
                                           borderSide:
-                                              BorderSide(color: Colors.white)),
+                                              BorderSide(color: textfieldcolor)),
                                       disabledBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
                                           borderSide:
-                                              BorderSide(color: Colors.white)),
+                                              BorderSide(color: textfieldcolor)),
                                       focusedBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
                                           borderSide:
-                                              BorderSide(color: Colors.white)),
+                                              BorderSide(color: textfieldcolor)),
                                       errorBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
                                           borderSide:
-                                              BorderSide(color: Colors.white)),
+                                              BorderSide(color: textfieldcolor)),
                                       hintText: 'Comment (Optional)',
                                       hintStyle: TextStyle(
                                           color: Colors.black.withOpacity(0.67),
@@ -1072,7 +1072,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                               Icon(
                                                 CupertinoIcons.add,
                                                 size: 15.sp,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                               ),
                                               SizedBox(
                                                 width: 2.w,
@@ -1082,7 +1082,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                                 style: TextStyle(
                                                     fontSize: 13.sp,
                                                     fontFamily: 'sofi',
-                                                    color: Colors.white,
+                                                    color: textfieldcolor,
                                                     fontWeight: FontWeight.bold,
                                                     letterSpacing: 1),
                                               ),

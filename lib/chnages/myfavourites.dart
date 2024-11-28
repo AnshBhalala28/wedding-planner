@@ -202,7 +202,7 @@ class _myfavouriteState extends State<myfavourite> {
       isLoading: isLoading,
       scaffold: Scaffold(
         drawer: drawer1(),
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         key: scaffoldKey9,
         extendBody: true,
         body: isLoading
@@ -467,7 +467,7 @@ class _myfavouriteState extends State<myfavourite> {
                                                                       .circular(
                                                                           7),
                                                               color:
-                                                                  Colors.blue),
+                                                                  buttoncolor),
                                                           child: Icon(
                                                             Icons.favorite,
                                                             color: Colors.white,
@@ -580,7 +580,7 @@ class _myfavouriteState extends State<myfavourite> {
                                   alignment: Alignment.center,
                                   padding: EdgeInsets.all(2.5.w),
                                   decoration: BoxDecoration(
-                                      color: Colors.blue,
+                                      color: buttoncolor,
                                       borderRadius: BorderRadius.circular(25)),
                                   child: Text(
                                     'Yes',
@@ -603,7 +603,7 @@ class _myfavouriteState extends State<myfavourite> {
                                   padding: EdgeInsets.all(2.5.w),
                                   decoration: BoxDecoration(
                                       border: Border.all(
-                                        color: Colors.blue,
+                                        color: buttoncolor,
                                       ),
                                       color: Color(0xfff4f4f4),
                                       borderRadius: BorderRadius.circular(25)),
@@ -612,7 +612,7 @@ class _myfavouriteState extends State<myfavourite> {
                                     style: TextStyle(
                                         fontSize: 13.sp,
                                         fontFamily: 'sofi',
-                                        color: Colors.blue,
+                                        color: buttoncolor,
                                         fontWeight: FontWeight.bold,
                                         letterSpacing: 1),
                                   ),

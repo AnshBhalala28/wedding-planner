@@ -118,7 +118,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
                               width: isPhone?17.w:16.w,
                               decoration:BoxDecoration(
                                   borderRadius: BorderRadius.circular(9000),
-                                  border: Border.all(color: Colors.blue, width: 3)),
+                                  border: Border.all(color: buttoncolor, width: 3)),
                               child: ClipRRect(
                                 borderRadius: BorderRadius.circular(9000),
                                 child: CachedNetworkImage(
@@ -171,7 +171,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
                                     padding: EdgeInsets.symmetric(
                                         horizontal: 0.70.h, vertical: 1.h),
                                     decoration: BoxDecoration(
-                                        color: Colors.white,
+                                        color: textfieldcolor,
                                         borderRadius:
                                             BorderRadius.circular(20)),
                                     margin: EdgeInsets.symmetric(vertical: 1.h),
@@ -184,11 +184,11 @@ class _NotificationScreenState extends State<NotificationScreen> {
                                         Container(
                                           padding: EdgeInsets.all(2.w),
                                           decoration: BoxDecoration(
-                                              color: Colors.white,
+                                              color: textfieldcolor,
                                               borderRadius:
                                                   BorderRadius.circular(90),
                                               border: Border.all(
-                                                  color: Colors.blue,
+                                                  color: buttoncolor,
                                                   width: 2)),
                                           child: Icon(
                                               notificationmodal
@@ -211,7 +211,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
                                                           ? Icons
                                                               .attach_money_rounded
                                                           : Icons.quora,
-                                              color: Colors.blue,
+                                              color: buttoncolor,
                                               size: 24.sp),
                                         ),
                                         SizedBox(width: 2.w),

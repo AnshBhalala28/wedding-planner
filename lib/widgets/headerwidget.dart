@@ -73,7 +73,7 @@ Widget header({
                                   margin: EdgeInsets.only(
                                       left: 1.w, right: 3.w, top: 1.h),
                                   decoration: BoxDecoration(
-                                      color: Colors.white,
+                                      color: textfieldcolor,
                                       borderRadius: BorderRadius.circular(20)),
                                   child: Column(
                                     children: [
@@ -86,7 +86,7 @@ Widget header({
                                           Container(
                                             padding: EdgeInsets.all(1.w),
                                             decoration: BoxDecoration(
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 borderRadius:
                                                     BorderRadius.circular(90),
                                                 border: Border.all(
@@ -128,7 +128,7 @@ Widget header({
                                   ),
                                 ),
                                 Divider(
-                                  color: Colors.blue,
+                                  color: buttoncolor,
                                 )
                               ],
                             ),
@@ -170,12 +170,12 @@ Widget header({
                                         "View All",
                                         style: TextStyle(
                                             fontSize: 15.sp,
-                                            color: Colors.blue,
+                                            color: buttoncolor,
                                             fontFamily: 'get'),
                                       )),
                                       Icon(
                                         Icons.arrow_forward,
-                                        color: Colors.blue,
+                                        color: buttoncolor,
                                       )
                                     ],
                                   ),
@@ -203,7 +203,7 @@ Widget header({
                                       fontSize: 10.sp,
                                       fontWeight: FontWeight.bold,
                                       fontFamily: 'sofi',
-                                      color: Colors.white,
+                                      color: textfieldcolor,
                                     )),
                           ))
                       : Container()
