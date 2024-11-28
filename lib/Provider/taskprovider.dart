@@ -874,6 +874,25 @@ print("urlurlurl${url}");
     return responseJson;
   }
 
+
+
+  // send email api
+  Future<http.Response> sendemailapi(Map<String, String> bodyData) async {
+    String? url = '$baseUrl/mailItenerary/${userData?.user?.id}';
+
+    var responseJson;
+    final response = await http
+        .post(Uri.parse(url), headers: headers, body: bodyData)
+        .timeout(
+      const Duration(seconds: 60),
+      onTimeout: () {
+        throw const SocketException('Something went wrong');
+      },
+    );
+    responseJson = responses(response);
+    return responseJson;
+  }
+
   Future<http.Response> FloorplansList() async {
     String? url = '$baseUrl/venueFloorPlans/${userData?.user?.vid}';
     var responseJson;

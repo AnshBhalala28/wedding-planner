@@ -5,8 +5,10 @@ import 'package:file_picker/file_picker.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_easyloading/flutter_easyloading.dart';
+import 'package:fluttertoast/fluttertoast.dart';
 import 'package:get/get.dart';
 import 'package:sizer/sizer.dart';
+import 'package:wedding_planner/Modal/EmailSendModel.dart';
 import 'package:wedding_planner/Modal/deleteItineraryModal.dart';
 import 'package:wedding_planner/Modal/itienraryModal.dart';
 import 'package:wedding_planner/widgets/drawer.dart';
@@ -209,21 +211,26 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                       ),
                       SizedBox(height: 4.h),
                       if (itienrarymodal?.data?.filePath != null)
-                        Container(
-                          width: 50.w,
-                          height: 4.5.h,
-                          decoration: BoxDecoration(
-                            color: buttoncolor,
-                            borderRadius: BorderRadius.circular(25.sp),
+                        GestureDetector(
+                          onTap: (){
+                            sendmailap();
+                          },
+                          child: Container(
+                            width: 50.w,
+                            height: 4.5.h,
+                            decoration: BoxDecoration(
+                              color: buttoncolor,
+                              borderRadius: BorderRadius.circular(25.sp),
+                            ),
+                            child: Center(
+                                child: Text(
+                                  "Send File to Email",
+                                  style: TextStyle(
+                                      fontSize: 14.sp,
+                                      color: Colors.white,
+                                      fontFamily: 'sofi'),
+                                )),
                           ),
-                          child: Center(
-                              child: Text(
-                                "Send File to Email",
-                                style: TextStyle(
-                                    fontSize: 14.sp,
-                                    color: Colors.white,
-                                    fontFamily: 'sofi'),
-                              )),
                         ),
 
                     ]),
@@ -432,4 +439,41 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
       }
     });
   }
+
+  sendmailap() {
+    EasyLoading.show(
+        status: 'Sending Please Wait ..',
+        indicator: CircularProgressIndicator(
+          color: Colors.white,
+        ));
+    final Map<String, String> data = {};
+    print(data);
+    checkInternet().then((internet) async {
+      if (internet) {
+        taskprovider().sendemailapi(data).then((response) async {
+          EmailSenddata =
+              EmailSendModel.fromJson(json.decode(response.body));
+          if (response.statusCode == 200 && EmailSenddata?.status == "1") {
+            EasyLoading.dismiss();
+            Fluttertoast.showToast(
+                msg: "Itinerary Send To Successfully",
+                toastLength: Toast.LENGTH_SHORT,
+                timeInSecForIosWeb: 1,
+                backgroundColor: buttoncolor,
+                textColor: Colors.white,
+                fontSize: 11.sp);
+            IteinraryApi();
+          } else {
+            EasyLoading.showError("Can't Send");
+            IteinraryApi();
+          }
+        });
+      } else {
+        EasyLoading.showError("Can't Send");
+        IteinraryApi();
+        buildErrorDialog(context, 'Error', "Internet Required");
+      }
+    });
+  }
+
 }
