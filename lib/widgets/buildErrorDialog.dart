@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:sizer/sizer.dart';
+import 'package:wedding_planner/widgets/const.dart';
 
 buildErrorDialog(BuildContext context, String title, String contant,
     {VoidCallback? callback, String? buttonname}) {
@@ -501,10 +502,10 @@ buildErrorDialog2(
                               textAlign: TextAlign.center,
                               style: TextStyle(
                                 fontSize: 14.sp,
-                                color: Colors.blue,
+                                color: buttoncolor,
                                 fontWeight: FontWeight.bold,
-                                decorationColor: Colors.blue,
-                                fontFamily: 'Poppins',
+                                decorationColor: buttoncolor,
+                                fontFamily: 'sofi',
                               ),
                             ),
                           ),
@@ -522,9 +523,9 @@ buildErrorDialog2(
                         textAlign: TextAlign.center,
                         style: TextStyle(
                           fontSize: 12.sp,
-                          color: Colors.blue,
+                          color: buttoncolor,
                           fontWeight: FontWeight.normal,
-                          decorationColor: Colors.blue,
+                          decorationColor: buttoncolor,
                           fontFamily: 'Poppins',
                         ),
                       ),
