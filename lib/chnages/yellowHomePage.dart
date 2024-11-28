@@ -590,7 +590,36 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                       SizedBox(
                         height: 2.h,
                       ),
-                      Row(
+                      if (calculateTime()
+                          .isNegative) // Event has already passed
+                        Center(
+                          child: Text(
+                            "The event has already passed!",
+                            style: TextStyle(
+                              fontSize: 15.sp,
+                              fontWeight: FontWeight.bold,
+                              color: Colors.black,
+                              fontFamily: "sofi",
+                            ),
+                          ),
+                        )
+                      else if (calculateTime().inDays == 0 &&
+                          calculateTime().inHours == 0 &&
+                          calculateTime().inMinutes == 0 &&
+                          calculateTime().inSeconds ==
+                              0) // Event is happening now
+                        Center(
+                          child: Text(
+                            "Event is happening now!",
+                            style: TextStyle(
+                              fontSize: 18.sp,
+                              fontWeight: FontWeight.bold,
+                              color: Colors.green,
+                              fontFamily: "sofi",
+                            ),
+                          ),
+                        )
+                      else  Row(
                         mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                         children: [
                           buildCountdownBox("Days", calculateTime().inDays),
