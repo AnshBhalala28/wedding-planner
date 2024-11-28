@@ -832,7 +832,7 @@ class _Check_listState extends State<Check_list> {
                                                                 Icons
                                                                     .check_box_rounded,
                                                                 color:
-                                                                    Colors.blue,
+                                                                    buttoncolor,
                                                                 size: 22.sp,
                                                               )
                                                             : Icon(
@@ -868,7 +868,7 @@ class _Check_listState extends State<Check_list> {
                                                                             index]
                                                                         .isCompleted ==
                                                                     "1"
-                                                                ? Colors.blue
+                                                                ? buttoncolor
                                                                 : Colors
                                                                     .black87),
                                                             decoration: (searchchecklist
@@ -881,7 +881,7 @@ class _Check_listState extends State<Check_list> {
                                                                 : TextDecoration
                                                                     .none),
                                                             decorationColor:
-                                                                Colors.blue,
+                                                                buttoncolor,
                                                             decorationThickness:
                                                                 2,
                                                             fontSize: 13.sp,

@@ -119,7 +119,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                       borderRadius:
                                                           BorderRadius.circular(
                                                               7),
-                                                      color: Colors.blue),
+                                                      color: buttoncolor),
                                                   child: Icon(
                                                     CupertinoIcons.person,
                                                     color: Colors.white,
@@ -137,7 +137,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                       'Delivery Company Name : ',
                                                       style: TextStyle(
                                                           fontSize: 15.sp,
-                                                          color: Colors.blue,
+                                                          color: buttoncolor,
                                                           fontFamily: 'sofi',
                                                           letterSpacing: 1,
                                                           fontWeight:
@@ -206,7 +206,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                           borderRadius:
                                                               BorderRadius
                                                                   .circular(7),
-                                                          color: Colors.blue),
+                                                          color: buttoncolor),
                                                       child: Icon(
                                                         CupertinoIcons.info,
                                                         color: Colors.white,
@@ -227,7 +227,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                           style: TextStyle(
                                                               fontSize: 17.sp,
                                                               color:
-                                                                  Colors.blue,
+                                                                  buttoncolor,
                                                               fontFamily:
                                                                   'sofi',
                                                               letterSpacing: 1,
@@ -302,7 +302,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 CupertinoIcons.phone,
                                                 color: Colors.white,
@@ -320,7 +320,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                   'Contact : ',
                                                   style: TextStyle(
                                                       fontSize: 17.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:
@@ -385,7 +385,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 CupertinoIcons.person_2,
                                                 color: Colors.white,
@@ -403,7 +403,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                   'Items: ',
                                                   style: TextStyle(
                                                       fontSize: 17.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:
@@ -468,7 +468,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 Icons.message_rounded,
                                                 color: Colors.white,
@@ -486,7 +486,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                   'Comments: ',
                                                   style: TextStyle(
                                                       fontSize: 17.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:
@@ -551,7 +551,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 Icons.date_range,
                                                 color: Colors.white,
@@ -569,7 +569,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                   'Scheduled Date: ',
                                                   style: TextStyle(
                                                       fontSize: 16.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:
@@ -629,7 +629,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                   //             decoration: BoxDecoration(
                                   //                 borderRadius:
                                   //                     BorderRadius.circular(7),
-                                  //                 color: Colors.blue),
+                                  //                 color: buttoncolor),
                                   //             child: Icon(
                                   //               Icons.person_search_outlined,
                                   //               color: Colors.white,
@@ -647,7 +647,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                   //                 'Delivery or Collection : ',
                                   //                 style: TextStyle(
                                   //                     fontSize: 16.sp,
-                                  //                     color: Colors.blue,
+                                  //                     color: buttoncolor,
                                   //                     fontFamily: 'sofi',
                                   //                     letterSpacing: 1,
                                   //                     fontWeight: FontWeight.bold),
@@ -699,7 +699,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 Icons.access_time,
                                                 color: Colors.white,
@@ -717,7 +717,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                   'Time : ',
                                                   style: TextStyle(
                                                       fontSize: 16.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:
@@ -782,7 +782,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                               decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(7),
-                                                  color: Colors.blue),
+                                                  color: buttoncolor),
                                               child: Icon(
                                                 Icons.delivery_dining,
                                                 color: Colors.white,
@@ -800,7 +800,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                   'Delivery Status: ',
                                                   style: TextStyle(
                                                       fontSize: 16.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
                                                       fontWeight:

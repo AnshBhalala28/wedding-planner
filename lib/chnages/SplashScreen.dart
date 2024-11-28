@@ -9,6 +9,7 @@ import 'package:wedding_planner/chnages/yellowHomePage.dart';
 import 'package:wedding_planner/widgets/const.dart';
 
 import '../Authenticate/MainScreen.dart';
+import '../widgets/sharedpreferance.dart';
 
 class SplashLogo extends StatefulWidget {
   const SplashLogo({super.key});
@@ -22,6 +23,8 @@ class _SplashLogoState extends State<SplashLogo> {
   void initState() {
     // TODO: implement initState
     super.initState();
+
+    getdata();
     Timer(
       Duration(seconds: 3),
       () {
@@ -34,7 +37,9 @@ class _SplashLogoState extends State<SplashLogo> {
       },
     );
   }
-
+  getdata() async {
+    userData = await SaveDataLocal.getDataFromLocal();
+  }
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -58,11 +63,7 @@ class _SplashLogoState extends State<SplashLogo> {
                   )
                 // Lottie.asset('assets/pl.json'),
               ),
-              // Container(
-              //   height: 32.h,
-              //   width: 100.w,
-              //   child: Lottie.asset('assets/pl.json'),
-              // ),
+
             ],
           ),
           Text(
@@ -75,39 +76,6 @@ class _SplashLogoState extends State<SplashLogo> {
             ),
           ),
           SizedBox(height: 1.h),
-          // Row(
-          //   mainAxisAlignment: MainAxisAlignment.center,
-          //   children: [
-          //     Container(
-          //       width: 5.w,
-          //       height: 0.2.h,
-          //       margin: EdgeInsets.only(top: 0.5.h),
-          //       decoration: BoxDecoration(
-          //         color: Colors.blue,
-          //         borderRadius: BorderRadius.circular(20),
-          //       ),
-          //     ),
-          //     Text(
-          //       ' Have Your Dream Wedding ',
-          //       style: TextStyle(
-          //         fontFamily: 'wreg',
-          //         fontSize: 16.sp,
-          //         color: Colors.blue,
-          //         fontWeight: FontWeight.w500,
-          //         letterSpacing: 1.5,
-          //       ),
-          //     ),
-          //     Container(
-          //       width: 5.w,
-          //       height: 0.2.h,
-          //       margin: EdgeInsets.only(top: 1.h),
-          //       decoration: BoxDecoration(
-          //         color: Colors.blue,
-          //         borderRadius: BorderRadius.circular(20),
-          //       ),
-          //     ),
-          //   ],
-          // ),
         ],
       ),
     );
