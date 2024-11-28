@@ -13,6 +13,7 @@ import 'package:wedding_planner/Modal/deleteItineraryModal.dart';
 import 'package:wedding_planner/Modal/itienraryModal.dart';
 import 'package:wedding_planner/widgets/drawer.dart';
 import 'package:wedding_planner/widgets/load.dart';
+import '../Modal/VenuedetailModal.dart';
 import '../Modal/itenraryUploadModal.dart';
 import '../Provider/taskprovider.dart';
 import '../widgets/buildErrorDialog.dart';
@@ -36,6 +37,7 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
     // TODO: implement initState
     super.initState();
     IteinraryApi();
+    venueap();
   }
 
   @override
@@ -456,9 +458,21 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
           if (response.statusCode == 200 && EmailSenddata?.status == "1") {
             EasyLoading.dismiss();
             Fluttertoast.showToast(
-                msg: "Itinerary Send To Successfully",
+
+                msg: "Itinerary Send To Successfully ${venuedetail?.venueDetails
+                    ?.email ==
+                    "" ||
+                    venuedetail
+                        ?.venueDetails
+                        ?.email ==
+                        null
+                    ? "N/A"
+                    : venuedetail
+                    ?.venueDetails
+                    ?.email ??
+                    ""}",
                 toastLength: Toast.LENGTH_SHORT,
-                timeInSecForIosWeb: 1,
+                timeInSecForIosWeb: 4,
                 backgroundColor: buttoncolor,
                 textColor: Colors.white,
                 fontSize: 11.sp);
@@ -475,5 +489,24 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
       }
     });
   }
-
+  venueap() {
+    checkInternet().then((internet) async {
+      if (internet) {
+        taskprovider().venuedeatilapi().then((response) async {
+          venuedetail = VenuedetailModal.fromJson(json.decode(response.body));
+          if (response.statusCode == 200 && venuedetail?.status == "1") {
+            setState(() {
+              isLoading = false;
+            });
+          } else {
+            setState(() {
+              isLoading = false;
+            });
+          }
+        });
+      } else {
+        buildErrorDialog(context, 'Error', "Internet Required");
+      }
+    });
+  }
 }
