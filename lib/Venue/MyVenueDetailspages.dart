@@ -109,7 +109,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                 decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(15),
-                                                  color: Colors.white,
+                                                  color: textfieldcolor,
                                                 ),
                                                 child: Row(
                                                   mainAxisAlignment:
@@ -127,7 +127,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                           color: buttoncolor),
                                                       child: Icon(
                                                         Icons.downloading,
-                                                        color: Colors.white,
+                                                        color: textfieldcolor,
                                                         size: 18.sp,
                                                       ),
                                                     ),
@@ -224,7 +224,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                 decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(15),
-                                                  color: Colors.white,
+                                                  color: textfieldcolor,
                                                 ),
                                                 child: Row(
                                                   mainAxisAlignment:
@@ -242,7 +242,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                           color: buttoncolor),
                                                       child: Icon(
                                                         Icons.local_parking,
-                                                        color: Colors.white,
+                                                        color: textfieldcolor,
                                                         size: 18.sp,
                                                       ),
                                                     ),
@@ -325,7 +325,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           mainAxisAlignment:
@@ -341,7 +341,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                   color: buttoncolor),
                                               child: Icon(
                                                 Icons.ac_unit,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),
@@ -412,7 +412,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           mainAxisAlignment:
@@ -428,7 +428,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                   color: buttoncolor),
                                               child: Icon(
                                                 Icons.soap_outlined,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),
@@ -498,7 +498,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           mainAxisAlignment:
@@ -514,7 +514,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                   color: buttoncolor),
                                               child: Icon(
                                                 Icons.surround_sound,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),
@@ -585,7 +585,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           mainAxisAlignment:
@@ -601,7 +601,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                   color: buttoncolor),
                                               child: Icon(
                                                 Icons.fire_extinguisher,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),
@@ -672,7 +672,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           mainAxisAlignment:
@@ -688,7 +688,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                   color: buttoncolor),
                                               child: Icon(
                                                 Icons.time_to_leave_outlined,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),
@@ -759,7 +759,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           mainAxisAlignment:
@@ -775,7 +775,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                   color: buttoncolor),
                                               child: Icon(
                                                 Icons.timelapse_rounded,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),
@@ -846,7 +846,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           mainAxisAlignment:
@@ -862,7 +862,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                   color: buttoncolor),
                                               child: Icon(
                                                 Icons.hotel_class,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),
@@ -933,7 +933,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           mainAxisAlignment:
@@ -949,7 +949,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                   color: buttoncolor),
                                               child: Icon(
                                                 Icons.rice_bowl,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),

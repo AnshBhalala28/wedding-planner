@@ -105,7 +105,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                             decoration: BoxDecoration(
                                               borderRadius:
                                                   BorderRadius.circular(15),
-                                              color: Colors.white,
+                                              color: textfieldcolor,
                                             ),
                                             child: Row(
                                               mainAxisAlignment:
@@ -122,7 +122,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                       color: buttoncolor),
                                                   child: Icon(
                                                     CupertinoIcons.person,
-                                                    color: Colors.white,
+                                                    color: textfieldcolor,
                                                     size: 18.sp,
                                                   ),
                                                 ),
@@ -191,7 +191,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                 decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(15),
-                                                  color: Colors.white,
+                                                  color: textfieldcolor,
                                                 ),
                                                 child: Row(
                                                   mainAxisAlignment:
@@ -209,7 +209,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                           color: buttoncolor),
                                                       child: Icon(
                                                         CupertinoIcons.info,
-                                                        color: Colors.white,
+                                                        color: textfieldcolor,
                                                         size: 18.sp,
                                                       ),
                                                     ),
@@ -291,7 +291,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           // mainAxisAlignment: MainAxisAlignment.start,
@@ -305,7 +305,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                   color: buttoncolor),
                                               child: Icon(
                                                 CupertinoIcons.phone,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),
@@ -372,7 +372,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           mainAxisAlignment:
@@ -388,7 +388,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                   color: buttoncolor),
                                               child: Icon(
                                                 CupertinoIcons.person_2,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),
@@ -455,7 +455,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           mainAxisAlignment:
@@ -471,7 +471,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                   color: buttoncolor),
                                               child: Icon(
                                                 Icons.message_rounded,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),
@@ -538,7 +538,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           mainAxisAlignment:
@@ -554,7 +554,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                   color: buttoncolor),
                                               child: Icon(
                                                 Icons.date_range,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),
@@ -618,7 +618,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                   //       height: 10.h,
                                   //       decoration: BoxDecoration(
                                   //         borderRadius: BorderRadius.circular(15),
-                                  //         color: Colors.white,
+                                  //         color: textfieldcolor,
                                   //       ),
                                   //       child: Row(
                                   //         mainAxisAlignment: MainAxisAlignment.center,
@@ -632,7 +632,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                   //                 color: buttoncolor),
                                   //             child: Icon(
                                   //               Icons.person_search_outlined,
-                                  //               color: Colors.white,
+                                  //               color: textfieldcolor,
                                   //               size: 18.sp,
                                   //             ),
                                   //           ),
@@ -686,7 +686,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           mainAxisAlignment:
@@ -702,7 +702,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                   color: buttoncolor),
                                               child: Icon(
                                                 Icons.access_time,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),
@@ -769,7 +769,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           mainAxisAlignment:
@@ -785,7 +785,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                   color: buttoncolor),
                                               child: Icon(
                                                 Icons.delivery_dining,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),

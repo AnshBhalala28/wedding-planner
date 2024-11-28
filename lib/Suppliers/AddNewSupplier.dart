@@ -109,8 +109,8 @@ class _RequestSupplierState extends State<RequestSupplier> {
                     Container(
                       width: 90.w,
                       decoration: BoxDecoration(
-                        color: Colors.white,
-                        border: Border.all(width: 1, color: Colors.white),
+                        color: textfieldcolor,
+                        border: Border.all(width: 1, color: textfieldcolor),
                         borderRadius: BorderRadius.circular(50),
                       ),
                       padding: EdgeInsets.symmetric(
@@ -186,23 +186,23 @@ class _RequestSupplierState extends State<RequestSupplier> {
                           hintText: 'Enter Company Name',
                           enabledBorder: OutlineInputBorder(
                             borderSide: BorderSide(
-                              color: Colors.white,
+                              color: textfieldcolor,
                             ),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           disabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           border: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
-                          fillColor: Colors.white,
+                          fillColor: textfieldcolor,
                           filled: true,
                           errorStyle: TextStyle(
                               fontSize: 12.sp,
@@ -257,23 +257,23 @@ class _RequestSupplierState extends State<RequestSupplier> {
                           hintText: 'Enter Contact Name',
                           enabledBorder: OutlineInputBorder(
                             borderSide: BorderSide(
-                              color: Colors.white,
+                              color: textfieldcolor,
                             ),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           disabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           border: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
-                          fillColor: Colors.white,
+                          fillColor: textfieldcolor,
                           filled: true,
                           errorStyle: TextStyle(
                               fontSize: 12.sp,
@@ -328,23 +328,23 @@ class _RequestSupplierState extends State<RequestSupplier> {
                           hintText: 'Enter Email Address',
                           enabledBorder: OutlineInputBorder(
                             borderSide: BorderSide(
-                              color: Colors.white,
+                              color: textfieldcolor,
                             ),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           disabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           border: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
-                          fillColor: Colors.white,
+                          fillColor: textfieldcolor,
                           filled: true,
                           errorStyle: TextStyle(
                               fontSize: 12.sp,
@@ -414,23 +414,23 @@ class _RequestSupplierState extends State<RequestSupplier> {
                           hintText: 'Enter Suppliers Contact',
                           enabledBorder: OutlineInputBorder(
                             borderSide: BorderSide(
-                              color: Colors.white,
+                              color: textfieldcolor,
                             ),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           disabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           border: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
-                          fillColor: Colors.white,
+                          fillColor: textfieldcolor,
                           filled: true,
                           errorStyle: TextStyle(
                               fontSize: 12.sp,
@@ -486,23 +486,23 @@ class _RequestSupplierState extends State<RequestSupplier> {
                           hintText: 'Enter Category Details',
                           enabledBorder: OutlineInputBorder(
                             borderSide: BorderSide(
-                              color: Colors.white,
+                              color: textfieldcolor,
                             ),
                             borderRadius: BorderRadius.circular(20),
                           ),
                           disabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(20),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(20),
                           ),
                           border: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(20),
                           ),
-                          fillColor: Colors.white,
+                          fillColor: textfieldcolor,
                           filled: true,
                           errorStyle: TextStyle(
                               fontSize: 12.sp,
@@ -555,22 +555,22 @@ class _RequestSupplierState extends State<RequestSupplier> {
                 //         decoration: InputDecoration(
                 //           hintText: 'Enter Password',
                 //           enabledBorder: OutlineInputBorder(
-                //             borderSide: BorderSide(color: Colors.white),
+                //             borderSide: BorderSide(color: textfieldcolor),
                 //             borderRadius: BorderRadius.circular(90),
                 //           ),
                 //           disabledBorder: OutlineInputBorder(
-                //             borderSide: BorderSide(color: Colors.white),
+                //             borderSide: BorderSide(color: textfieldcolor),
                 //             borderRadius: BorderRadius.circular(90),
                 //           ),
                 //           focusedBorder: OutlineInputBorder(
-                //             borderSide: BorderSide(color: Colors.white),
+                //             borderSide: BorderSide(color: textfieldcolor),
                 //             borderRadius: BorderRadius.circular(90),
                 //           ),
                 //           border: OutlineInputBorder(
-                //             borderSide: BorderSide(color: Colors.white),
+                //             borderSide: BorderSide(color: textfieldcolor),
                 //             borderRadius: BorderRadius.circular(90),
                 //           ),
-                //           fillColor: Colors.white,
+                //           fillColor: textfieldcolor,
                 //           filled: true,
                 //           errorStyle: TextStyle(
                 //               fontSize: 12.sp,
@@ -634,22 +634,22 @@ class _RequestSupplierState extends State<RequestSupplier> {
                 //         decoration: InputDecoration(
                 //           hintText: 'Enter Conform Password',
                 //           enabledBorder: OutlineInputBorder(
-                //             borderSide: BorderSide(color: Colors.white),
+                //             borderSide: BorderSide(color: textfieldcolor),
                 //             borderRadius: BorderRadius.circular(90),
                 //           ),
                 //           disabledBorder: OutlineInputBorder(
-                //             borderSide: BorderSide(color: Colors.white),
+                //             borderSide: BorderSide(color: textfieldcolor),
                 //             borderRadius: BorderRadius.circular(90),
                 //           ),
                 //           focusedBorder: OutlineInputBorder(
-                //             borderSide: BorderSide(color: Colors.white),
+                //             borderSide: BorderSide(color: textfieldcolor),
                 //             borderRadius: BorderRadius.circular(90),
                 //           ),
                 //           border: OutlineInputBorder(
-                //             borderSide: BorderSide(color: Colors.white),
+                //             borderSide: BorderSide(color: textfieldcolor),
                 //             borderRadius: BorderRadius.circular(90),
                 //           ),
-                //           fillColor: Colors.white,
+                //           fillColor: textfieldcolor,
                 //           filled: true,
                 //           errorStyle: TextStyle(
                 //               fontSize: 12.sp,
@@ -719,7 +719,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                                 fontFamily: 'get',
                                 fontWeight: FontWeight.bold,
                                 letterSpacing: 1,
-                                color: Colors.white),
+                                color: textfieldcolor),
                           ),
                         ),
                       ),
@@ -801,7 +801,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                                 fontFamily: 'get',
                                 fontWeight: FontWeight.bold,
                                 letterSpacing: 1,
-                                color: Colors.white),
+                                color: textfieldcolor),
                           ),
                         ),
                       ),
@@ -915,7 +915,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                                                   alignment: Alignment.center,
                                                   decoration: BoxDecoration(
                                                       shape: BoxShape.circle,
-                                                      color: Colors.white),
+                                                      color: textfieldcolor),
                                                   child: Icon(
                                                     Icons.close,
                                                     size: 15.sp,
@@ -985,7 +985,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                       "Request Supplier",
                       style: TextStyle(
                           fontSize: 17.sp,
-                          color: Colors.white,
+                          color: textfieldcolor,
                           fontFamily: 'get'),
                     )),
                   ),

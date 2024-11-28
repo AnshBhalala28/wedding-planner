@@ -268,7 +268,7 @@ class _myfavouriteState extends State<myfavourite> {
                                           top: 1.h, bottom: 1.h),
                                       child: Container(
                                         decoration: BoxDecoration(
-                                            color: Colors.white,
+                                            color: textfieldcolor,
                                             boxShadow: [
                                               BoxShadow(
                                                 color: Colors.black26,
@@ -470,7 +470,7 @@ class _myfavouriteState extends State<myfavourite> {
                                                                   buttoncolor),
                                                           child: Icon(
                                                             Icons.favorite,
-                                                            color: Colors.white,
+                                                            color: textfieldcolor,
                                                             size: 18.sp,
                                                           ),
                                                         ),
@@ -587,7 +587,7 @@ class _myfavouriteState extends State<myfavourite> {
                                     style: TextStyle(
                                         fontSize: 13.sp,
                                         fontFamily: 'sofi',
-                                        color: Colors.white,
+                                        color: textfieldcolor,
                                         fontWeight: FontWeight.bold,
                                         letterSpacing: 1),
                                   ),

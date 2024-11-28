@@ -128,7 +128,7 @@ class _VenueViewState extends State<VenueView> {
                                                 decoration: BoxDecoration(
                                                   borderRadius:
                                                       BorderRadius.circular(15),
-                                                  color: Colors.white,
+                                                  color: textfieldcolor,
                                                 ),
                                                 child: Row(
                                                   mainAxisAlignment:
@@ -146,7 +146,7 @@ class _VenueViewState extends State<VenueView> {
                                                           color: buttoncolor),
                                                       child: Icon(
                                                         Icons.person,
-                                                        color: Colors.white,
+                                                        color: textfieldcolor,
                                                         size: 18.sp,
                                                       ),
                                                     ),
@@ -227,7 +227,7 @@ class _VenueViewState extends State<VenueView> {
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           mainAxisAlignment:
@@ -243,7 +243,7 @@ class _VenueViewState extends State<VenueView> {
                                                   color: buttoncolor),
                                               child: Icon(
                                                 CupertinoIcons.mail,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),
@@ -310,7 +310,7 @@ class _VenueViewState extends State<VenueView> {
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           // mainAxisAlignment: MainAxisAlignment.start,
@@ -324,7 +324,7 @@ class _VenueViewState extends State<VenueView> {
                                                   color: buttoncolor),
                                               child: Icon(
                                                 Icons.home,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),
@@ -388,7 +388,7 @@ class _VenueViewState extends State<VenueView> {
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           // mainAxisAlignment: MainAxisAlignment.start,
@@ -402,7 +402,7 @@ class _VenueViewState extends State<VenueView> {
                                                   color: buttoncolor),
                                               child: Icon(
                                                 CupertinoIcons.phone,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),
@@ -466,7 +466,7 @@ class _VenueViewState extends State<VenueView> {
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           // mainAxisAlignment: MainAxisAlignment.start,
@@ -480,7 +480,7 @@ class _VenueViewState extends State<VenueView> {
                                                   color: buttoncolor),
                                               child: Icon(
                                                 Icons.email_outlined,
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                                 size: 18.sp,
                                               ),
                                             ),

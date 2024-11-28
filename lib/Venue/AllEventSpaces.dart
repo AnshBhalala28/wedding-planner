@@ -101,7 +101,7 @@ class _AllEventSpacesState extends State<AllEventSpaces> {
                                     margin:
                                         EdgeInsets.symmetric(vertical: 0.5.h),
                                     decoration: BoxDecoration(
-                                        color: Colors.white,
+                                        color: textfieldcolor,
                                         boxShadow: [
                                           BoxShadow(
                                             color: Colors.black26,
@@ -241,7 +241,7 @@ class _AllEventSpacesState extends State<AllEventSpaces> {
                                                     child: Text(
                                                       'View Details',
                                                       style: TextStyle(
-                                                        color: Colors.white,
+                                                        color: textfieldcolor,
                                                         fontSize: 13.sp,
                                                         fontFamily: 'sofi',
                                                         fontWeight:
@@ -288,7 +288,7 @@ class _AllEventSpacesState extends State<AllEventSpaces> {
                                       child: Text(
                                         more ? 'View More' : 'View Less',
                                         style: TextStyle(
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                           fontSize: 13.sp,
                                           fontFamily: 'sofi',
                                           fontWeight: FontWeight.bold,

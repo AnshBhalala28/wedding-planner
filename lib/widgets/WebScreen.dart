@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
 import 'package:sizer/sizer.dart';
+import 'package:wedding_planner/widgets/const.dart';
 import 'package:wedding_planner/widgets/headerwidget.dart';
 
 class Webviewscreen extends StatefulWidget {
@@ -33,6 +34,7 @@ class _WebviewscreenState extends State<Webviewscreen> {
   Widget build(BuildContext context) {
     bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return Scaffold(
+      //backgroundColor: bgcolor,
         body: Column(
       children: [
         SizedBox(height: isPhone?5.h:6.h,),

@@ -187,13 +187,13 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                                 children: [
                                   Icon(
                                     Icons.add,
-                                    color: Colors.white,
+                                    color: textfieldcolor,
                                     size: 20.sp,
                                   ),
                                   Text(
                                     'Request Supplier',
                                     style: TextStyle(
-                                      color: Colors.white,
+                                      color: textfieldcolor,
                                       fontSize: 13.sp,
                                       fontFamily: 'sofi',
                                       fontWeight: FontWeight.bold,
@@ -228,7 +228,7 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                                                         BorderRadius.circular(
                                                             20),
                                                     side: BorderSide(
-                                                        color: Colors.white)),
+                                                        color: textfieldcolor)),
                                                 title: Column(
                                                   mainAxisSize:
                                                       MainAxisSize.min,
@@ -336,7 +336,7 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                                                                       1.w),
                                                           decoration: BoxDecoration(
                                                               color:
-                                                                  Colors.white,
+                                                                  textfieldcolor,
                                                               borderRadius:
                                                                   BorderRadius
                                                                       .circular(
@@ -418,7 +418,7 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                                         margin: EdgeInsets.symmetric(
                                             vertical: 0.5.h),
                                         decoration: BoxDecoration(
-                                            color: Colors.white,
+                                            color: textfieldcolor,
                                             boxShadow: [
                                               BoxShadow(
                                                 color: Colors.black26,
@@ -581,7 +581,7 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                                                             'View Details',
                                                             style: TextStyle(
                                                               color:
-                                                                  Colors.white,
+                                                                  textfieldcolor,
                                                               fontSize: 13.sp,
                                                               fontFamily:
                                                                   'sofi',
@@ -639,7 +639,7 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                                         margin: EdgeInsets.symmetric(
                                             vertical: 0.5.h),
                                         decoration: BoxDecoration(
-                                            color: Colors.white,
+                                            color: textfieldcolor,
                                             boxShadow: [
                                               BoxShadow(
                                                 color: Colors.black26,
@@ -777,7 +777,7 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                                                             'View Details',
                                                             style: TextStyle(
                                                               color:
-                                                                  Colors.white,
+                                                                  textfieldcolor,
                                                               fontSize: 13.sp,
                                                               fontFamily:
                                                                   'sofi',
@@ -825,7 +825,7 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                       //                 child: Text(
                       //                   more ? 'View More' : 'View Less',
                       //                   style: TextStyle(
-                      //                     color: Colors.white,
+                      //                     color: textfieldcolor,
                       //                     fontSize: 13.sp,
                       //                     fontFamily: 'sofi',
                       //                     fontWeight: FontWeight.bold,

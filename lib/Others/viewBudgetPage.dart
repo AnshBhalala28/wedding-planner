@@ -197,6 +197,7 @@ class _ViewBudgetState extends State<ViewBudget> {
                                 child: Text(
                                   'Update Budget',
                                   style: TextStyle(
+                                    color: buttoncolor,
                                     fontSize: 12.sp,
                                     fontFamily: 'sofi',
                                     letterSpacing: 1,

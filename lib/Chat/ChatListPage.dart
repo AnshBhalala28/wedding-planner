@@ -351,7 +351,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                   vertical: 1.8.h, horizontal: 11.w),
                               alignment: Alignment.center,
                               decoration: BoxDecoration(
-                                  color: sel1 == 1 ? buttoncolor : Colors.white,
+                                  color: sel1 == 1 ? buttoncolor : textfieldcolor,
                                   borderRadius: BorderRadius.circular(25)),
                               margin: EdgeInsets.symmetric(horizontal: 2.w),
                               child: Column(
@@ -363,7 +363,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                           fontSize: 14.sp,
                                           fontFamily: 'sofi',
                                           color: sel1 == 1
-                                              ? Colors.white
+                                              ? textfieldcolor
                                               : buttoncolor,
                                           fontWeight: FontWeight.bold,
                                           letterSpacing: 1)),
@@ -382,7 +382,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                   vertical: 1.8.h, horizontal: 11.w),
                               alignment: Alignment.center,
                               decoration: BoxDecoration(
-                                  color: sel1 == 2 ? buttoncolor : Colors.white,
+                                  color: sel1 == 2 ? buttoncolor : textfieldcolor,
                                   borderRadius: BorderRadius.circular(25)),
                               margin: EdgeInsets.symmetric(horizontal: 2.w),
                               child: Column(
@@ -393,7 +393,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                           fontSize: 14.sp,
                                           fontFamily: 'sofi',
                                           color: sel1 == 2
-                                              ? Colors.white
+                                              ? textfieldcolor
                                               : buttoncolor,
                                           fontWeight: FontWeight.bold,
                                           letterSpacing: 1)),
@@ -443,7 +443,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                       //                     decoration: BoxDecoration(
                       //                       borderRadius:
                       //                           BorderRadius.circular(20),
-                      //                       color: Colors.white,
+                      //                       color: textfieldcolor,
                       //                     ),
                       //                     child: Row(
                       //                       mainAxisAlignment:
@@ -473,7 +473,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                       //                                   (context, url, error) =>
                       //                                       Image.asset(
                       //                                 'assets/user.png',
-                      //                                 color: Colors.white,
+                      //                                 color: textfieldcolor,
                       //                               ),
                       //                             ),
                       //                           ),
@@ -651,7 +651,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                           decoration: BoxDecoration(
                                             borderRadius:
                                                 BorderRadius.circular(20),
-                                            color: Colors.white,
+                                            color: textfieldcolor,
                                           ),
                                           child: Row(
                                             mainAxisAlignment:
@@ -853,7 +853,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                                     borderRadius:
                                                         BorderRadius.circular(
                                                             20),
-                                                    color: Colors.white,
+                                                    color: textfieldcolor,
                                                   ),
                                                   child: Row(
                                                     mainAxisAlignment:
@@ -1129,8 +1129,8 @@ class _ChatlistPageState extends State<ChatlistPage> {
       height: 6.5.h,
       padding: EdgeInsets.symmetric(horizontal: 7),
       decoration: BoxDecoration(
-        color: Colors.white,
-        border: Border.all(color: Colors.white),
+        color: textfieldcolor,
+        border: Border.all(color: textfieldcolor),
         borderRadius: BorderRadius.circular(65),
       ),
       child: TextField(
@@ -1183,7 +1183,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
     EasyLoading.show(
         status: 'Starting Thread ..',
         indicator: CircularProgressIndicator(
-          color: Colors.white,
+          color: textfieldcolor,
         ));
     final Map<String, String> data = {};
     data['id'] = userData?.user?.id ?? '';
