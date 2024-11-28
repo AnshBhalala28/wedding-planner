@@ -9,6 +9,7 @@ import 'package:path/path.dart' as path;
 import 'package:path_provider/path_provider.dart';
 import 'package:sizer/sizer.dart';
 import 'package:syncfusion_flutter_pdfviewer/pdfviewer.dart';
+import 'package:wedding_planner/widgets/const.dart';
 
 import 'WebView.dart';
 
@@ -50,14 +51,14 @@ class _PdfViewState extends State<PdfView> {
                         Navigator.pop(context);
                       },
                       icon: Icon(Icons.arrow_back_ios_new_rounded,
-                          color: Colors.blue, size: 20.sp)),
+                          color: buttoncolor, size: 20.sp)),
                   Text(
                     'Pdf View',
                     style: TextStyle(
                       fontSize: 15.sp,
                       fontFamily: 'task',
                       letterSpacing: 1,
-                      color: Colors.blue,
+                      color: buttoncolor,
                       fontWeight: FontWeight.bold,
                     ),
                   ),
@@ -106,7 +107,7 @@ class _PdfViewState extends State<PdfView> {
                                   msg: 'file downloaded to : ${dir.path}',
                                   toastLength: Toast.LENGTH_SHORT,
                                   timeInSecForIosWeb: 1,
-                                  backgroundColor: Colors.blue,
+                                  backgroundColor: buttoncolor,
                                   textColor: Colors.white,
                                   fontSize: 13.sp);
                             }
@@ -114,7 +115,7 @@ class _PdfViewState extends State<PdfView> {
                           icon: Icon(
                             CupertinoIcons.arrow_down,
                             size: 19.sp,
-                            color: Colors.blue,
+                            color: buttoncolor,
                           )),
                     ],
                   ),

@@ -157,12 +157,12 @@ class _MyProfileState extends State<MyProfile> {
                                                                   .circular(90),
                                                           border: Border.all(
                                                               color:
-                                                                  Colors.blue,
+                                                                  buttoncolor,
                                                               width: 1)),
                                                       child: Icon(
                                                         Icons
                                                             .notifications_none_rounded,
-                                                        color: Colors.blue,
+                                                        color: buttoncolor,
                                                         size: 10.sp,
                                                       ),
                                                     ),
@@ -194,7 +194,7 @@ class _MyProfileState extends State<MyProfile> {
                                             ),
                                           ),
                                           Divider(
-                                            color: Colors.blue,
+                                            color: buttoncolor,
                                           )
                                         ],
                                       ),
@@ -238,12 +238,12 @@ class _MyProfileState extends State<MyProfile> {
                                                   "View All",
                                                   style: TextStyle(
                                                       fontSize: 15.sp,
-                                                      color: Colors.blue,
+                                                      color: buttoncolor,
                                                       fontFamily: 'get'),
                                                 )),
                                                 Icon(
                                                   Icons.arrow_forward,
-                                                  color: Colors.blue,
+                                                  color: buttoncolor,
                                                 )
                                               ],
                                             ),
@@ -640,17 +640,17 @@ class _MyProfileState extends State<MyProfile> {
                                             child: ReadMoreText(
                                               trimLines: 2,
                                               trimLength: 50,
-                                              colorClickableText: Colors.blue,
+                                              colorClickableText: buttoncolor,
                                               trimMode: TrimMode.Length,
                                               trimCollapsedText: 'Read more',
                                               trimExpandedText: '  Read less',
                                               moreStyle: TextStyle(
                                                   fontSize: 13.sp,
-                                                  color: Colors.blue,
+                                                  color: buttoncolor,
                                                   fontWeight: FontWeight.bold),
                                               lessStyle: TextStyle(
                                                   fontSize: 13.sp,
-                                                  color: Colors.blue,
+                                                  color: buttoncolor,
                                                   fontWeight: FontWeight.bold),
                                               userprofile?.userDetails
                                                               ?.address ==

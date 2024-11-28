@@ -249,8 +249,7 @@ class _Check_listState extends State<Check_list> {
                                                                   ? Icon(
                                                                       Icons
                                                                           .check_box_rounded,
-                                                                      color: Colors
-                                                                          .blue,
+                                                                      color: buttoncolor,
                                                                       size:
                                                                           22.sp,
                                                                     )
@@ -285,8 +284,7 @@ class _Check_listState extends State<Check_list> {
                                                                                   index]
                                                                               .isCompleted ==
                                                                           "1"
-                                                                      ? Colors
-                                                                          .blue
+                                                                      ? buttoncolor
                                                                       : Colors
                                                                           .black87),
                                                                   decoration: (checklistmodal
@@ -298,9 +296,7 @@ class _Check_listState extends State<Check_list> {
                                                                           .lineThrough
                                                                       : TextDecoration
                                                                           .none),
-                                                                  decorationColor:
-                                                                      Colors
-                                                                          .blue,
+                                                                  decorationColor: buttoncolor,
                                                                   decorationThickness:
                                                                       2,
                                                                   fontSize:
@@ -420,7 +416,7 @@ class _Check_listState extends State<Check_list> {
                                                                           Icons
                                                                               .check_box_rounded,
                                                                           color:
-                                                                              Colors.blue,
+                                                                              buttoncolor,
                                                                           size:
                                                                               22.sp,
                                                                         )
@@ -449,8 +445,7 @@ class _Check_listState extends State<Check_list> {
                                                                   style: TextStyle(
                                                                       color: (checklistmodal?.todayAlerts?[index].isCompleted ==
                                                                               "1"
-                                                                          ? Colors
-                                                                              .blue
+                                                                          ?buttoncolor
                                                                           : Colors
                                                                               .black87),
                                                                       decoration: (checklistmodal?.todayAlerts?[index].isCompleted ==
@@ -459,9 +454,7 @@ class _Check_listState extends State<Check_list> {
                                                                               .lineThrough
                                                                           : TextDecoration
                                                                               .none),
-                                                                      decorationColor:
-                                                                          Colors
-                                                                              .blue,
+                                                                      decorationColor: buttoncolor,
                                                                       decorationThickness:
                                                                           2,
                                                                       fontSize:
@@ -568,7 +561,7 @@ class _Check_listState extends State<Check_list> {
                                                                               "1")
                                                                           ? Icon(
                                                                               Icons.check_box_rounded,
-                                                                              color: Colors.blue,
+                                                                              color: buttoncolor,
                                                                               size: 22.sp,
                                                                             )
                                                                           : Icon(
@@ -590,8 +583,7 @@ class _Check_listState extends State<Check_list> {
                                                                               .toString(),
                                                                       style: TextStyle(
                                                                           color: (checklistmodal?.completed?[index].isCompleted == "1"
-                                                                              ? Colors
-                                                                                  .blue
+                                                                              ? buttoncolor
                                                                               : Colors
                                                                                   .black87),
                                                                           decoration: (checklistmodal?.completed?[index].isCompleted == "1"
@@ -599,8 +591,7 @@ class _Check_listState extends State<Check_list> {
                                                                                   .lineThrough
                                                                               : TextDecoration
                                                                                   .none),
-                                                                          decorationColor: Colors
-                                                                              .blue,
+                                                                          decorationColor: buttoncolor,
                                                                           decorationThickness:
                                                                               2,
                                                                           fontSize: 13
@@ -696,7 +687,7 @@ class _Check_listState extends State<Check_list> {
                                                                         ? Icon(
                                                                             Icons.check_box_rounded,
                                                                             color:
-                                                                                Colors.blue,
+                                                                            buttoncolor,
                                                                             size:
                                                                                 22.sp,
                                                                           )
@@ -722,17 +713,15 @@ class _Check_listState extends State<Check_list> {
                                                                               .toString(),
                                                                       style: TextStyle(
                                                                           color: (checklistmodal?.pending?[index].isCompleted == "1"
-                                                                              ? Colors
-                                                                                  .blue
+                                                                              ? buttoncolor
                                                                               : Colors
                                                                                   .black87),
                                                                           decoration: (checklistmodal?.pending?[index].isCompleted == "1"
                                                                               ? TextDecoration
                                                                                   .lineThrough
-                                                                              : TextDecoration
-                                                                                  .none),
-                                                                          decorationColor: Colors
-                                                                              .blue,
+                                                                              : TextDecoration.none),
+
+                                                                          decorationColor: buttoncolor,
                                                                           decorationThickness:
                                                                               2,
                                                                           fontSize: 13
@@ -843,7 +832,7 @@ class _Check_listState extends State<Check_list> {
                                                                 Icons
                                                                     .check_box_rounded,
                                                                 color:
-                                                                    buttoncolor,
+                                                                    Colors.blue,
                                                                 size: 22.sp,
                                                               )
                                                             : Icon(
@@ -879,7 +868,7 @@ class _Check_listState extends State<Check_list> {
                                                                             index]
                                                                         .isCompleted ==
                                                                     "1"
-                                                                ? buttoncolor
+                                                                ? Colors.blue
                                                                 : Colors
                                                                     .black87),
                                                             decoration: (searchchecklist
@@ -892,7 +881,7 @@ class _Check_listState extends State<Check_list> {
                                                                 : TextDecoration
                                                                     .none),
                                                             decorationColor:
-                                                            buttoncolor,
+                                                                Colors.blue,
                                                             decorationThickness:
                                                                 2,
                                                             fontSize: 13.sp,
@@ -1194,7 +1183,8 @@ class _Check_listState extends State<Check_list> {
                                         fontFamily: 'sofi',
                                         color: buttoncolor,
                                         fontWeight: FontWeight.bold,
-                                        letterSpacing: 1),
+                                        letterSpacing: 1
+                                    ),
                                   ),
                                 ),
                               ),

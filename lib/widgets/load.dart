@@ -3,6 +3,7 @@ import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:flutter_spinkit/flutter_spinkit.dart';
 import 'package:keyboard_dismisser/keyboard_dismisser.dart';
 import 'package:modal_progress_hud_nsn/modal_progress_hud_nsn.dart';
+import 'package:wedding_planner/widgets/const.dart';
 
 void configLoading() {
   EasyLoading.instance
@@ -28,8 +29,8 @@ Widget spinKit = Container(
       begin: Alignment(-1.0, 1.0),
       end: Alignment(1.0, -1.0),
       colors: <Color>[
-        Colors.blue,
-        Colors.blue,
+        buttoncolor,
+        buttoncolor,
       ],
     ),
     // color: buttonColor,

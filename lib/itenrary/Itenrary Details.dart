@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:sizer/sizer.dart';
 import 'package:syncfusion_flutter_pdfviewer/pdfviewer.dart';
+import 'package:wedding_planner/widgets/const.dart';
 
 class ItenraryDetails extends StatefulWidget {
   String? link;
@@ -23,9 +24,9 @@ class _ItenraryDetailsState extends State<ItenraryDetails> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: bgcolor,
       body: SingleChildScrollView(
         child: Column(
-
           children: [
             SizedBox(
               height: 5.h,

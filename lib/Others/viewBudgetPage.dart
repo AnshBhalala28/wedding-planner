@@ -47,7 +47,7 @@ class _ViewBudgetState extends State<ViewBudget> {
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         extendBody: true,
         drawer: drawer1(),
         key: scaffoldKey20,
@@ -118,7 +118,7 @@ class _ViewBudgetState extends State<ViewBudget> {
                                                 fontSize: 18.sp,
                                                 fontFamily: 'sofi',
                                                 letterSpacing: 1,
-                                                color: Colors.blue,
+                                                color: buttoncolor,
                                                 fontWeight: FontWeight.bold,
                                               ),
                                             ),
@@ -166,7 +166,7 @@ class _ViewBudgetState extends State<ViewBudget> {
                                                 letterSpacing: 1,
                                                 color: mybudgetmodal?.status ==
                                                         "2"
-                                                    ? Colors.blue
+                                                    ? buttoncolor
                                                     : int.parse((mybudgetmodal
                                                                     ?.budgetInfo
                                                                     ?.budget)
@@ -176,7 +176,7 @@ class _ViewBudgetState extends State<ViewBudget> {
                                                                     ?.finalCost)
                                                                 .toString())
                                                         ? Colors.red
-                                                        : Colors.blue,
+                                                        : buttoncolor,
                                                 fontWeight: FontWeight.bold,
                                               ),
                                             ),
@@ -482,7 +482,7 @@ class _ViewBudgetState extends State<ViewBudget> {
                                                 },
                                                 icon: Icon(
                                                     Icons.remove_circle_rounded,
-                                                    color: Colors.blue),
+                                                    color: buttoncolor),
                                               ),
                                             )
 
@@ -595,7 +595,7 @@ class _ViewBudgetState extends State<ViewBudget> {
                     width: 50.w,
                     height: 5.h,
                     decoration: BoxDecoration(
-                      color: Colors.blue,
+                      color: buttoncolor,
                       borderRadius: BorderRadius.circular(25.sp),
                     ),
                     child: Center(
@@ -768,7 +768,7 @@ class _ViewBudgetState extends State<ViewBudget> {
                                   alignment: Alignment.center,
                                   padding: EdgeInsets.all(2.5.w),
                                   decoration: BoxDecoration(
-                                      color: Colors.blue,
+                                      color: buttoncolor,
                                       borderRadius: BorderRadius.circular(25)),
                                   child: Text(
                                     'Yes',
@@ -800,7 +800,7 @@ class _ViewBudgetState extends State<ViewBudget> {
                                     style: TextStyle(
                                         fontSize: 13.sp,
                                         fontFamily: 'sofi',
-                                        color: Colors.blue,
+                                        color: buttoncolor,
                                         fontWeight: FontWeight.bold,
                                         letterSpacing: 1),
                                   ),

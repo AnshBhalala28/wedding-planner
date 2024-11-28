@@ -159,7 +159,7 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                                                     borderRadius:
                                                         BorderRadius.circular(
                                                             100),
-                                                    color: Colors.blue,
+                                                    color: buttoncolor,
                                                   ),
                                                   child: InkWell(
                                                       onTap: () {
@@ -187,7 +187,7 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                                           ? 'assets/pdf.png'
                                           : 'assets/VImage.png',
                                       height: 27.h,
-                                      color: Colors.blue),
+                                      color: buttoncolor),
                                   SizedBox(height: 2.h),
                                   Row(
                                     mainAxisAlignment: MainAxisAlignment.center,
@@ -202,7 +202,7 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                                             ? 'View Your File'
                                             : 'View Your Image',
                                         style: TextStyle(
-                                            color: Colors.blue,
+                                            color: buttoncolor,
                                             fontSize: 15.5.sp,
                                             fontFamily: 'sofi',
                                             fontWeight: FontWeight.bold),
@@ -227,7 +227,7 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(16),
           ),
-          backgroundColor: Colors.grey.shade100,
+          backgroundColor: bgcolor,
           child: Stack(
             children: [
               Container(
@@ -249,7 +249,7 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                                 style: TextStyle(
                                     fontSize: 17.sp,
                                     fontFamily: 'sofi',
-                                    color: Colors.blue,
+                                    color: buttoncolor,
                                     fontWeight: FontWeight.bold,
                                     height: 0.17.h,
                                     letterSpacing: 1),
@@ -278,7 +278,7 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                                     alignment: Alignment.center,
                                     padding: EdgeInsets.all(2.5.w),
                                     decoration: BoxDecoration(
-                                        color: Colors.blue,
+                                        color: buttoncolor,
                                         borderRadius:
                                             BorderRadius.circular(25)),
                                     child: Row(
@@ -368,7 +368,7 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
             //     msg: "Itinerary Uploaded Successfully",
             //     toastLength: Toast.LENGTH_SHORT,
             //     timeInSecForIosWeb: 1,
-            //     backgroundColor: Colors.blue,
+            //     backgroundColor: buttoncolor,
             //     textColor: Colors.white,
             //     fontSize: 11.sp);
             IteinraryApi();

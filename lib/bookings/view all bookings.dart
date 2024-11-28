@@ -74,7 +74,7 @@ class _BookingListState extends State<BookingList> {
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         drawer: drawer1(),
         key: scaffoldKey6,
         body: isLoading
@@ -327,7 +327,7 @@ class _BookingListState extends State<BookingList> {
                                                                       1.3.h),
                                                           decoration: BoxDecoration(
                                                               color:
-                                                                  Colors.blue,
+                                                                  buttoncolor,
                                                               borderRadius:
                                                                   BorderRadius
                                                                       .circular(

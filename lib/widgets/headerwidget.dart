@@ -90,7 +90,7 @@ Widget header({
                                                 borderRadius:
                                                     BorderRadius.circular(90),
                                                 border: Border.all(
-                                                    color: Colors.blue,
+                                                    color: buttoncolor,
                                                     width: 1)),
                                             child: Icon(
                                               item.notiType == 'chat'
@@ -103,7 +103,7 @@ Widget header({
                                                           ? Icons
                                                               .attach_money_rounded
                                                           : Icons.quora,
-                                              color: Colors.blue,
+                                              color: buttoncolor,
                                               size: 15.sp,
                                             ),
                                           ),
