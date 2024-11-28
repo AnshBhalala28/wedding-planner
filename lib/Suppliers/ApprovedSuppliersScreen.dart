@@ -572,7 +572,7 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                                                           width: 38.w,
                                                           decoration: BoxDecoration(
                                                               color:
-                                                                  Colors.blue,
+                                                                  buttoncolor,
                                                               borderRadius:
                                                                   BorderRadius
                                                                       .circular(
@@ -768,7 +768,7 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                                                           width: 38.w,
                                                           decoration: BoxDecoration(
                                                               color:
-                                                                  Colors.blue,
+                                                                  buttoncolor,
                                                               borderRadius:
                                                                   BorderRadius
                                                                       .circular(
@@ -819,7 +819,7 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                       //                 height: 5.h,
                       //                 width: 38.w,
                       //                 decoration: BoxDecoration(
-                      //                     color: Colors.blue,
+                      //                     color: buttoncolor,
                       //                     borderRadius:
                       //                         BorderRadius.circular(90)),
                       //                 child: Text(

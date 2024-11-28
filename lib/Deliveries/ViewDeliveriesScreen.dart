@@ -57,7 +57,7 @@ class _MyDeliveriesCollentionsViewScreenState
     return commanScreen(
       isLoading: isLoad,
       scaffold: Scaffold(
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         key: scaffoldKey27,
         drawer: drawer1(),
         body: isLoad

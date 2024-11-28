@@ -55,7 +55,7 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
-        backgroundColor: Colors.grey.shade100,
+        backgroundColor: bgcolor,
         key: scaffoldKey26,
         drawer: drawer1(),
         body: isLoading
@@ -91,7 +91,7 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
                                     fontSize: 19.sp,
                                     fontFamily: 'sofi',
                                     letterSpacing: 1,
-                                    color: Colors.blue),
+                                    color: buttoncolor),
                               ),
                               SizedBox(height: 0.5.h),
                               Text(
@@ -206,10 +206,10 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(90),
-                                                        color: Colors.blue,
+                                                        color: buttoncolor,
                                                         border: Border.all(
                                                             color:
-                                                                Colors.blue)),
+                                                                buttoncolor)),
                                                     padding:
                                                         EdgeInsets.all(2.w),
                                                     child: Icon(
@@ -269,7 +269,7 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
                                 "Details :",
                                 style: TextStyle(
                                     fontSize: 18.sp,
-                                    color: Colors.blue,
+                                    color: buttoncolor,
                                     fontFamily: 'sofi',
                                     letterSpacing: 1,
                                     fontWeight: FontWeight.bold),
@@ -291,7 +291,7 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
                                   padding: EdgeInsets.all(2.w),
                                   decoration: BoxDecoration(
                                       borderRadius: BorderRadius.circular(7),
-                                      color: Colors.blue),
+                                      color: buttoncolor),
                                   child: Icon(
                                     Icons.chat,
                                     color: Colors.white,
@@ -332,13 +332,13 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
                                   height: 0.15.h,
                                   fontWeight: FontWeight.w600,
                                   fontFamily: 'sofi',
-                                  color: Colors.blue,
+                                  color: buttoncolor,
                                   fontSize: 14.sp),
                               moreStyle: TextStyle(
                                   height: 0.15.h,
                                   fontWeight: FontWeight.w600,
                                   fontFamily: 'sofi',
-                                  color: Colors.blue,
+                                  color: buttoncolor,
                                   fontSize: 14.sp),
                             ),
                             // Text(
@@ -369,7 +369,7 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
                         "Photos :",
                         style: TextStyle(
                             fontSize: 18.sp,
-                            color: Colors.blue,
+                            color: buttoncolor,
                             fontFamily: 'sofi',
                             letterSpacing: 1,
                             fontWeight: FontWeight.bold),
@@ -516,11 +516,9 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
                                                                       BorderRadius
                                                                           .circular(
                                                                               90),
-                                                                  color: Colors
-                                                                      .blue,
+                                                                  color: buttoncolor,
                                                                   border: Border.all(
-                                                                      color: Colors
-                                                                          .blue)),
+                                                                      color: buttoncolor)),
                                                               padding:
                                                                   EdgeInsets
                                                                       .all(2.w),
@@ -624,8 +622,8 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
                         //                           },
                         //                           child: Container(
                         //                               decoration: BoxDecoration(borderRadius: BorderRadius.circular(90),
-                        //                                   color: Colors.blue,
-                        //                                   border: Border.all(color: Colors.blue)),
+                        //                                   color: buttoncolor,
+                        //                                   border: Border.all(color: buttoncolor)),
                         //                               padding: EdgeInsets.all(2.w),
                         //                               child: Icon(
                         //                                 Icons.close_rounded,size: 22.sp,
@@ -678,7 +676,7 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
                       //                     height: 5.h,
                       //                     width: 42.w,
                       //                     decoration: BoxDecoration(
-                      //                       color: Colors.blue,
+                      //                       color: buttoncolor,
                       //                       borderRadius:
                       //                           BorderRadius.circular(15.sp),
                       //                     ),
@@ -719,7 +717,7 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
                       //                       child: Text(
                       //                         "Added To Budget",
                       //                         style: TextStyle(
-                      //                             color: Colors.blue.shade300,
+                      //                             color: buttoncolor.shade300,
                       //                             fontSize: 14.sp),
                       //                       ),
                       //                     ),
@@ -738,7 +736,7 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
                       //                     decoration: BoxDecoration(
                       //                       border:
                       //                           Border.all(color: Colors.white),
-                      //                       color: Colors.blue,
+                      //                       color: buttoncolor,
                       //                       borderRadius:
                       //                           BorderRadius.circular(15.sp),
                       //                     ),
@@ -768,7 +766,7 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
                       //                       child: Text(
                       //                         "Quote Requested",
                       //                         style: TextStyle(
-                      //                             color: Colors.blue.shade300,
+                      //                             color: buttoncolor.shade300,
                       //                             fontSize: 14.sp),
                       //                       ),
                       //                     ),
@@ -803,7 +801,7 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
                       //             width: 90.w,
                       //             decoration: BoxDecoration(
                       //               border: Border.all(color: Colors.white),
-                      //               color: Colors.blue,
+                      //               color: buttoncolor,
                       //               borderRadius: BorderRadius.circular(30),
                       //             ),
                       //             child: Center(
@@ -830,7 +828,7 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
                       //               child: Text(
                       //                 "Booked",
                       //                 style: TextStyle(
-                      //                     color: Colors.blue, fontSize: 14.sp),
+                      //                     color: buttoncolor, fontSize: 14.sp),
                       //               ),
                       //             ),
                       //           ),
@@ -917,7 +915,7 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
               //     msg: "Quote Requested Successfully",
               //     toastLength: Toast.LENGTH_SHORT,
               //     timeInSecForIosWeb: 1,
-              //     backgroundColor: Colors.blue,
+              //     backgroundColor: buttoncolor,
               //     textColor: Colors.white,
               //     fontSize: 11.sp);
               supplierdetailap();
@@ -969,7 +967,7 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
 //                                 style: TextStyle(
 //                                     fontSize: 14.sp,
 //                                     fontFamily: 'sofi',
-//                                     color: Colors.blue,
+//                                     color: buttoncolor,
 //                                     fontWeight: FontWeight.bold,
 //                                     height: 0.17.h,
 //                                     letterSpacing: 1),
@@ -992,7 +990,7 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
 //                                   fontFamily: 'Meta1'),
 //                               decoration: InputDecoration(
 //                                 prefixIcon:
-//                                     Icon(Icons.note_add, color: Colors.blue),
+//                                     Icon(Icons.note_add, color: buttoncolor),
 //                                 border: InputBorder.none,
 //                                 fillColor: Colors.white,
 //                                 filled: true,
@@ -1032,7 +1030,7 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
 //                                     alignment: Alignment.center,
 //                                     padding: EdgeInsets.all(2.5.w),
 //                                     decoration: BoxDecoration(
-//                                         color: Colors.blue,
+//                                         color: buttoncolor,
 //                                         borderRadius:
 //                                             BorderRadius.circular(25)),
 //                                     child: Row(

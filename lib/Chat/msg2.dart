@@ -91,6 +91,7 @@ class _Msg2State extends State<Msg2> {
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
+        backgroundColor: bgcolor,
         appBar: PreferredSize(
     preferredSize: Size.fromHeight(7.h),
           child: AppBar(
@@ -106,7 +107,7 @@ class _Msg2State extends State<Msg2> {
                         },
                         icon: Icon(
                           Icons.arrow_back_ios_new_rounded,
-                          color: Colors.blue,
+                          color: buttoncolor,
                           size: 15.sp,
                         )),
                     SizedBox(
@@ -344,7 +345,7 @@ class _Msg2State extends State<Msg2> {
                                                                     1.3.h),
                                                         decoration:
                                                             BoxDecoration(
-                                                          color: Colors.blue,
+                                                          color: buttoncolor,
                                                           borderRadius:
                                                               BorderRadius.only(
                                                             bottomLeft:
@@ -818,15 +819,18 @@ class _Msg2State extends State<Msg2> {
                           mainAxisAlignment: MainAxisAlignment.start,
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                          IconButton(
-                              onPressed: () {
-                                selectoption();
-                              },
-                              icon: Icon(
-                                Icons.attach_file,
-                                size: 20.sp,
-                                color: Colors.blue,
-                              )),
+                          Padding(
+                            padding: const EdgeInsets.only(top: 6.0),
+                            child: IconButton(
+                                onPressed: () {
+                                  selectoption();
+                                },
+                                icon: Icon(
+                                  Icons.attach_file,
+                                  size: 25.sp,
+                                  color: buttoncolor,
+                                )),
+                          ),
                           SizedBox(width: 3.w,),
                           Container(
                             decoration: BoxDecoration(
@@ -862,28 +866,31 @@ class _Msg2State extends State<Msg2> {
                           SizedBox(
                             width: 4.w,
                           ),
-                          InkWell(
-                              onTap: () {
-                                setState(() {
-                                  type = 1;
-                                  FocusScope.of(context).unfocus();
-                                  sendmessageap();
-                                });
-                              },
-                              child: Container(
-                                  alignment: Alignment.center,
-                                  padding: EdgeInsets.all(2.5.w),
-                                  decoration: BoxDecoration(
-                                      color: Colors.blue,
-                                      borderRadius: BorderRadius.circular(90)),
-                                  child: Center(
-                                      child: Icon(
-                                    Icons.send,
-                                    size: 18.sp,
-                                    color: Colors.white,
-                                  )
-                                  )
-                              )
+                          Padding(
+                            padding: const EdgeInsets.only(top: 10.0),
+                            child: InkWell(
+                                onTap: () {
+                                  setState(() {
+                                    type = 1;
+                                    FocusScope.of(context).unfocus();
+                                    sendmessageap();
+                                  });
+                                },
+                                child: Container(
+                                    alignment: Alignment.center,
+                                    padding: EdgeInsets.all(2.5.w),
+                                    decoration: BoxDecoration(
+                                        color: buttoncolor,
+                                        borderRadius: BorderRadius.circular(90)),
+                                    child: Center(
+                                        child: Icon(
+                                      Icons.send,
+                                      size: 18.sp,
+                                      color: Colors.white,
+                                    )
+                                    )
+                                )
+                            ),
                           )
                         ]),
                       ),
@@ -990,7 +997,7 @@ class _Msg2State extends State<Msg2> {
                                       width: 50.0,
                                       decoration: BoxDecoration(
                                           shape: BoxShape.circle,
-                                          color: Colors.blue),
+                                          color: buttoncolor),
                                       child: Icon(
                                         Icons.video_camera_back,
                                         color: Colors.white,
@@ -1035,7 +1042,7 @@ class _Msg2State extends State<Msg2> {
                                       width: 50.0,
                                       decoration: BoxDecoration(
                                           shape: BoxShape.circle,
-                                          color: Colors.blue),
+                                          color: buttoncolor),
                                       child: Icon(
                                         Icons.photo,
                                         color: Colors.white,
@@ -1081,7 +1088,7 @@ class _Msg2State extends State<Msg2> {
                                       width: 50.0,
                                       decoration: BoxDecoration(
                                           shape: BoxShape.circle,
-                                          color: Colors.blue),
+                                          color: buttoncolor),
                                       child: Icon(
                                         Icons.contact_page,
                                         color: Colors.white,
