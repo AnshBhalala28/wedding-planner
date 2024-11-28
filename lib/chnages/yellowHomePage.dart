@@ -579,7 +579,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                             "View All",
                             style: TextStyle(
                                 fontSize: 12.sp,
-                                fontWeight: FontWeight.normal,
+                                fontWeight: FontWeight.bold,
                                 letterSpacing: 1,
                                 fontFamily: 'sofi',
                                 color: buttoncolor),
@@ -625,7 +625,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                               "View All",
                               style: TextStyle(
                                   fontSize: 12.sp,
-                                  fontWeight: FontWeight.normal,
+                                  fontWeight: FontWeight.bold,
                                   letterSpacing: 1,
                                   fontFamily: 'sofi',
                                   color: buttoncolor),
@@ -817,7 +817,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                               "View All",
                               style: TextStyle(
                                   fontSize: 12.sp,
-                                  fontWeight: FontWeight.normal,
+                                  fontWeight: FontWeight.bold,
                                   letterSpacing: 1,
                                   fontFamily: 'sofi',
                                   color: buttoncolor),
@@ -1760,7 +1760,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
           label,
           style: TextStyle(
             fontSize: 12.sp,
-            color: Colors.grey,
+            color: Colors.grey.shade700,
             fontWeight: FontWeight.bold,
             fontFamily: "sofi",
           ),

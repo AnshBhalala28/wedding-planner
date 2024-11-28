@@ -58,7 +58,7 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.grey.shade100,
+      backgroundColor: bgcolor,
       key: scaffoldKey28,
       drawer: drawer1(),
       body: Form(
@@ -91,7 +91,7 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
-                            color: Colors.blue),
+                            color: buttoncolor),
                       ),
                     ],
                   ),
@@ -105,8 +105,8 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                     Container(
                       width: 90.w,
                       decoration: BoxDecoration(
-                        color: Colors.white,
-                        border: Border.all(width: 1, color: Colors.white),
+                        color: textfieldcolor,
+                        border: Border.all(width: 1, color: textfieldcolor),
                         borderRadius: BorderRadius.circular(50),
                       ),
                       padding: EdgeInsets.symmetric(
@@ -159,7 +159,7 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
-                            color: Colors.blue),
+                            color: buttoncolor),
                       ),
                     ],
                   ),
@@ -178,23 +178,23 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                           hintText: 'Enter Suppliers Name',
                           enabledBorder: OutlineInputBorder(
                             borderSide: BorderSide(
-                              color: Colors.white,
+                              color: textfieldcolor,
                             ),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           disabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           border: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
-                          fillColor: Colors.white,
+                          fillColor: textfieldcolor,
                           filled: true,
                           errorStyle: TextStyle(
                               fontSize: 12.sp,
@@ -228,7 +228,7 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
-                            color: Colors.blue),
+                            color: buttoncolor),
                       ),
                     ],
                   ),
@@ -247,23 +247,23 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                           hintText: 'Enter Email Address',
                           enabledBorder: OutlineInputBorder(
                             borderSide: BorderSide(
-                              color: Colors.white,
+                              color: textfieldcolor,
                             ),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           disabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           border: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
-                          fillColor: Colors.white,
+                          fillColor: textfieldcolor,
                           filled: true,
                           errorStyle: TextStyle(
                               fontSize: 12.sp,
@@ -312,7 +312,7 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
-                            color: Colors.blue),
+                            color: buttoncolor),
                       ),
                     ],
                   ),
@@ -331,23 +331,23 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                           hintText: 'Enter Suppliers Contact',
                           enabledBorder: OutlineInputBorder(
                             borderSide: BorderSide(
-                              color: Colors.white,
+                              color: textfieldcolor,
                             ),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           disabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
                           border: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(90),
                           ),
-                          fillColor: Colors.white,
+                          fillColor: textfieldcolor,
                           filled: true,
                           errorStyle: TextStyle(
                               fontSize: 12.sp,
@@ -381,7 +381,7 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
-                            color: Colors.blue),
+                            color: buttoncolor),
                       ),
                     ],
                   ),
@@ -401,23 +401,23 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                           hintText: 'Enter Suppliers Details',
                           enabledBorder: OutlineInputBorder(
                             borderSide: BorderSide(
-                              color: Colors.white,
+                              color: textfieldcolor,
                             ),
                             borderRadius: BorderRadius.circular(20),
                           ),
                           disabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(20),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(20),
                           ),
                           border: OutlineInputBorder(
-                            borderSide: BorderSide(color: Colors.white),
+                            borderSide: BorderSide(color: textfieldcolor),
                             borderRadius: BorderRadius.circular(20),
                           ),
-                          fillColor: Colors.white,
+                          fillColor: textfieldcolor,
                           filled: true,
                           errorStyle: TextStyle(
                               fontSize: 12.sp,
@@ -451,7 +451,7 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                 //             fontFamily: 'get',
                 //             fontWeight: FontWeight.bold,
                 //             letterSpacing: 1,
-                //             color: Colors.blue),
+                //             color: buttoncolor),
                 //       ),
                 //     ],
                 //   ),
@@ -470,22 +470,22 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                 //         decoration: InputDecoration(
                 //           hintText: 'Enter Password',
                 //           enabledBorder: OutlineInputBorder(
-                //             borderSide: BorderSide(color: Colors.white),
+                //             borderSide: BorderSide(color: textfieldcolor),
                 //             borderRadius: BorderRadius.circular(90),
                 //           ),
                 //           disabledBorder: OutlineInputBorder(
-                //             borderSide: BorderSide(color: Colors.white),
+                //             borderSide: BorderSide(color: textfieldcolor),
                 //             borderRadius: BorderRadius.circular(90),
                 //           ),
                 //           focusedBorder: OutlineInputBorder(
-                //             borderSide: BorderSide(color: Colors.white),
+                //             borderSide: BorderSide(color: textfieldcolor),
                 //             borderRadius: BorderRadius.circular(90),
                 //           ),
                 //           border: OutlineInputBorder(
-                //             borderSide: BorderSide(color: Colors.white),
+                //             borderSide: BorderSide(color: textfieldcolor),
                 //             borderRadius: BorderRadius.circular(90),
                 //           ),
-                //           fillColor: Colors.white,
+                //           fillColor: textfieldcolor,
                 //           filled: true,
                 //           errorStyle: TextStyle(
                 //               fontSize: 12.sp,
@@ -530,7 +530,7 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                 //             fontFamily: 'get',
                 //             fontWeight: FontWeight.bold,
                 //             letterSpacing: 1,
-                //             color: Colors.blue),
+                //             color: buttoncolor),
                 //       ),
                 //     ],
                 //   ),
@@ -549,22 +549,22 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                 //         decoration: InputDecoration(
                 //           hintText: 'Enter Conform Password',
                 //           enabledBorder: OutlineInputBorder(
-                //             borderSide: BorderSide(color: Colors.white),
+                //             borderSide: BorderSide(color: textfieldcolor),
                 //             borderRadius: BorderRadius.circular(90),
                 //           ),
                 //           disabledBorder: OutlineInputBorder(
-                //             borderSide: BorderSide(color: Colors.white),
+                //             borderSide: BorderSide(color: textfieldcolor),
                 //             borderRadius: BorderRadius.circular(90),
                 //           ),
                 //           focusedBorder: OutlineInputBorder(
-                //             borderSide: BorderSide(color: Colors.white),
+                //             borderSide: BorderSide(color: textfieldcolor),
                 //             borderRadius: BorderRadius.circular(90),
                 //           ),
                 //           border: OutlineInputBorder(
-                //             borderSide: BorderSide(color: Colors.white),
+                //             borderSide: BorderSide(color: textfieldcolor),
                 //             borderRadius: BorderRadius.circular(90),
                 //           ),
-                //           fillColor: Colors.white,
+                //           fillColor: textfieldcolor,
                 //           filled: true,
                 //           errorStyle: TextStyle(
                 //               fontSize: 12.sp,
@@ -609,7 +609,7 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
-                            color: Colors.blue),
+                            color: buttoncolor),
                       ),
                       InkWell(
                         onTap: () async {
@@ -624,7 +624,7 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                           width: 50.w,
                           alignment: Alignment.center,
                           decoration: BoxDecoration(
-                            color: Colors.blue,
+                            color: buttoncolor,
                             borderRadius: BorderRadius.circular(25.sp),
                           ),
                           child: Text(
@@ -634,7 +634,7 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                                 fontFamily: 'get',
                                 fontWeight: FontWeight.bold,
                                 letterSpacing: 1,
-                                color: Colors.white),
+                                color: textfieldcolor),
                           ),
                         ),
                       ),
@@ -674,7 +674,7 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                     width: 90.w,
                     height: 6.h,
                     decoration: BoxDecoration(
-                      color: Colors.blue,
+                      color: buttoncolor,
                       borderRadius: BorderRadius.circular(25.sp),
                     ),
                     child: Center(
@@ -682,7 +682,7 @@ class _UpdateSuppilersScreenState extends State<UpdateSuppilersScreen> {
                       "Update Supplier",
                       style: TextStyle(
                           fontSize: 17.sp,
-                          color: Colors.white,
+                          color: textfieldcolor,
                           fontFamily: 'get'),
                     )),
                   ),

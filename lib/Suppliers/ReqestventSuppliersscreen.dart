@@ -309,7 +309,7 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
                                                         child: Text(
                                                           'Edit',
                                                           style: TextStyle(
-                                                            color: Colors.white,
+                                                            color: textfieldcolor,
                                                             fontSize: 13.sp,
                                                             fontFamily: 'sofi',
                                                             fontWeight:
@@ -346,7 +346,7 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
                                                         child: Text(
                                                           'Delete',
                                                           style: TextStyle(
-                                                            color: Colors.white,
+                                                            color: textfieldcolor,
                                                             fontSize: 13.sp,
                                                             fontFamily: 'sofi',
                                                             fontWeight:
@@ -395,7 +395,7 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
                                       child: Text(
                                         more ? 'View More' : 'View Less',
                                         style: TextStyle(
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                           fontSize: 13.sp,
                                           fontFamily: 'sofi',
                                           fontWeight: FontWeight.bold,
