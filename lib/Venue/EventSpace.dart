@@ -115,7 +115,7 @@ class _EventSpaceState extends State<EventSpace> {
                                             decoration: BoxDecoration(
                                               borderRadius:
                                                   BorderRadius.circular(15),
-                                              color: Colors.white,
+                                              color: textfieldcolor,
                                             ),
                                             child: Row(
                                               mainAxisAlignment:
@@ -132,7 +132,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                       color: buttoncolor),
                                                   child: Icon(
                                                     CupertinoIcons.person,
-                                                    color: Colors.white,
+                                                    color: textfieldcolor,
                                                     size: 18.sp,
                                                   ),
                                                 ),
@@ -222,7 +222,7 @@ class _EventSpaceState extends State<EventSpace> {
                                           decoration: BoxDecoration(
                                             borderRadius:
                                                 BorderRadius.circular(15),
-                                            color: Colors.white,
+                                            color: textfieldcolor,
                                           ),
                                           child: Row(
                                             mainAxisAlignment:
@@ -239,7 +239,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                     color: buttoncolor),
                                                 child: Icon(
                                                   CupertinoIcons.person_2,
-                                                  color: Colors.white,
+                                                  color: textfieldcolor,
                                                   size: 18.sp,
                                                 ),
                                               ),
@@ -382,7 +382,7 @@ class _EventSpaceState extends State<EventSpace> {
                                           decoration: BoxDecoration(
                                             borderRadius:
                                                 BorderRadius.circular(15),
-                                            color: Colors.white,
+                                            color: textfieldcolor,
                                           ),
                                           child: Row(
                                             mainAxisAlignment:
@@ -399,7 +399,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                     color: buttoncolor),
                                                 child: Icon(
                                                   CupertinoIcons.person_2,
-                                                  color: Colors.white,
+                                                  color: textfieldcolor,
                                                   size: 18.sp,
                                                 ),
                                               ),
@@ -538,7 +538,7 @@ class _EventSpaceState extends State<EventSpace> {
                                 width: 90.w,
                                 decoration: BoxDecoration(
                                     borderRadius: BorderRadius.circular(25),
-                                    color: Colors.white),
+                                    color: textfieldcolor),
                                 child: Column(
                                   mainAxisAlignment: MainAxisAlignment.center,
                                   children: [
@@ -647,7 +647,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                             indicator:
                                                                 CircularProgressIndicator(
                                                               color:
-                                                                  Colors.white,
+                                                                  textfieldcolor,
                                                             ));
                                                         const downloadsFolderPath =
                                                             '/storage/emulated/0/Download';
@@ -690,7 +690,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                             backgroundColor:
                                                             buttoncolor,
                                                             textColor:
-                                                                Colors.white,
+                                                                textfieldcolor,
                                                             fontSize: 13.sp);
                                                       }
                                                     },
