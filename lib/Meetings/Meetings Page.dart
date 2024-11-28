@@ -320,14 +320,11 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                                             end: Alignment
                                                                 .bottomCenter,
                                                             colors: [
-                                                              Colors.blue,
-                                                              Colors.blue
-                                                                  .shade500,
-                                                              Colors.blue
-                                                                  .shade300,
-                                                              Colors.blue
-                                                                  .shade200,
-                                                              Colors.white12
+                                                              buttoncolor,
+                                                              buttoncolor,
+                                                              buttoncolor,
+                                                              buttoncolor,
+                                                              buttoncolor
                                                             ],
                                                           ),
                                                           shape:
@@ -353,10 +350,10 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                                           end: Alignment
                                                               .bottomCenter,
                                                           colors: [
-                                                            Colors.blue,
+                                                            buttoncolor,
                                                             Colors
-                                                                .lightBlueAccent,
-                                                            Colors.white
+                                                                .white,
+                                                            Colors.white12
                                                           ],
                                                         ),
                                                       ),
@@ -1202,11 +1199,11 @@ class _MeetingsPageState extends State<MeetingsPage> {
         return Stack(
           children: [
             Container(
-                // width: 80.w,
-                // height: 70.h,
+              // width: 80.w,
+              // height: 70.h,
                 child: Padding(
                     padding:
-                        EdgeInsets.symmetric(vertical: 2.h, horizontal: 3.w),
+                    EdgeInsets.symmetric(vertical: 2.h, horizontal: 3.w),
                     child: SingleChildScrollView(
                       child: Column(
                         // mainAxisAlignment: MainAxisAlignment.start,
@@ -1220,7 +1217,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                               style: TextStyle(
                                   fontSize: 18.sp,
                                   fontFamily: 'sofi',
-                                  color: Colors.blue,
+                                  color: buttoncolor,
                                   fontWeight: FontWeight.bold,
                                   height: 0.17.h,
                                   letterSpacing: 1),
@@ -1231,7 +1228,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                             children: [
                               Icon(
                                 Icons.edit,
-                                color: Colors.blue,size: 15.sp,
+                                color: buttoncolor,size: 15.sp,
                               ),
                               SizedBox(width: 2.w),
                               Text(
@@ -1248,7 +1245,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                               SizedBox(width: 2.w),
                               Text(
                                 viewmeetinmodal?.data?.startTime == "" ||
-                                        viewmeetinmodal?.data?.startTime == null
+                                    viewmeetinmodal?.data?.startTime == null
                                     ? "N/A"
                                     : viewmeetinmodal?.data?.startTime ?? "",
                                 textAlign: TextAlign.center,
@@ -1271,7 +1268,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                 children: [
                                   Icon(
                                     Icons.description,
-                                    color: Colors.blue,size: 15.sp,
+                                    color: buttoncolor,size: 15.sp,
                                   ),
                                   SizedBox(width: 2.w),
                                   Text(
@@ -1290,7 +1287,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                               SizedBox(height: 1.h),
                               Text(
                                 viewmeetinmodal?.data?.taskDesc == "" ||
-                                        viewmeetinmodal?.data?.taskDesc == null
+                                    viewmeetinmodal?.data?.taskDesc == null
                                     ? "N/A"
                                     : viewmeetinmodal?.data?.taskDesc ?? "",
                                 textAlign: TextAlign.center,
@@ -1309,7 +1306,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                             children: [
                               Icon(
                                 Icons.calendar_month,
-                                color: Colors.blue,size: 15.sp,
+                                color: buttoncolor,size: 15.sp,
                               ),
                               SizedBox(width: 2.w),
                               Text(
@@ -1326,7 +1323,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                               SizedBox(width: 2.w),
                               Text(
                                 viewmeetinmodal?.data?.endTime == "" ||
-                                        viewmeetinmodal?.data?.endTime == null
+                                    viewmeetinmodal?.data?.endTime == null
                                     ? "N/A"
                                     : viewmeetinmodal?.data?.endTime ?? "",
                                 style: TextStyle(
@@ -1344,7 +1341,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                             children: [
                               Icon(
                                 Icons.info,
-                                color: Colors.blue,
+                                color: buttoncolor,
                               ),
                               SizedBox(width: 2.w),
                               Text(
@@ -1416,4 +1413,5 @@ class _MeetingsPageState extends State<MeetingsPage> {
       }
     });
   }
+
 }

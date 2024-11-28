@@ -500,7 +500,7 @@ class taskprovider with ChangeNotifier {
   Future<http.Response> meetingapi(String? date1) async {
     String? url = '$baseUrl/myMeetings/${userData?.user?.id}?date=${date1}';
     // String? url="https://wedding.fableadtechnolabs.com/wedding/portal/api/myMeetings/17?date=25/10/2023";
-
+print("urlurlurl${url}");
     var responseJson;
     final response = await http
         .get(
