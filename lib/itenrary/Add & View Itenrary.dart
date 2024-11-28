@@ -243,7 +243,6 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
           ],
         ),
       ),
-
     );
   }
 
@@ -489,6 +488,7 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
       }
     });
   }
+
   venueap() {
     checkInternet().then((internet) async {
       if (internet) {
@@ -509,4 +509,5 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
       }
     });
   }
+
 }

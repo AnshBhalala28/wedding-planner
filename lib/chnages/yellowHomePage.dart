@@ -248,9 +248,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                           searchBox(),
                         ],
                       ),
-                      SizedBox(
-                        height: 1.h,
-                      ),
+
                       // _search.text != ''
                       //     ? suppliersearchmodal?.suppliers?.length == 0
                       //         ? Container(
@@ -640,190 +638,161 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                       ),
                       checklistmodal?.todayAlerts?.isEmpty ?? true
                           ? Container(
-                              alignment: Alignment.center,
-                              height: 20.h,
-                              child: Text(
-                                "No Checklist Added",
-                                style: TextStyle(
-                                  fontSize: 15.sp,
-                                  fontFamily: 'sofi',
-                                  letterSpacing: 1,
-                                  fontWeight: FontWeight.bold,
-                                ),
-                              ),
-                            )
+                        alignment: Alignment.center,
+                        height: 20.h,
+                        child: Text(
+                          "No Checklist Added",
+                          style: TextStyle(
+                            fontSize: 15.sp,
+                            fontFamily: 'sofi',
+                            letterSpacing: 1,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+                      )
                           : Container(
-                              child: Column(
-                                children: [
-                                  for (var i = 0;
-                                      i <
-                                          (checklistmodal
-                                                  ?.todayAlerts?.length ??
-                                              0);
-                                      i++)
-                                    GestureDetector(
-                                      onTap: () {
-                                        setState(() {
-                                          var1 = i;
-                                        });
-                                        showdetail();
-                                      },
-                                      child: Container(
-                                        padding: EdgeInsets.symmetric(
-                                            vertical: 1.h, horizontal: 2.w),
-                                        alignment: Alignment.center,
-                                        margin: EdgeInsets.symmetric(
-                                            vertical: 0.5.h),
-                                        decoration: BoxDecoration(
-                                          borderRadius:
-                                              BorderRadius.circular(20),
-                                          color: textfieldcolor,
+                        child: Column(
+                          children: [
+                            for (var i = 0;
+                            i <
+                                (checklistmodal?.todayAlerts?.length ?? 0) &&
+                                i < 4;
+                            // Show only up to 4 items
+                            i++)
+                              GestureDetector(
+                                onTap: () {
+                                  setState(() {
+                                    var1 = i;
+                                  });
+                                  showdetail();
+                                },
+                                child: Container(
+                                  padding: EdgeInsets.symmetric(
+                                      vertical: 1.h, horizontal: 2.w),
+                                  alignment: Alignment.center,
+                                  margin: EdgeInsets.symmetric(vertical: 0.5.h),
+                                  decoration: BoxDecoration(
+                                    borderRadius: BorderRadius.circular(20),
+                                    color: textfieldcolor,
+                                  ),
+                                  child: Row(
+                                    mainAxisAlignment: MainAxisAlignment.spaceAround,
+                                    crossAxisAlignment: CrossAxisAlignment.center,
+                                    children: [
+                                      InkWell(
+                                        onTap: () {
+                                          setState(() {
+                                            val = checklistmodal?.todayAlerts?[i]
+                                                .isCompleted ==
+                                                "1"
+                                                ? 0
+                                                : 1;
+                                          });
+                                          markreadap(
+                                            val,
+                                            checklistmodal?.todayAlerts?[i].id,
+                                          );
+                                        },
+                                        child: (checklistmodal
+                                            ?.todayAlerts?[i].isCompleted ==
+                                            "1")
+                                            ? Icon(
+                                          Icons.check_box_rounded,
+                                          color: Colors.blue,
+                                          size: 22.sp,
+                                        )
+                                            : Icon(
+                                          Icons.check_box_outline_blank_rounded,
+                                          color: Colors.black54,
+                                          size: 22.sp,
                                         ),
-                                        child: Row(
-                                          mainAxisAlignment:
-                                              MainAxisAlignment.spaceAround,
-                                          crossAxisAlignment:
-                                              CrossAxisAlignment.center,
+                                      ),
+                                      SizedBox(width: 3.w),
+                                      Container(
+                                        width: 65.w,
+                                        child: Column(
+                                          mainAxisAlignment: MainAxisAlignment.start,
+                                          crossAxisAlignment: CrossAxisAlignment.start,
                                           children: [
-                                            InkWell(
-                                              onTap: () {
-                                                setState(() {
-                                                  val = checklistmodal
-                                                              ?.todayAlerts?[i]
-                                                              .isCompleted ==
-                                                          "1"
-                                                      ? 0
-                                                      : 1;
-                                                });
-                                                markreadap(
-                                                  val,
-                                                  checklistmodal
-                                                      ?.todayAlerts?[i].id,
-                                                );
-                                              },
-                                              child: (checklistmodal
-                                                          ?.todayAlerts?[i]
-                                                          .isCompleted ==
-                                                      "1")
-                                                  ? Icon(
-                                                      Icons.check_box_rounded,
-                                                      color: Colors.blue,
-                                                      size: 22.sp,
-                                                    )
-                                                  : Icon(
-                                                      Icons
-                                                          .check_box_outline_blank_rounded,
-                                                      color: Colors.black54,
-                                                      size: 22.sp,
-                                                    ),
-                                            ),
-                                            SizedBox(width: 3.w),
-                                            Container(
-                                              width: 65.w,
-                                              child: Column(
-                                                mainAxisAlignment:
-                                                    MainAxisAlignment.start,
-                                                crossAxisAlignment:
-                                                    CrossAxisAlignment.start,
-                                                children: [
-                                                  Text(
-                                                    (checklistmodal
-                                                                ?.todayAlerts?[
-                                                                    i]
-                                                                .taskTitle
-                                                                ?.isEmpty ??
-                                                            true)
-                                                        ? "N/A"
-                                                        : checklistmodal
-                                                                ?.todayAlerts?[
-                                                                    i]
-                                                                .taskTitle ??
-                                                            "N/A",
-                                                    style: TextStyle(
-                                                      color: (checklistmodal
-                                                                  ?.todayAlerts?[
-                                                                      i]
-                                                                  .isCompleted ==
-                                                              "1"
-                                                          ? Colors.blue
-                                                          : Colors.black87),
-                                                      decoration: (checklistmodal
-                                                                  ?.todayAlerts?[
-                                                                      i]
-                                                                  .isCompleted ==
-                                                              "1"
-                                                          ? TextDecoration
-                                                              .lineThrough
-                                                          : TextDecoration
-                                                              .none),
-                                                      decorationColor:
-                                                          Colors.blue,
-                                                      decorationThickness: 2,
-                                                      fontSize: 13.sp,
-                                                      fontFamily: 'sofi',
-                                                      fontWeight:
-                                                          FontWeight.w600,
-                                                    ),
-                                                  ),
-                                                  Text(
-                                                    (checklistmodal
-                                                                ?.todayAlerts?[
-                                                                    i]
-                                                                .taskTitle
-                                                                ?.isEmpty ??
-                                                            true)
-                                                        ? "N/A"
-                                                        : checklistmodal
-                                                                ?.todayAlerts?[
-                                                                    i]
-                                                                .taskDesc ??
-                                                            "N/A",
-                                                    style: TextStyle(
-                                                        color: (checklistmodal
-                                                                    ?.todayAlerts?[
-                                                                        i]
-                                                                    .isCompleted ==
-                                                                "1"
-                                                            ? Colors.blue
-                                                            : Colors.grey),
-                                                        decoration: (checklistmodal
-                                                                    ?.todayAlerts?[
-                                                                        i]
-                                                                    .isCompleted ==
-                                                                "1"
-                                                            ? TextDecoration
-                                                                .lineThrough
-                                                            : TextDecoration
-                                                                .none),
-                                                        decorationColor:
-                                                            Colors.blue,
-                                                        decorationThickness: 2,
-                                                        fontSize: 13.sp,
-                                                        fontFamily: 'sofi',
-                                                        fontWeight:
-                                                            FontWeight.bold),
-                                                  ),
-                                                ],
+                                            Text(
+                                              (checklistmodal?.todayAlerts?[i]
+                                                  .taskTitle
+                                                  ?.isEmpty ??
+                                                  true)
+                                                  ? "N/A"
+                                                  : checklistmodal?.todayAlerts?[i]
+                                                  .taskTitle ??
+                                                  "N/A",
+                                              style: TextStyle(
+                                                color: (checklistmodal
+                                                    ?.todayAlerts?[i]
+                                                    .isCompleted ==
+                                                    "1"
+                                                    ? Colors.blue
+                                                    : Colors.black87),
+                                                decoration: (checklistmodal
+                                                    ?.todayAlerts?[i]
+                                                    .isCompleted ==
+                                                    "1"
+                                                    ? TextDecoration.lineThrough
+                                                    : TextDecoration.none),
+                                                decorationColor: Colors.blue,
+                                                decorationThickness: 2,
+                                                fontSize: 13.sp,
+                                                fontFamily: 'sofi',
+                                                fontWeight: FontWeight.w600,
                                               ),
                                             ),
-                                            IconButton(
-                                              onPressed: () {
-                                                delet(checklistmodal
-                                                    ?.todayAlerts?[i].id);
-                                              },
-                                              icon: Icon(
-                                                Icons.delete_forever,
-                                                color: Colors.red,
-                                                size: 13.sp,
-                                              ),
+                                            Text(
+                                              maxLines: 2,
+                                              overflow: TextOverflow.ellipsis,
+                                              (checklistmodal?.todayAlerts?[i]
+                                                  .taskTitle
+                                                  ?.isEmpty ??
+                                                  true)
+                                                  ? "N/A"
+                                                  : checklistmodal?.todayAlerts?[i]
+                                                  .taskDesc ??
+                                                  "N/A",
+                                              style: TextStyle(
+                                                  color: (checklistmodal
+                                                      ?.todayAlerts?[i]
+                                                      .isCompleted ==
+                                                      "1"
+                                                      ? Colors.blue
+                                                      : Colors.grey),
+                                                  decoration: (checklistmodal
+                                                      ?.todayAlerts?[i]
+                                                      .isCompleted ==
+                                                      "1"
+                                                      ? TextDecoration.lineThrough
+                                                      : TextDecoration.none),
+                                                  decorationColor: Colors.blue,
+                                                  decorationThickness: 2,
+                                                  fontSize: 13.sp,
+                                                  fontFamily: 'sofi',
+                                                  fontWeight: FontWeight.bold),
                                             ),
                                           ],
                                         ),
                                       ),
-                                    ),
-                                ],
+                                      IconButton(
+                                        onPressed: () {
+                                          delet(checklistmodal?.todayAlerts?[i].id);
+                                        },
+                                        icon: Icon(
+                                          Icons.delete_forever,
+                                          color: Colors.red,
+                                          size: 13.sp,
+                                        ),
+                                      ),
+                                    ],
+                                  ),
+                                ),
                               ),
-                            ),
+                          ],
+                        ),
+                      ),
 
                       SizedBox(
                         height: 2.h,
@@ -877,7 +846,8 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                       i <
                                           (meetingmodal
                                                   ?.meetingsByDate?.length ??
-                                              0);
+                                              0) &&
+                                          i < 4; // Show only up to 4 items
                                       i++)
                                     InkWell(
                                       onTap: () {
@@ -1408,9 +1378,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                       child: Form(
                         key: formKey,
                         child: Column(
-                          // mainAxisAlignment: MainAxisAlignment.start,
                           crossAxisAlignment: CrossAxisAlignment.start,
-                          // mainAxisSize: MainAxisSize.min,
                           children: [
                             Center(
                               child: Text(
@@ -1849,7 +1817,6 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
     });
   }
 
-
   addmeetttttingdialog() {
     showModalBottomSheet(
       backgroundColor: Colors.grey.shade100,
@@ -2053,4 +2020,5 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
       },
     );
   }
+
 }

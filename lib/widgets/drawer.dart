@@ -7,6 +7,7 @@ import 'package:sizer/sizer.dart';
 import 'package:wedding_planner/Authenticate/changePassword.dart';
 import 'package:wedding_planner/Authenticate/profilePage.dart';
 import 'package:wedding_planner/Chat/ChatListPage.dart';
+import 'package:wedding_planner/Contracts.dart';
 import 'package:wedding_planner/Deliveries/MyDeliveriesCollentionsScreen.dart';
 import 'package:wedding_planner/Meetings/Meetings%20Page.dart';
 import 'package:wedding_planner/Modal/UnreadnotiModal.dart';
@@ -752,7 +753,7 @@ class _drawer1State extends State<drawer1> {
                                 onTap: () {
                                   Get.back();
                                   Get.to(
-                                    My_Event(),
+                                    Contracts(),
                                   );
                                 },
                                 child: Container(

@@ -932,6 +932,29 @@ print("urlurlurl${url}");
     return responseJson;
   }
 
+
+
+  Future<http.Response> contarstlistapi() async {
+    String? url = '$baseUrl/contracts/${userData?.user?.id}';
+    print(url);
+    var responseJson;
+    final response = await http
+        .get(
+      Uri.parse(url),
+      headers: headers,
+    )
+        .timeout(
+      const Duration(seconds: 60),
+      onTimeout: () {
+        throw const SocketException('Something went wrong');
+      },
+    );
+    responseJson = responses(response);
+    print(response.body);
+    print(response.bodyBytes);
+    return responseJson;
+  }
+
   Future<http.Response> requsestsuppiersapi(
       Map<String, String> bodyData, List<String> imagePaths) async {
     print(bodyData);

@@ -13,6 +13,7 @@ import 'package:wedding_planner/Modal/EmailSendModel.dart';
 import 'package:wedding_planner/Modal/FavouritelistModal.dart';
 import 'package:wedding_planner/Modal/ForgotpassModal.dart';
 import 'package:wedding_planner/Modal/FullchatModal.dart';
+import 'package:wedding_planner/Modal/GetcontractsListModel.dart';
 import 'package:wedding_planner/Modal/HomeModal.dart';
 import 'package:wedding_planner/Modal/My_Event_Detials_Modal.dart';
 import 'package:wedding_planner/Modal/MybudgetModal.dart';
@@ -172,6 +173,7 @@ PedingDeliveryCollecationModal? pedingseliverycollecationmodal;
 PedingMeetinModal? pedingmeetinmodal;
 ViewMeetinModal? viewmeetinmodal;
 EmailSendModel?EmailSenddata;
+GetcontractsListModel?GetcontractsListdata;
 
 
 /// color string
