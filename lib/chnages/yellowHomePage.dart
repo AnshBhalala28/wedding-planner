@@ -677,7 +677,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(20),
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                         ),
                                         child: Row(
                                           mainAxisAlignment:
@@ -892,7 +892,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                         margin:
                                             EdgeInsets.symmetric(vertical: 0.5.h),
                                         decoration: BoxDecoration(
-                                          color: Colors.white,
+                                          color: textfieldcolor,
                                           borderRadius:
                                               BorderRadius.circular(20),
                                         ),
@@ -1072,8 +1072,8 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
       height: 6.5.h,
       padding: EdgeInsets.symmetric(horizontal: 7),
       decoration: BoxDecoration(
-        color: Colors.white,
-        border: Border.all(color: Colors.white),
+        color: textfieldcolor,
+        border: Border.all(color: textfieldcolor),
         borderRadius: BorderRadius.circular(65),
       ),
       child: TextField(
