@@ -1,5 +1,5 @@
 import 'dart:convert';
-
+import 'package:html/parser.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
@@ -32,6 +32,11 @@ List HotelIm = [
 ];
 int ind = 0;
 bool isLoading = true;
+String parseHtmlString(String htmlString) {
+  final document = parse(htmlString);
+  final String parsedString = parse(document.body?.text ?? "").documentElement?.text ?? "";
+  return parsedString;
+}
 
 class _My_EventState extends State<My_Event> {
   @override
@@ -329,17 +334,17 @@ class _My_EventState extends State<My_Event> {
                                                                         mainAxisAlignment:
                                                                             MainAxisAlignment.center,
                                                                         children: [
-                                                                          Text(
-                                                                            myevent?.eventDetails?.eventCompanies?[i].companyName == "" || myevent?.eventDetails?.eventCompanies?[i].companyName == null
-                                                                                ? "N/A"
-                                                                                : myevent?.eventDetails?.eventCompanies?[i].companyName ?? '',
-                                                                            style: TextStyle(
-                                                                                fontSize: 17.sp,
-                                                                                color: Colors.blue,
-                                                                                fontFamily: 'sofi',
-                                                                                letterSpacing: 1,
-                                                                                fontWeight: FontWeight.bold),
-                                                                          ),
+                                                                          // Text(
+                                                                          //   myevent?.eventDetails?.eventCompanies?[i].companyName == "" || myevent?.eventDetails?.eventCompanies?[i].companyName == null
+                                                                          //       ? "N/A"
+                                                                          //       : myevent?.eventDetails?.eventCompanies?[i].companyName ?? '',
+                                                                          //   style: TextStyle(
+                                                                          //       fontSize: 17.sp,
+                                                                          //       color: Colors.blue,
+                                                                          //       fontFamily: 'sofi',
+                                                                          //       letterSpacing: 1,
+                                                                          //       fontWeight: FontWeight.bold),
+                                                                          // ),
                                                                         ],
                                                                       ),
                                                                     ],
@@ -836,29 +841,16 @@ class _My_EventState extends State<My_Event> {
                                                               SizedBox(
                                                                 width: 52.w,
                                                                 child: Text(
-                                                                  myevent?.eventDetails?.event_comments ==
-                                                                      '' ||
-                                                                      myevent?.eventDetails?.event_comments ==
-                                                                          null
+                                                                  myevent?.eventDetails?.eventComments == '' || myevent?.eventDetails?.eventComments == null
                                                                       ? 'N/A'
-                                                                      : myevent
-                                                                      ?.eventDetails
-                                                                      ?.event_comments ??
-                                                                      "",
+                                                                      : parseHtmlString(myevent?.eventDetails?.eventComments ?? ""),
                                                                   style: TextStyle(
-                                                                      fontSize:
-                                                                      15.sp,
-                                                                      color: Colors
-                                                                          .black
-                                                                          .withOpacity(
-                                                                          0.8),
-                                                                      fontFamily:
-                                                                      'sofi',
-                                                                      letterSpacing:
-                                                                      1,
-                                                                      fontWeight:
-                                                                      FontWeight
-                                                                          .bold),
+                                                                    fontSize: 15.sp,
+                                                                    color: Colors.black.withOpacity(0.8),
+                                                                    fontFamily: 'sofi',
+                                                                    letterSpacing: 1,
+                                                                    fontWeight: FontWeight.bold,
+                                                                  ),
                                                                 ),
                                                               ),
                                                             ],

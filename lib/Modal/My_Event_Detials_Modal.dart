@@ -28,15 +28,21 @@ class EventDetails {
   String? eventId;
   String? vid;
   String? eventType;
+  String? bookingType;
   String? eventName;
+  String? eventComments;
   String? guests;
   String? datesOfEvent;
   String? billingAddress;
   String? postCode;
   List<TeamMembers>? teamMembers;
-  EventGroupId? eventGroupId;
+  String? eventGroupId;
   List<EventSpaceIds>? eventSpaceIds;
+  List<EventSpaceTiming>? eventSpaceTiming;
   String? coupleEmail;
+  String? etcSpaces;
+  String? otherInfoDesc;
+  String? otherInfoFiles;
   String? createdAt;
   String? id;
   String? brideName;
@@ -46,58 +52,58 @@ class EventDetails {
   String? email;
   String? password;
   String? phone;
-  String? bookingType;
-  String? event_comments; // Add this field
   String? address;
   String? forgotPassKey;
   String? budget;
   String? finalCost;
-  String? createdt;
-  List<EventCompanies>? eventCompanies;
+  List<String>? eventCompanies;
   List<EventContacts>? eventContacts;
   List<EventCouples>? eventCouples;
 
-  EventDetails({
-    this.eventId,
-    this.vid,
-    this.eventType,
-    this.eventName,
-    this.guests,
-    this.datesOfEvent,
-    this.billingAddress,
-    this.postCode,
-    this.teamMembers,
-    this.eventGroupId,
-    this.eventSpaceIds,
-    this.coupleEmail,
-    this.createdAt,
-    this.id,
-    this.brideName,
-    this.groomName,
-    this.functionDate,
-    this.profileImg,
-    this.email,
-    this.password,
-    this.phone,
-    this.address,
-    this.forgotPassKey,
-    this.budget,
-    this.finalCost,
-    this.createdt,
-    this.bookingType,
-    this.event_comments, // Include in constructor
-    this.eventCompanies,
-    this.eventContacts,
-    this.eventCouples,
-  });
+  EventDetails(
+      {this.eventId,
+        this.vid,
+        this.eventType,
+        this.bookingType,
+        this.eventName,
+        this.eventComments,
+        this.guests,
+        this.datesOfEvent,
+        this.billingAddress,
+        this.postCode,
+        this.teamMembers,
+        this.eventGroupId,
+        this.eventSpaceIds,
+        this.eventSpaceTiming,
+        this.coupleEmail,
+        this.etcSpaces,
+        this.otherInfoDesc,
+        this.otherInfoFiles,
+        this.createdAt,
+        this.id,
+        this.brideName,
+        this.groomName,
+        this.functionDate,
+        this.profileImg,
+        this.email,
+        this.password,
+        this.phone,
+        this.address,
+        this.forgotPassKey,
+        this.budget,
+        this.finalCost,
+        this.eventCompanies,
+        this.eventContacts,
+        this.eventCouples});
 
   EventDetails.fromJson(Map<String, dynamic> json) {
     eventId = json['event_id'];
     vid = json['vid'];
     eventType = json['event_type'];
-    eventName = json['event_name'];
-    guests = json['guests'];
     bookingType = json['booking_type'];
+    eventName = json['event_name'];
+    eventComments = json['event_comments'];
+    guests = json['guests'];
     datesOfEvent = json['dates_of_event'];
     billingAddress = json['billing_address'];
     postCode = json['post_code'];
@@ -107,16 +113,23 @@ class EventDetails {
         teamMembers!.add(TeamMembers.fromJson(v));
       });
     }
-    eventGroupId = json['event_group_id'] != null
-        ? EventGroupId.fromJson(json['event_group_id'])
-        : null;
+    eventGroupId = json['event_group_id'];
     if (json['event_space_ids'] != null) {
       eventSpaceIds = <EventSpaceIds>[];
       json['event_space_ids'].forEach((v) {
         eventSpaceIds!.add(EventSpaceIds.fromJson(v));
       });
     }
+    if (json['event_space_timing'] != null) {
+      eventSpaceTiming = <EventSpaceTiming>[];
+      json['event_space_timing'].forEach((v) {
+        eventSpaceTiming!.add(EventSpaceTiming.fromJson(v));
+      });
+    }
     coupleEmail = json['couple_email'];
+    etcSpaces = json['etc_spaces'];
+    otherInfoDesc = json['other_info_desc'];
+    otherInfoFiles = json['other_info_files'];
     createdAt = json['created_at'];
     id = json['id'];
     brideName = json['BrideName'];
@@ -130,12 +143,10 @@ class EventDetails {
     forgotPassKey = json['forgot_pass_key'];
     budget = json['budget'];
     finalCost = json['final_cost'];
-    createdt = json['Created_at'];
-    event_comments = json['event_comments']; // Initialize from JSON
     if (json['eventCompanies'] != null) {
-      eventCompanies = <EventCompanies>[];
+      eventCompanies = <String>[];
       json['eventCompanies'].forEach((v) {
-        eventCompanies!.add(EventCompanies.fromJson(v));
+        eventCompanies!.add(v);  // Adding string directly
       });
     }
     if (json['eventContacts'] != null) {
@@ -153,12 +164,13 @@ class EventDetails {
   }
 
   Map<String, dynamic> toJson() {
-    final Map<String, dynamic> data = Map<String, dynamic>();
+    final Map<String, dynamic> data = {};
     data['event_id'] = eventId;
     data['vid'] = vid;
     data['event_type'] = eventType;
-    data['event_name'] = eventName;
     data['booking_type'] = bookingType;
+    data['event_name'] = eventName;
+    data['event_comments'] = eventComments;
     data['guests'] = guests;
     data['dates_of_event'] = datesOfEvent;
     data['billing_address'] = billingAddress;
@@ -166,13 +178,17 @@ class EventDetails {
     if (teamMembers != null) {
       data['team_members'] = teamMembers!.map((v) => v.toJson()).toList();
     }
-    if (eventGroupId != null) {
-      data['event_group_id'] = eventGroupId!.toJson();
-    }
+    data['event_group_id'] = eventGroupId;
     if (eventSpaceIds != null) {
       data['event_space_ids'] = eventSpaceIds!.map((v) => v.toJson()).toList();
     }
+    if (eventSpaceTiming != null) {
+      data['event_space_timing'] = eventSpaceTiming!.map((v) => v.toJson()).toList();
+    }
     data['couple_email'] = coupleEmail;
+    data['etc_spaces'] = etcSpaces;
+    data['other_info_desc'] = otherInfoDesc;
+    data['other_info_files'] = otherInfoFiles;
     data['created_at'] = createdAt;
     data['id'] = id;
     data['BrideName'] = brideName;
@@ -186,10 +202,8 @@ class EventDetails {
     data['forgot_pass_key'] = forgotPassKey;
     data['budget'] = budget;
     data['final_cost'] = finalCost;
-    data['Created_at'] = createdt;
-    data['event_comments'] = event_comments; // Include in toJson
     if (eventCompanies != null) {
-      data['eventCompanies'] = eventCompanies!.map((v) => v.toJson()).toList();
+      data['eventCompanies'] = eventCompanies;
     }
     if (eventContacts != null) {
       data['eventContacts'] = eventContacts!.map((v) => v.toJson()).toList();
@@ -227,57 +241,6 @@ class TeamMembers {
   }
 }
 
-class EventGroupId {
-  String? id;
-  String? groupName;
-  List<RoomDetails>? roomDetails;
-
-  EventGroupId({this.id, this.groupName, this.roomDetails});
-
-  EventGroupId.fromJson(Map<String, dynamic> json) {
-    id = json['id'];
-    groupName = json['group_name'];
-    if (json['room_details'] != null) {
-      roomDetails = <RoomDetails>[];
-      json['room_details'].forEach((v) {
-        roomDetails!.add(new RoomDetails.fromJson(v));
-      });
-    }
-  }
-
-  Map<String, dynamic> toJson() {
-    final Map<String, dynamic> data = new Map<String, dynamic>();
-    data['id'] = this.id;
-    data['group_name'] = this.groupName;
-    if (this.roomDetails != null) {
-      data['room_details'] = this.roomDetails!.map((v) => v.toJson()).toList();
-    }
-    return data;
-  }
-}
-
-class RoomDetails {
-  String? room;
-  String? fromTime;
-  String? toTime;
-
-  RoomDetails({this.room, this.fromTime, this.toTime});
-
-  RoomDetails.fromJson(Map<String, dynamic> json) {
-    room = json['room'];
-    fromTime = json['from_time'];
-    toTime = json['to_time'];
-  }
-
-  Map<String, dynamic> toJson() {
-    final Map<String, dynamic> data = new Map<String, dynamic>();
-    data['room'] = this.room;
-    data['from_time'] = this.fromTime;
-    data['to_time'] = this.toTime;
-    return data;
-  }
-}
-
 class EventSpaceIds {
   String? id;
   String? eventSpaceName;
@@ -289,12 +252,12 @@ class EventSpaceIds {
 
   EventSpaceIds(
       {this.id,
-      this.eventSpaceName,
-      this.eventSpaceTime,
-      this.capacity,
-      this.docFile,
-      this.docFileLabel,
-      this.fixedFurniture});
+        this.eventSpaceName,
+        this.eventSpaceTime,
+        this.capacity,
+        this.docFile,
+        this.docFileLabel,
+        this.fixedFurniture});
 
   EventSpaceIds.fromJson(Map<String, dynamic> json) {
     id = json['id'];
@@ -372,28 +335,21 @@ class FixedFurniture {
   }
 }
 
-class EventCompanies {
-  String? eCompId;
-  String? eventID;
-  String? companyName;
-  String? createdAt;
+class EventSpaceTiming {
+  String? startTime;
+  String? endTime;
 
-  EventCompanies(
-      {this.eCompId, this.eventID, this.companyName, this.createdAt});
+  EventSpaceTiming({this.startTime, this.endTime});
 
-  EventCompanies.fromJson(Map<String, dynamic> json) {
-    eCompId = json['e_comp_id'];
-    eventID = json['event_ID'];
-    companyName = json['company_name'];
-    createdAt = json['created_at'];
+  EventSpaceTiming.fromJson(Map<String, dynamic> json) {
+    startTime = json['start_time'];
+    endTime = json['end_time'];
   }
 
   Map<String, dynamic> toJson() {
     final Map<String, dynamic> data = new Map<String, dynamic>();
-    data['e_comp_id'] = this.eCompId;
-    data['event_ID'] = this.eventID;
-    data['company_name'] = this.companyName;
-    data['created_at'] = this.createdAt;
+    data['start_time'] = this.startTime;
+    data['end_time'] = this.endTime;
     return data;
   }
 }
@@ -408,11 +364,11 @@ class EventContacts {
 
   EventContacts(
       {this.eContactId,
-      this.eventID,
-      this.contactName,
-      this.contactEmail,
-      this.contactPhone,
-      this.createdAt});
+        this.eventID,
+        this.contactName,
+        this.contactEmail,
+        this.contactPhone,
+        this.createdAt});
 
   EventContacts.fromJson(Map<String, dynamic> json) {
     eContactId = json['e_contact_id'];

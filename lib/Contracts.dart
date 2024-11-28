@@ -592,55 +592,6 @@ class _ContractsState extends State<Contracts> {
     });
   }
 
-  Future<void> _downloadFile(String? url) async {
-    if (url == null || !Uri.parse(url).isAbsolute) {
-      // Corrected URL validation
-      Fluttertoast.showToast(
-        msg: 'Invalid PDF URL',
-        toastLength: Toast.LENGTH_SHORT,
-        timeInSecForIosWeb: 1,
-        backgroundColor: Colors.red,
-        textColor: Colors.white,
-        fontSize: 13.sp,
-      );
-      return;
-    }
 
-    try {
-      EasyLoading.show(status: 'Downloading...');
-      final response = await http.get(Uri.parse(url));
-      if (response.statusCode == 200) {
-        final fileName =
-            'Downloaded_File_${DateTime.now().millisecondsSinceEpoch}.pdf';
-        final documentsDirectory = await getApplicationDocumentsDirectory();
-        final filePath = '${documentsDirectory.path}/$fileName';
-        final file = File(filePath);
-        await file.writeAsBytes(response.bodyBytes);
-        EasyLoading.dismiss();
-        EasyLoading.showSuccess('File downloaded successfully');
-        Fluttertoast.showToast(
-          msg: 'File downloaded to: $filePath',
-          toastLength: Toast.LENGTH_SHORT,
-          timeInSecForIosWeb: 1,
-          backgroundColor: Color(0xff232323),
-          textColor: Colors.white,
-          fontSize: 13.sp,
-        );
-      } else {
-        throw Exception('Failed to download file: ${response.statusCode}');
-      }
-    } catch (e) {
-      print('Error downloading file: $e');
-      EasyLoading.dismiss();
-      EasyLoading.showError('Failed to download file');
-      Fluttertoast.showToast(
-        msg: 'Failed to download file',
-        toastLength: Toast.LENGTH_SHORT,
-        timeInSecForIosWeb: 1,
-        backgroundColor: Colors.red,
-        textColor: Colors.white,
-        fontSize: 13.sp,
-      );
-    }
-  }
+
 }
