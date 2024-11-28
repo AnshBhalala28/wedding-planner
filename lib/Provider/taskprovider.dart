@@ -820,7 +820,6 @@ print("urlurlurl${url}");
 
   Future<http.Response> deleteItinerary(Map<String, String> bodyData) async {
     String? url = '$baseUrl/delteItenerary';
-
     var responseJson;
     final response = await http
         .post(Uri.parse(url), headers: headers, body: bodyData)
@@ -833,6 +832,26 @@ print("urlurlurl${url}");
     responseJson = responses(response);
     return responseJson;
   }
+
+
+  Future<http.Response> contardeleteapi(Map<String, String> bodyData) async {
+    String? url = '$baseUrl/deleteContract';
+print("urlurl${url}");
+    var responseJson;
+    final response = await http
+        .post(Uri.parse(url), headers: headers, body: bodyData)
+        .timeout(
+      const Duration(seconds: 60),
+      onTimeout: () {
+        throw const SocketException('Something went wrong');
+      },
+    );
+    responseJson = responses(response);
+    return responseJson;
+  }
+
+
+
 
   Future<http.Response> seatingapiflutterapi() async {
     String? url = '$baseUrl/myGuestSeating/${userData?.user?.id}';
@@ -858,7 +877,6 @@ print("urlurlurl${url}");
 
   Future<http.Response> itenraryuploadapi(Map<String, String> bodyData) async {
     String? url = '$baseUrl/uploadItenerary/${userData?.user?.id}';
-
     var responseJson;
     final imageUploadRequest = http.MultipartRequest('POST', Uri.parse(url));
     imageUploadRequest.headers.addAll(headers);
@@ -874,12 +892,28 @@ print("urlurlurl${url}");
     return responseJson;
   }
 
+  // Contracts upload file api
+  Future<http.Response> contractfileuploadapi(Map<String, String> bodyData) async {
+    String? url = '$baseUrl/uploadContract/${userData?.user?.id}';
+    var responseJson;
+    final imageUploadRequest = http.MultipartRequest('POST', Uri.parse(url));
+    imageUploadRequest.headers.addAll(headers);
+    if (bodyData['contract_file']?.isNotEmpty ?? false) {
+      final file = await http.MultipartFile.fromPath(
+          'contract_file', bodyData['contract_file'] ?? '',
+          contentType: MediaType('application', 'pdf,doc,docx'));
+      imageUploadRequest.files.add(file);
+    }
+    imageUploadRequest.fields.addAll(bodyData);
+    final streamResponse = await imageUploadRequest.send();
+    responseJson = responses(await http.Response.fromStream(streamResponse));
+    return responseJson;
+  }
 
 
   // send email api
   Future<http.Response> sendemailapi(Map<String, String> bodyData) async {
     String? url = '$baseUrl/mailItenerary/${userData?.user?.id}';
-
     var responseJson;
     final response = await http
         .post(Uri.parse(url), headers: headers, body: bodyData)
@@ -892,6 +926,7 @@ print("urlurlurl${url}");
     responseJson = responses(response);
     return responseJson;
   }
+
 
   Future<http.Response> FloorplansList() async {
     String? url = '$baseUrl/venueFloorPlans/${userData?.user?.vid}';

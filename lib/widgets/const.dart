@@ -9,6 +9,7 @@ import 'package:wedding_planner/Modal/ChangepassModal.dart';
 import 'package:wedding_planner/Modal/ChatListModal.dart';
 import 'package:wedding_planner/Modal/ChatSerchModal.dart';
 import 'package:wedding_planner/Modal/CheckListModal.dart';
+import 'package:wedding_planner/Modal/DeleateModel.dart';
 import 'package:wedding_planner/Modal/EmailSendModel.dart';
 import 'package:wedding_planner/Modal/FavouritelistModal.dart';
 import 'package:wedding_planner/Modal/ForgotpassModal.dart';
@@ -49,6 +50,7 @@ import '../Modal/ApprovedSuppliersModal.dart';
 import '../Modal/BookingListModal.dart';
 import '../Modal/CategoriesModal.dart';
 import '../Modal/CategoryWiseSuppliersModal.dart';
+import '../Modal/ContractsUploadModel.dart';
 import '../Modal/DeleteRequestedSupplierModal.dart';
 import '../Modal/DocumentModal.dart';
 import '../Modal/FloorDetalisModal.dart';
@@ -172,8 +174,13 @@ GetSuppliersServiceModal? getsuppliersservicemodal;
 PedingDeliveryCollecationModal? pedingseliverycollecationmodal;
 PedingMeetinModal? pedingmeetinmodal;
 ViewMeetinModal? viewmeetinmodal;
+
+
+
 EmailSendModel?EmailSenddata;
 GetcontractsListModel?GetcontractsListdata;
+DeleateModel?Deleatedata;
+ContractsUploadModel?ContractsUploaddata;
 
 
 /// color string
