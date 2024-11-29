@@ -6,7 +6,6 @@ import 'package:flutter/material.dart';
 import 'package:sizer/sizer.dart';
 import 'package:wedding_planner/Modal/My_Event_Detials_Modal.dart';
 import 'package:wedding_planner/widgets/drawer.dart';
-
 import '../Provider/taskprovider.dart';
 import '../widgets/buildErrorDialog.dart';
 import '../widgets/const.dart';
@@ -205,6 +204,8 @@ class _My_EventState extends State<My_Event> {
                                                     ],
                                                   ),
                                                 ),
+
+
                                                 myevent?.eventDetails?.eventCompanies
                                                                 ?.length ==
                                                             0 ||
@@ -1040,16 +1041,14 @@ class _My_EventState extends State<My_Event> {
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
                                                             fontWeight:
-                                                                FontWeight
-                                                                    .bold),
+                                                                FontWeight .bold),
                                                       ),
                                                       SizedBox(height: 0.5.h),
                                                       SizedBox(
                                                         width: 67.w,
                                                         child: Text(
                                                           myevent?.eventDetails
-                                                                          ?.email ==
-                                                                      '' ||
+                                                                          ?.email ==     '' ||
                                                                   myevent?.eventDetails
                                                                           ?.email ==
                                                                       null

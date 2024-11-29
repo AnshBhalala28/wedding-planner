@@ -503,8 +503,7 @@ class _MySupsState extends State<MySups> {
                                                           height: 4.5.h,
                                                           width: 38.w,
                                                           decoration: BoxDecoration(
-                                                              color:
-                                                                  Colors.blue,
+                                                              color:buttoncolor,
                                                               borderRadius:
                                                                   BorderRadius
                                                                       .circular(
@@ -557,7 +556,7 @@ class _MySupsState extends State<MySups> {
                                           height: 5.h,
                                           width: 38.w,
                                           decoration: BoxDecoration(
-                                              color: Colors.blue,
+                                              color: buttoncolor,
                                               borderRadius:
                                                   BorderRadius.circular(90)),
                                           child: Text(
@@ -769,7 +768,7 @@ class _MySupsState extends State<MySups> {
                                                           width: 38.w,
                                                           decoration: BoxDecoration(
                                                               color:
-                                                                  Colors.blue,
+                                                              buttoncolor,
                                                               borderRadius:
                                                                   BorderRadius
                                                                       .circular(
@@ -821,7 +820,7 @@ class _MySupsState extends State<MySups> {
                                           height: 5.h,
                                           width: 38.w,
                                           decoration: BoxDecoration(
-                                              color: Colors.blue,
+                                              color: buttoncolor,
                                               borderRadius:
                                                   BorderRadius.circular(90)),
                                           child: Text(
@@ -921,4 +920,6 @@ class _MySupsState extends State<MySups> {
       }
     });
   }
+
+
 }

@@ -35,6 +35,7 @@ import '../Meetings/PedingMeetingScreen.dart';
 import '../Modal/NotificationModal.dart';
 import '../Suppliers/ApprovedSuppliersScreen.dart';
 import '../Venue/MyVenue.dart';
+import '../wait/Accomendation Page.dart';
 
 class drawer1 extends StatefulWidget {
   const drawer1({Key? key}) : super(key: key);
@@ -653,13 +654,16 @@ class _drawer1State extends State<drawer1> {
                               bottom: 9.5.w,
                               right: 13.w,
                               child: GestureDetector(
-                                onTap: () {
-                                  setState(() {
-                                    show = !show;
-                                    vari = 7;
-                                  });
-                                  delivery();
-                                },
+                                // onTap: () {
+                                //   setState(() {
+                                //     show = !show;
+                                //     vari = 7;
+                                //   });
+                                //   delivery();
+                                // },
+                             onTap: (){
+                               Get.to(Accomendation_Page());
+                             },
                                 child: Container(
                                   height: 24.w,
                                   width: 24.w,

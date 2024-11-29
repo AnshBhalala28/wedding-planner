@@ -85,6 +85,7 @@ class _ThreadPageState extends State<ThreadPage> {
 
   @override
   Widget build(BuildContext context) {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return commanScreen(
       isLoading: isLoading,
       scaffold: Scaffold(
@@ -806,8 +807,11 @@ class _ThreadPageState extends State<ThreadPage> {
                                         fontFamily: "Poppins"),
                                   ))),
                       Positioned(
-                        top: 79.h,
-                        child: Row(children: [
+                        top: isPhone ? 76.h : 78.h,
+                        child: Row(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            crossAxisAlignment: CrossAxisAlignment.center,
+                            children: [
                           IconButton(
                               onPressed: () {
                                 selectoption();
@@ -818,6 +822,8 @@ class _ThreadPageState extends State<ThreadPage> {
                                 color:buttoncolor,
                               )),
                           Container(
+                            padding: EdgeInsets.symmetric(
+                                horizontal: 3.w, vertical: 0.5.h),
                             decoration: BoxDecoration(
                                 color: Colors.white,
                                 borderRadius: BorderRadius.circular(25)),
@@ -827,8 +833,9 @@ class _ThreadPageState extends State<ThreadPage> {
                               style: TextStyle(
                                   color: Colors.black,
                                   fontSize: 12.3.sp,
-                                  fontFamily: 'get'),
+                                  fontFamily: 'sofi'),
                               decoration: InputDecoration(
+                                contentPadding: EdgeInsets.zero,
                                 focusedBorder: OutlineInputBorder(
                                   borderSide: BorderSide(color: Colors.white),
                                   borderRadius: BorderRadius.circular(90),
@@ -849,7 +856,7 @@ class _ThreadPageState extends State<ThreadPage> {
                             ),
                           ),
                           SizedBox(
-                            width: 4.w,
+                            width: 1.5.w,
                           ),
                           InkWell(
                               onTap: () {

@@ -49,7 +49,7 @@ class _LoginPageState extends State<LoginPage> {
                       },
                       child: Container(
                         child: Icon(
-                          Icons.arrow_back_ios_new_rounded,
+                         null,
                           color: buttoncolor,
                           size: 23.sp,
                         ),
@@ -87,7 +87,6 @@ class _LoginPageState extends State<LoginPage> {
                   ],
                 ),
                 SizedBox(
-
                   height: 3.h,
                 ),
                 Padding(

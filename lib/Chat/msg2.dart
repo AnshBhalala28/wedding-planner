@@ -28,7 +28,6 @@ import 'package:wedding_planner/widgets/webview.dart';
 import '../Modal/UserProfileModal.dart';
 
 class Msg2 extends StatefulWidget {
-
   String? img;
   String? name;
   String? id;
@@ -93,7 +92,7 @@ class _Msg2State extends State<Msg2> {
       scaffold: Scaffold(
         backgroundColor: bgcolor,
         appBar: PreferredSize(
-    preferredSize: Size.fromHeight(7.h),
+          preferredSize: Size.fromHeight(7.h),
           child: AppBar(
             backgroundColor: Colors.white,
             leadingWidth: MediaQuery.of(context).size.width,
@@ -115,10 +114,11 @@ class _Msg2State extends State<Msg2> {
                     ),
                     Container(
                       margin: EdgeInsets.symmetric(horizontal: 1.w),
-                      width: isPhone?13.w:6.w,
-                      height: isPhone?6.h:10.w,
+                      width: isPhone ? 13.w : 6.w,
+                      height: isPhone ? 6.h : 10.w,
                       decoration: BoxDecoration(
-                        shape: BoxShape.circle,),
+                        shape: BoxShape.circle,
+                      ),
                       child: ClipRRect(
                         borderRadius: BorderRadius.circular(90),
                         child: CachedNetworkImage(
@@ -814,85 +814,83 @@ class _Msg2State extends State<Msg2> {
                                         fontFamily: "Poppins"),
                                   ))),
                       Positioned(
-                        top: isPhone?79.h:78.h,
+                        top: isPhone ? 76.h : 78.h,
                         child: Row(
-                          mainAxisAlignment: MainAxisAlignment.start,
-                            crossAxisAlignment: CrossAxisAlignment.start,
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            crossAxisAlignment: CrossAxisAlignment.center,
                             children: [
-                          Padding(
-                            padding: const EdgeInsets.only(top: 6.0),
-                            child: IconButton(
-                                onPressed: () {
-                                  selectoption();
-                                },
-                                icon: Icon(
-                                  Icons.attach_file,
-                                  size: 25.sp,
-                                  color: buttoncolor,
-                                )),
-                          ),
-                          SizedBox(width: 3.w,),
-                          Container(
-                            decoration: BoxDecoration(
-                                color: Colors.white,
-                                borderRadius: BorderRadius.circular(25)),
-                            width: isPhone?65.w:65.w,
-                            child: TextField(
-                              controller: _msg,
-                              style: TextStyle(
-                                  color: Colors.black,
-                                  fontSize: 12.3.sp,
-                                  fontFamily: 'get'),
-                              decoration: InputDecoration(
-                                focusedBorder: OutlineInputBorder(
-                                  borderSide: BorderSide(color: Colors.white),
-                                  borderRadius: BorderRadius.circular(90),
+                              IconButton(
+                                  onPressed: () {
+                                    selectoption();
+                                  },
+                                  icon: Icon(
+                                    Icons.attach_file,
+                                    size: 25.sp,
+                                    color: buttoncolor,
+                                  )),
+                              Container(
+                                padding: EdgeInsets.symmetric(
+                                    horizontal: 3.w, vertical: 0.5.h),
+                                alignment: Alignment.center,
+                                decoration: BoxDecoration(
+                                    color: Colors.white,
+                                    borderRadius: BorderRadius.circular(25)),
+                                width: isPhone ? 70.w : 65.w,
+                                child: TextField(
+                                  controller: _msg,
+                                  style: TextStyle(
+                                      color: Colors.black,
+                                      fontSize: 12.3.sp,
+                                      fontFamily: 'get'),
+                                  decoration: InputDecoration(
+                                    contentPadding: EdgeInsets.zero,
+                                    focusedBorder: OutlineInputBorder(
+                                      borderSide:
+                                          BorderSide(color: Colors.white),
+                                      borderRadius: BorderRadius.circular(90),
+                                    ),
+                                    disabledBorder: OutlineInputBorder(
+                                      borderSide:
+                                          BorderSide(color: Colors.white),
+                                      borderRadius: BorderRadius.circular(90),
+                                    ),
+                                    enabledBorder: OutlineInputBorder(
+                                      borderSide:
+                                          BorderSide(color: Colors.white),
+                                      borderRadius: BorderRadius.circular(90),
+                                    ),
+                                    border: InputBorder.none,
+                                    hintText: 'Send a message',
+                                    hintStyle: TextStyle(
+                                        color: Colors.black, fontFamily: 'get'),
+                                  ),
                                 ),
-                                disabledBorder: OutlineInputBorder(
-                                  borderSide: BorderSide(color: Colors.white),
-                                  borderRadius: BorderRadius.circular(90),
-                                ),
-                                enabledBorder: OutlineInputBorder(
-                                  borderSide: BorderSide(color: Colors.white),
-                                  borderRadius: BorderRadius.circular(90),
-                                ),
-                                border: InputBorder.none,
-                                hintText: 'Send a message',
-                                hintStyle: TextStyle(
-                                    color: Colors.black, fontFamily: 'get'),
                               ),
-                            ),
-                          ),
-                          SizedBox(
-                            width: 4.w,
-                          ),
-                          Padding(
-                            padding: const EdgeInsets.only(top: 10.0),
-                            child: InkWell(
-                                onTap: () {
-                                  setState(() {
-                                    type = 1;
-                                    FocusScope.of(context).unfocus();
-                                    sendmessageap();
-                                  });
-                                },
-                                child: Container(
-                                    alignment: Alignment.center,
-                                    padding: EdgeInsets.all(2.5.w),
-                                    decoration: BoxDecoration(
-                                        color: buttoncolor,
-                                        borderRadius: BorderRadius.circular(90)),
-                                    child: Center(
-                                        child: Icon(
-                                      Icons.send,
-                                      size: 18.sp,
-                                      color: Colors.white,
-                                    )
-                                    )
-                                )
-                            ),
-                          )
-                        ]),
+                              SizedBox(
+                                width: 1.5.w,
+                              ),
+                              InkWell(
+                                  onTap: () {
+                                    setState(() {
+                                      type = 1;
+                                      FocusScope.of(context).unfocus();
+                                      sendmessageap();
+                                    });
+                                  },
+                                  child: Container(
+                                      alignment: Alignment.center,
+                                      padding: EdgeInsets.all(2.5.w),
+                                      decoration: BoxDecoration(
+                                          color: buttoncolor,
+                                          borderRadius:
+                                              BorderRadius.circular(90)),
+                                      child: Center(
+                                          child: Icon(
+                                        Icons.send,
+                                        size: 18.sp,
+                                        color: Colors.white,
+                                      ))))
+                            ]),
                       ),
                     ],
                   ),

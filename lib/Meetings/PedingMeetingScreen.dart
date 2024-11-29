@@ -302,14 +302,11 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                                           end: Alignment
                                                               .bottomCenter,
                                                           colors: [
-                                                            Colors.blue,
-                                                            Colors
-                                                                .blue.shade500,
-                                                            Colors
-                                                                .blue.shade300,
-                                                            Colors
-                                                                .blue.shade200,
-                                                            Colors.white12
+                                                            buttoncolor,
+                                                            buttoncolor,
+                                                            buttoncolor,
+                                                            buttoncolor,
+                                                            buttoncolor
                                                           ],
                                                         ),
                                                         shape: BoxShape.circle),
@@ -331,10 +328,10 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                                         end: Alignment
                                                             .bottomCenter,
                                                         colors: [
-                                                          Colors.blue,
+                                                          buttoncolor,
                                                           Colors
-                                                              .lightBlueAccent,
-                                                          Colors.white
+                                                              .white,
+                                                          Colors.white12
                                                         ],
                                                       ),
                                                     ),
@@ -511,7 +508,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                   style: TextStyle(
                                       fontSize: 17.sp,
                                       fontFamily: 'sofi',
-                                      color: Colors.blue,
+                                      color: buttoncolor,
                                       fontWeight: FontWeight.bold,
                                       height: 0.17.h,
                                       letterSpacing: 1),
@@ -542,7 +539,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                     fontFamily: 'Meta1'),
                                 decoration: InputDecoration(
                                   prefixIcon:
-                                      Icon(Icons.note_add, color: Colors.blue),
+                                      Icon(Icons.note_add, color:buttoncolor,),
                                   border: InputBorder.none,
                                   fillColor: Colors.white,
                                   filled: true,
@@ -597,7 +594,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                     decoration: InputDecoration(
                                       prefixIcon: Icon(
                                         Icons.description,
-                                        color: Colors.blue,
+                                        color: buttoncolor,
                                       ),
                                       border: InputBorder.none,
                                       fillColor: Colors.white,
@@ -678,7 +675,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                     fontFamily: 'Meta1'),
                                 decoration: InputDecoration(
                                   prefixIcon: Icon(Icons.calendar_month,
-                                      color: Colors.blue),
+                                      color: buttoncolor,),
                                   border: InputBorder.none,
                                   fillColor: Colors.white,
                                   filled: true,
@@ -733,7 +730,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                     fontFamily: 'Meta1'),
                                 decoration: InputDecoration(
                                   prefixIcon: Icon(Icons.access_time_rounded,
-                                      color: Colors.blue),
+                                      color:buttoncolor,),
                                   border: InputBorder.none,
                                   fillColor: Colors.white,
                                   filled: true,
@@ -772,7 +769,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                       alignment: Alignment.center,
                                       padding: EdgeInsets.all(2.5.w),
                                       decoration: BoxDecoration(
-                                          color: Colors.blue,
+                                          color: buttoncolor,
                                           borderRadius:
                                               BorderRadius.circular(25)),
                                       child: Row(
@@ -906,7 +903,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                   style: TextStyle(
                                       fontSize: 18.sp,
                                       fontFamily: 'sofi',
-                                      color: Colors.blue,
+                                      color: buttoncolor,
                                       fontWeight: FontWeight.bold,
                                       height: 0.17.h,
                                       letterSpacing: 1),
@@ -917,7 +914,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                 children: [
                                   Icon(
                                     Icons.edit,
-                                    color: Colors.blue, size: 15.sp,
+                                    color: buttoncolor, size: 15.sp,
                                   ),
                                   SizedBox(width: 2.w),
                                   Text(
@@ -959,7 +956,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                     children: [
                                       Icon(
                                         Icons.description,
-                                        color: Colors.blue, size: 15.sp,
+                                        color: buttoncolor, size: 15.sp,
                                       ),
                                       SizedBox(width: 2.w),
                                       Text(
@@ -998,7 +995,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                 children: [
                                   Icon(
                                     Icons.calendar_month,
-                                    color: Colors.blue, size: 15.sp,
+                                    color: buttoncolor, size: 15.sp,
                                   ),
                                   SizedBox(width: 2.w),
                                   Text(
@@ -1034,7 +1031,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                 children: [
                                   Icon(
                                     Icons.info,
-                                    color: Colors.blue,
+                                    color:buttoncolor,
                                     size: 15.sp,
                                   ),
                                   SizedBox(width: 2.w),
@@ -1088,7 +1085,6 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
   viewmeetingapi(String value) {
     final Map<String, String> data = {};
     data['meeting_id'] = value.toString();
-
     print(data);
     checkInternet().then((internet) async {
       if (internet) {

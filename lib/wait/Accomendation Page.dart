@@ -5,6 +5,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:sizer/sizer.dart';
 import 'package:wedding_planner/main.dart';
+import 'package:wedding_planner/widgets/const.dart';
 import 'package:wedding_planner/widgets/headerwidget.dart';
 
 import '../widgets/drawer.dart';
@@ -118,7 +119,7 @@ class _Accomendation_PageState extends State<Accomendation_Page> {
                         Container(
                             padding: EdgeInsets.all(2.8.w),
                             decoration: BoxDecoration(
-                                color: Colors.blue,
+                                color: buttoncolor,
                                 borderRadius: BorderRadius.circular(11)),
                             child: Icon(
                               CupertinoIcons.sort_up_circle,
@@ -240,7 +241,7 @@ class _Accomendation_PageState extends State<Accomendation_Page> {
                                                               CupertinoIcons
                                                                   .location_solid,
                                                               color:
-                                                                  Colors.blue,
+                                                                  buttoncolor,
                                                               size: 14.sp),
                                                           SizedBox(
                                                               width: 0.5.w),
@@ -290,7 +291,7 @@ class _Accomendation_PageState extends State<Accomendation_Page> {
                                       child: Container(
                                         padding: EdgeInsets.all(2.w),
                                         decoration: BoxDecoration(
-                                            color: Colors.blue,
+                                            color: buttoncolor,
                                             borderRadius:
                                                 BorderRadius.circular(25)),
                                         child: Row(
@@ -436,7 +437,7 @@ class _Accomendation_PageState extends State<Accomendation_Page> {
                                                               CupertinoIcons
                                                                   .location_solid,
                                                               color:
-                                                                  Colors.blue,
+                                                                  buttoncolor,
                                                               size: 10.sp),
                                                           SizedBox(
                                                               width: 0.5.w),
@@ -477,7 +478,7 @@ class _Accomendation_PageState extends State<Accomendation_Page> {
                                     child: Container(
                                       padding: EdgeInsets.all(2.w),
                                       decoration: BoxDecoration(
-                                          color: Colors.blue,
+                                          color: buttoncolor,
                                           borderRadius:
                                               BorderRadius.circular(25)),
                                       child: Row(
