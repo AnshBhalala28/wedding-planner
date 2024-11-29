@@ -172,7 +172,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                               child: Card(
                                   color: sel1 == index
                                       ? buttoncolor
-                                      : Colors.white,
+                                      : textfieldcolor,
                                   shape: RoundedRectangleBorder(
                                       borderRadius: BorderRadius.circular(10)),
                                   elevation: 5,

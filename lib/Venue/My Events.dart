@@ -121,7 +121,7 @@ class _My_EventState extends State<My_Event> {
                                                     borderRadius:
                                                         BorderRadius.circular(
                                                             15),
-                                                    color: Colors.white,
+                                                    color: textfieldcolor,
                                                   ),
                                                   child: Row(
                                                     mainAxisAlignment:
@@ -142,7 +142,7 @@ class _My_EventState extends State<My_Event> {
                                                         ),
                                                         child: Icon(
                                                           CupertinoIcons.person,
-                                                          color: Colors.white,
+                                                          color: textfieldcolor,
                                                           size: 18.sp,
                                                         ),
                                                       ),
@@ -320,7 +320,7 @@ class _My_EventState extends State<My_Event> {
                                                                           Icons
                                                                               .access_alarm,
                                                                           color:
-                                                                              Colors.white,
+                                                                              textfieldcolor,
                                                                           size:
                                                                               18.sp,
                                                                         ),
@@ -371,7 +371,7 @@ class _My_EventState extends State<My_Event> {
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(15),
-                                                        color: Colors.white,
+                                                        color: textfieldcolor,
                                                       ),
                                                       child: Row(
                                                         // mainAxisAlignment: MainAxisAlignment.start,
@@ -391,7 +391,7 @@ class _My_EventState extends State<My_Event> {
                                                               Icons
                                                                   .calendar_month,
                                                               color:
-                                                                  Colors.white,
+                                                                  textfieldcolor,
                                                               size: 18.sp,
                                                             ),
                                                           ),
@@ -469,7 +469,7 @@ class _My_EventState extends State<My_Event> {
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(15),
-                                                        color: Colors.white,
+                                                        color: textfieldcolor,
                                                       ),
                                                       child: Row(
                                                         mainAxisAlignment:
@@ -493,7 +493,7 @@ class _My_EventState extends State<My_Event> {
                                                               CupertinoIcons
                                                                   .info,
                                                               color:
-                                                                  Colors.white,
+                                                                  textfieldcolor,
                                                               size: 18.sp,
                                                             ),
                                                           ),
@@ -574,7 +574,7 @@ class _My_EventState extends State<My_Event> {
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(15),
-                                                        color: Colors.white,
+                                                        color: textfieldcolor,
                                                       ),
                                                       child: Row(
                                                         mainAxisAlignment:
@@ -598,7 +598,7 @@ class _My_EventState extends State<My_Event> {
                                                               CupertinoIcons
                                                                   .ellipsis_vertical_circle,
                                                               color:
-                                                                  Colors.white,
+                                                                  textfieldcolor,
                                                               size: 18.sp,
                                                             ),
                                                           ),
@@ -679,7 +679,7 @@ class _My_EventState extends State<My_Event> {
                                                         borderRadius:
                                                         BorderRadius
                                                             .circular(15),
-                                                        color: Colors.white,
+                                                        color: textfieldcolor,
                                                       ),
                                                       child: Row(
                                                         mainAxisAlignment:
@@ -703,7 +703,7 @@ class _My_EventState extends State<My_Event> {
                                                               CupertinoIcons
                                                                   .book_fill,
                                                               color:
-                                                              Colors.white,
+                                                              textfieldcolor,
                                                               size: 18.sp,
                                                             ),
                                                           ),
@@ -784,7 +784,7 @@ class _My_EventState extends State<My_Event> {
                                                         borderRadius:
                                                         BorderRadius
                                                             .circular(15),
-                                                        color: Colors.white,
+                                                        color: textfieldcolor,
                                                       ),
                                                       child: Row(
                                                         mainAxisAlignment:
@@ -808,7 +808,7 @@ class _My_EventState extends State<My_Event> {
                                                               CupertinoIcons
                                                                   .chat_bubble,
                                                               color:
-                                                              Colors.white,
+                                                              textfieldcolor,
                                                               size: 18.sp,
                                                             ),
                                                           ),
@@ -921,8 +921,7 @@ class _My_EventState extends State<My_Event> {
                                                                     borderRadius:
                                                                         BorderRadius.circular(
                                                                             15),
-                                                                    color: Colors
-                                                                        .white,
+                                                                    color: textfieldcolor,
                                                                   ),
                                                                   child: Row(
                                                                     // mainAxisAlignment: MainAxisAlignment.start,
@@ -940,7 +939,7 @@ class _My_EventState extends State<My_Event> {
                                                                           Icons
                                                                               .access_alarm,
                                                                           color:
-                                                                              Colors.white,
+                                                                              textfieldcolor,
                                                                           size:
                                                                               18.sp,
                                                                         ),
@@ -1002,7 +1001,7 @@ class _My_EventState extends State<My_Event> {
                                               decoration: BoxDecoration(
                                                 borderRadius:
                                                     BorderRadius.circular(15),
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                               ),
                                               child: Row(
                                                 mainAxisAlignment:
@@ -1020,7 +1019,7 @@ class _My_EventState extends State<My_Event> {
                                                         color:buttoncolor),
                                                     child: Icon(
                                                       CupertinoIcons.mail,
-                                                      color: Colors.white,
+                                                      color: textfieldcolor,
                                                       size: 18.sp,
                                                     ),
                                                   ),
@@ -1095,7 +1094,7 @@ class _My_EventState extends State<My_Event> {
                                               decoration: BoxDecoration(
                                                 borderRadius:
                                                     BorderRadius.circular(15),
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                               ),
                                               child: Row(
                                                 // mainAxisAlignment: MainAxisAlignment.start,
@@ -1111,7 +1110,7 @@ class _My_EventState extends State<My_Event> {
                                                         color: buttoncolor),
                                                     child: Icon(
                                                       CupertinoIcons.phone,
-                                                      color: Colors.white,
+                                                      color: textfieldcolor,
                                                       size: 18.sp,
                                                     ),
                                                   ),
@@ -1181,7 +1180,7 @@ class _My_EventState extends State<My_Event> {
                                               decoration: BoxDecoration(
                                                 borderRadius:
                                                     BorderRadius.circular(15),
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                               ),
                                               child: Row(
                                                 // mainAxisAlignment: MainAxisAlignment.start,
@@ -1198,7 +1197,7 @@ class _My_EventState extends State<My_Event> {
                                                     child: Icon(
                                                       CupertinoIcons
                                                           .person_2_square_stack,
-                                                      color: Colors.white,
+                                                      color: textfieldcolor,
                                                       size: 18.sp,
                                                     ),
                                                   ),
@@ -1268,7 +1267,7 @@ class _My_EventState extends State<My_Event> {
                                               decoration: BoxDecoration(
                                                 borderRadius:
                                                     BorderRadius.circular(15),
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                               ),
                                               child: Row(
                                                 // mainAxisAlignment: MainAxisAlignment.start,
@@ -1285,7 +1284,7 @@ class _My_EventState extends State<My_Event> {
                                                     child: Icon(
                                                       Icons
                                                           .bedroom_baby_outlined,
-                                                      color: Colors.white,
+                                                      color: textfieldcolor,
                                                       size: 18.sp,
                                                     ),
                                                   ),
@@ -1355,7 +1354,7 @@ class _My_EventState extends State<My_Event> {
                                               decoration: BoxDecoration(
                                                 borderRadius:
                                                     BorderRadius.circular(15),
-                                                color: Colors.white,
+                                                color: textfieldcolor,
                                               ),
                                               child: Row(
                                                 // mainAxisAlignment: MainAxisAlignment.start,
@@ -1371,7 +1370,7 @@ class _My_EventState extends State<My_Event> {
                                                         color: buttoncolor),
                                                     child: Icon(
                                                       Icons.people_alt_outlined,
-                                                      color: Colors.white,
+                                                      color: textfieldcolor,
                                                       size: 18.sp,
                                                     ),
                                                   ),
@@ -1472,7 +1471,7 @@ class _My_EventState extends State<My_Event> {
                                                       borderRadius:
                                                           BorderRadius.circular(
                                                               15),
-                                                      color: Colors.white,
+                                                      color: textfieldcolor,
                                                     ),
                                                     child: Row(
                                                       // mainAxisAlignment: MainAxisAlignment.start,

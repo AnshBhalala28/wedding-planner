@@ -575,15 +575,15 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                 fontFamily: 'sofi',
                                 color: buttoncolor),
                           ),
-                          Text(
-                            "View All",
-                            style: TextStyle(
-                                fontSize: 12.sp,
-                                fontWeight: FontWeight.bold,
-                                letterSpacing: 1,
-                                fontFamily: 'sofi',
-                                color: buttoncolor),
-                          ),
+                          // Text(
+                          //   "View All",
+                          //   style: TextStyle(
+                          //       fontSize: 12.sp,
+                          //       fontWeight: FontWeight.bold,
+                          //       letterSpacing: 1,
+                          //       fontFamily: 'sofi',
+                          //       color: buttoncolor),
+                          // ),
                         ],
                       ),
 
@@ -619,18 +619,26 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                             ),
                           ),
                         )
-                      else  Row(
-                        mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-                        children: [
-                          buildCountdownBox("Days", calculateTime().inDays),
-                          buildCountdownBox(
-                              "Hours", calculateTime().inHours % 24),
-                          buildCountdownBox(
-                              "Minutes", calculateTime().inMinutes % 60),
-                          buildCountdownBox(
-                              "Seconds", calculateTime().inSeconds % 60),
-                        ],
-                      ),
+                      else  Container(
+                          alignment: Alignment.center,
+                          padding: EdgeInsets.symmetric(horizontal: 2.w,vertical: 2.h),
+                           decoration: BoxDecoration(
+                             color: textfieldcolor,
+                             borderRadius: BorderRadius.circular(10)
+                           ),
+                          child: Row(
+                            mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                            children: [
+                              buildCountdownBox("Days", calculateTime().inDays),
+                              buildCountdownBox(
+                                  "Hours", calculateTime().inHours % 24),
+                              buildCountdownBox(
+                                  "Minutes", calculateTime().inMinutes % 60),
+                              buildCountdownBox(
+                                  "Seconds", calculateTime().inSeconds % 60),
+                            ],
+                          ),
+                        ),
                       SizedBox(
                         height: 2.h,
                       ),

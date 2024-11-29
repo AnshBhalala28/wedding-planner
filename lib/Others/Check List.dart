@@ -194,6 +194,7 @@ class _Check_listState extends State<Check_list> {
                                                 },
                                                 child: Container(
                                                   child: Card(
+                                                    color: textfieldcolor,
                                                     elevation: 2,
                                                     shape:
                                                         RoundedRectangleBorder(
@@ -373,6 +374,7 @@ class _Check_listState extends State<Check_list> {
                                                     child: Container(
                                                       child: Card(
                                                         elevation: 2,
+                                                        color: textfieldcolor,
                                                         shape:
                                                             RoundedRectangleBorder(
                                                                 borderRadius:
@@ -526,6 +528,7 @@ class _Check_listState extends State<Check_list> {
                                                         },
                                                         child: Container(
                                                           child: Card(
+                                                            color: textfieldcolor,
                                                             elevation: 2,
                                                             shape: RoundedRectangleBorder(
                                                                 borderRadius:
@@ -646,6 +649,7 @@ class _Check_listState extends State<Check_list> {
                                                         },
                                                         child: Container(
                                                           child: Card(
+                                                            color: textfieldcolor,
                                                             elevation: 2,
                                                             shape: RoundedRectangleBorder(
                                                                 borderRadius:
@@ -778,6 +782,7 @@ class _Check_listState extends State<Check_list> {
                                         itemBuilder: (context, index) {
                                           return Container(
                                             child: Card(
+                                              color: textfieldcolor,
                                               elevation: 2,
                                               shape: RoundedRectangleBorder(
                                                   borderRadius:

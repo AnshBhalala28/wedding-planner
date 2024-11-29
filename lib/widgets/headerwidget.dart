@@ -42,6 +42,7 @@ Widget header({
                 children: [
                   PopupMenuButton<String>(
                     splashRadius: 20.0,
+                    color: textfieldcolor,
                     icon: Icon(
                       Icons.notifications_none_rounded,
                       color: buttoncolor,
@@ -64,6 +65,7 @@ Widget header({
                             .map((item) {
                           return PopupMenuItem<String>(
                             value: item.id,
+
                             child: Column(
                               children: [
                                 Container(
