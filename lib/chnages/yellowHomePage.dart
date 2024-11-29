@@ -665,7 +665,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                       SizedBox(
                         height: 1.h,
                       ),
-                      checklistmodal?.todayAlerts?.isEmpty ?? true
+                      checklistmodal?.todayAlerts?.length == 0|| checklistmodal?.todayAlerts?.length ==null
                           ? Container(
                         alignment: Alignment.center,
                         height: 20.h,
@@ -854,7 +854,9 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                           ),
                         ],
                       ),
-                      meetingmodal?.meetingsByDate?.isEmpty ?? false
+                      meetingmodal
+                          ?.meetingsByDate?.length ==null|| meetingmodal
+                          ?.meetingsByDate?.length ==0
                           ? Container(
                               alignment: Alignment.center,
                               height: 20.h,

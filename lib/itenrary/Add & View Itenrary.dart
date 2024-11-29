@@ -4,6 +4,7 @@ import 'package:cached_network_image/cached_network_image.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 import 'package:get/get.dart';
@@ -29,6 +30,7 @@ class AddViewItenrary extends StatefulWidget {
 
 final GlobalKey<ScaffoldState> scaffoldKey16 = GlobalKey<ScaffoldState>();
 bool isLoading = true;
+bool mailSending = false;
 File? _pickedFile;
 
 class _AddViewItenraryState extends State<AddViewItenrary> {
@@ -87,27 +89,26 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                 SizedBox(width: 3.w),
               ],
             ),
-            itienrarymodal?.status == "0" && itienrarymodal?.data == null
+            mailSending?Container(height: 75.h,child: Center(child: CupertinoActivityIndicator(),),): itienrarymodal?.status == "0" && itienrarymodal?.data == null
                 ? Container(
               height: 83.h,
-              child: InkWell(
-                onTap: () {
-                  addcheklistdialog();
-                },
-                child: Column(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    crossAxisAlignment: CrossAxisAlignment.center,
-                    children: [
-                      Image.asset('assets/Upload.png',
-                          height: 27.h, color: buttoncolor),
-                      SizedBox(height: 3.h),
-                      Row(
-                        mainAxisAlignment: MainAxisAlignment.center,
-                        crossAxisAlignment:
-                        CrossAxisAlignment.center,
-                        children: [
-                          SizedBox(width: 2.7.w),
-                          Text(
+              child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.center,
+                  children: [
+                    Image.asset('assets/Upload.png',
+                        height: 27.h, color: buttoncolor),
+                    SizedBox(height: 3.h),
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      crossAxisAlignment:
+                      CrossAxisAlignment.center,
+                      children: [
+                        SizedBox(width: 2.7.w),
+                        InkWell(onTap: () {
+                          addcheklistdialog();
+                        },
+                          child: Text(
                             'Upload Your File / Image',
                             style: TextStyle(
                                 color: buttoncolor,
@@ -115,10 +116,58 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                                 fontFamily: 'sofi',
                                 fontWeight: FontWeight.bold),
                           ),
-                        ],
-                      ),
-                    ]),
-              ),
+                        ),
+                      ],
+                    ),SizedBox(height: 1.h),
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      crossAxisAlignment:
+                      CrossAxisAlignment.center,
+                      children: [
+                        SizedBox(width: 2.7.w),
+                        Text(
+                          'or',
+                          style: TextStyle(
+                              color: buttoncolor,
+                              fontSize: 15.5.sp,
+                              fontFamily: 'sofi',
+                              fontWeight: FontWeight.bold),
+                        ),
+                      ],
+                    ),SizedBox(height: 1.h),
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      crossAxisAlignment: CrossAxisAlignment.center,
+                      children: [
+                        SizedBox(width: 2.7.w),
+                        InkWell(
+                          onTap: () {
+                            addcheklistmaildialog();
+                          },
+                          child: Container(
+                            alignment: Alignment.center,
+                            width: 55.w,
+                            height: 4.5.h,
+                            decoration: BoxDecoration(
+                              color: buttoncolor,
+                              borderRadius: BorderRadius.circular(25.sp),
+                            ),
+                            child: Text(
+                              'Share File via email',
+                              style: TextStyle(
+                                color: Colors.white,
+                                fontSize: 14.sp,
+                                fontFamily: 'sofi',
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+
+                    SizedBox(height: 5.w),
+                  ]),
             )
                 : Container(
               height: 78.h,
@@ -211,29 +260,7 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                           ),
                         ],
                       ),
-                      SizedBox(height: 4.h),
-                      if (itienrarymodal?.data?.filePath != null)
-                        GestureDetector(
-                          onTap: (){
-                            sendmailap();
-                          },
-                          child: Container(
-                            width: 50.w,
-                            height: 4.5.h,
-                            decoration: BoxDecoration(
-                              color: buttoncolor,
-                              borderRadius: BorderRadius.circular(25.sp),
-                            ),
-                            child: Center(
-                                child: Text(
-                                  "Send File to Email",
-                                  style: TextStyle(
-                                      fontSize: 14.sp,
-                                      color: Colors.white,
-                                      fontFamily: 'sofi'),
-                                )),
-                          ),
-                        ),
+
 
                     ]),
               ),
@@ -260,7 +287,6 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
             children: [
               Container(
                   width: 80.w,
-                  // height: 70.h,
                   child: Padding(
                       padding:
                           EdgeInsets.symmetric(vertical: 3.h, horizontal: 3.w),
@@ -298,8 +324,118 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                                             .files.single.path
                                             .toString());
                                         IteinraryUploadApi();
+
                                         Get.back();
                                       });
+
+                                    } else {}
+                                  },
+                                  child: Container(
+                                    alignment: Alignment.center,
+                                    padding: EdgeInsets.all(2.5.w),
+                                    decoration: BoxDecoration(
+                                        color: buttoncolor,
+                                        borderRadius:
+                                            BorderRadius.circular(25)),
+                                    child: Row(
+                                      mainAxisAlignment:
+                                          MainAxisAlignment.center,
+                                      children: [
+                                        Icon(
+                                          CupertinoIcons.add,
+                                          size: 17.sp,
+                                          color: Colors.white,
+                                        ),
+                                        SizedBox(
+                                          width: 2.w,
+                                        ),
+                                        Text(
+                                          'Add Your File / Image',
+                                          style: TextStyle(
+                                              fontSize: 13.sp,
+                                              fontFamily: 'sofi',
+                                              color: Colors.white,
+                                              fontWeight: FontWeight.bold,
+                                              letterSpacing: 1),
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                ),
+                              ],
+                            ),
+                            SizedBox(height: 1.h),
+                          ],
+                        ),
+                      ))),
+              Positioned(
+                  right:isPhone?0:2.w,
+                  child: IconButton(
+                      onPressed: () {
+                        Get.back();
+                      },
+                      icon: Icon(CupertinoIcons.clear_circled_solid,size: 15.sp,)))
+            ],
+          ),
+        );
+      },
+    );
+  }
+  addcheklistmaildialog() {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
+    showDialog(
+      context: context,
+      builder: (BuildContext context) {
+        return Dialog(
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(16),
+          ),
+          backgroundColor: bgcolor,
+          child: Stack(
+            children: [
+              Container(
+                  width: 80.w,
+                  child: Padding(
+                      padding:
+                          EdgeInsets.symmetric(vertical: 3.h, horizontal: 3.w),
+                      child: SingleChildScrollView(
+                        child: Column(
+                          mainAxisAlignment: MainAxisAlignment.start,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          // mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Center(
+                              child: Text(
+                                'Add Itinerary File / Image and Share via Email',
+                                textAlign: TextAlign.center,
+                                style: TextStyle(
+                                    fontSize: 15.sp,
+                                    fontFamily: 'sofi',
+                                    color: buttoncolor,
+                                    fontWeight: FontWeight.bold,
+                                    height: 0.17.h,
+                                    letterSpacing: 1),
+                              ),
+                            ),
+                            SizedBox(height: 3.h),
+                            Row(
+                              crossAxisAlignment: CrossAxisAlignment.center,
+                              mainAxisAlignment: MainAxisAlignment.center,
+                              children: [
+                                InkWell(
+                                  onTap: () async {
+                                    FilePickerResult? result =
+                                        await FilePicker.platform.pickFiles();
+                                    if (result != null) {
+                                      setState(() {
+                                        _pickedFile = File(result
+                                            .files.single.path
+                                            .toString());
+                                        IteinraryMailUploadApi();
+
+                                        Get.back();
+                                      });
+
                                     } else {}
                                   },
                                   child: Container(
@@ -412,6 +548,38 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
       }
     });
   }
+  IteinraryMailUploadApi() {
+    EasyLoading.show(
+        status: 'Uploading Please Wait ..',
+        indicator: CircularProgressIndicator(
+          color: Colors.white,
+        ));
+    print('here');
+    final Map<String, String> data = {};
+    data['itinerary_file'] = _pickedFile!.path;
+    print(data);
+    checkInternet().then((internet) async {
+      if (internet) {
+        taskprovider().itenraryuploadapi(data).then((response) async {
+          iteneryupload =
+              ItienraryuploadModal.fromJson(json.decode(response.body));
+          if (response.statusCode == 200 && iteneryupload?.status == "1") {
+            EasyLoading.showSuccess("Uploaded");
+
+            IteinraryApi();
+            sendmailap();
+          } else {
+            EasyLoading.showError("Can't Uploaded");
+            IteinraryApi();
+          }
+        });
+      } else {
+        EasyLoading.showError("Can't Uploaded");
+        IteinraryApi();
+        buildErrorDialog(context, 'Error', "Internet Required");
+      }
+    });
+  }
 
   deleteitineraryApi() {
     EasyLoading.show(
@@ -442,6 +610,9 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
   }
 
   sendmailap() {
+    setState(() {
+      mailSending = true;
+    });
     EasyLoading.show(
         status: 'Sending Please Wait ..',
         indicator: CircularProgressIndicator(
@@ -475,14 +646,23 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                 backgroundColor: buttoncolor,
                 textColor: Colors.white,
                 fontSize: 11.sp);
+            setState(() {
+              mailSending = false;
+            });
             IteinraryApi();
           } else {
-            EasyLoading.showError("Can't Send");
+            // EasyLoading.showError("Can't Send");
+            setState(() {
+              mailSending = false;
+            });
             IteinraryApi();
           }
         });
       } else {
         EasyLoading.showError("Can't Send");
+        setState(() {
+          mailSending = false;
+        });
         IteinraryApi();
         buildErrorDialog(context, 'Error', "Internet Required");
       }

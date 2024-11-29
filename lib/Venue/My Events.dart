@@ -841,9 +841,10 @@ class _My_EventState extends State<My_Event> {
                                                               SizedBox(
                                                                 width: 52.w,
                                                                 child: Text(
-                                                                  myevent?.eventDetails?.eventComments == '' || myevent?.eventDetails?.eventComments == null
+                                                                  myevent?.eventDetails?.event_comments == '' || myevent?.eventDetails?.event_comments == null
                                                                       ? 'N/A'
-                                                                      : parseHtmlString(myevent?.eventDetails?.eventComments ?? ""),
+                                                                      : parseHtmlString(myevent?.eventDetails?.event_comments ?? ""),
+
                                                                   style: TextStyle(
                                                                     fontSize: 15.sp,
                                                                     color: Colors.black.withOpacity(0.8),
