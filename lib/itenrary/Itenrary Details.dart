@@ -40,18 +40,17 @@ class _ItenraryDetailsState extends State<ItenraryDetails> {
                       Get.back();
                     },
                     icon: Icon(Icons.arrow_back_ios_new_rounded,
-                        color: Colors.blue, size: 15.sp)),
+                        color: buttoncolor, size: 15.sp)),
                 Text(
                   'Itinerary View',
                   style: TextStyle(
                     fontSize: 15.sp,
                     fontFamily: 'sofi',
                     letterSpacing: 1,
-                    color: Colors.blue,
+                    color: buttoncolor,
                     fontWeight: FontWeight.bold,
                   ),
                 ),
-
                 Row(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
