@@ -67,9 +67,9 @@ class _MyProfileState extends State<MyProfile> {
                 decoration: BoxDecoration(
                     image:  DecorationImage(
                   image: isPhone?AssetImage(
-                    'assets/profile (1).png',
+                    'assets/profile.png',
                   ):AssetImage(
-                    'assets/profile (1).png',
+                    'assets/profile.png',
                   ),
                   fit: BoxFit.cover,
                 )),
