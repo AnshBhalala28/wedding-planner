@@ -87,7 +87,7 @@ class _MySupsState extends State<MySups> {
                             scaffoldKey25.currentState?.openDrawer();
                           }),
                       // headerwid(text: "All Suppliers"),
-                      SizedBox(height: isPhone?1.h:3.h),
+                      SizedBox(height: isPhone ? 1.h : 3.h),
                       Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         crossAxisAlignment: CrossAxisAlignment.start,
@@ -98,7 +98,7 @@ class _MySupsState extends State<MySups> {
                             },
                             child: Container(
                               alignment: Alignment.center,
-                              height: 5.h,
+                              height: 4.h,
                               width: 52.w,
                               decoration: BoxDecoration(
                                   color: buttoncolor,
@@ -111,13 +111,13 @@ class _MySupsState extends State<MySups> {
                                   Icon(
                                     Icons.add,
                                     color: Colors.white,
-                                    size: 20.sp,
+                                    size: 18.sp,
                                   ),
                                   Text(
                                     'Request Supplier',
                                     style: TextStyle(
                                       color: Colors.white,
-                                      fontSize: 13.sp,
+                                      fontSize: 11.sp,
                                       fontFamily: 'sofi',
                                       fontWeight: FontWeight.bold,
                                       letterSpacing: 2,
@@ -171,16 +171,17 @@ class _MySupsState extends State<MySups> {
                                                               fontSize: 15.sp,
                                                               letterSpacing: 1,
                                                               color:
-                                                              buttoncolor),
+                                                                  buttoncolor),
                                                         ),
                                                         InkWell(
                                                           onTap: () {
                                                             Get.back();
                                                           },
                                                           child: Icon(
-                                                              Icons.close,
-                                                              color:
-                                                              buttoncolor,size: 15.sp,),
+                                                            Icons.close,
+                                                            color: buttoncolor,
+                                                            size: 15.sp,
+                                                          ),
                                                         ),
                                                       ],
                                                     ),
@@ -346,7 +347,7 @@ class _MySupsState extends State<MySups> {
                                     itemBuilder: (context, index) {
                                       return Container(
                                         padding: EdgeInsets.symmetric(
-                                            horizontal: 2.w, vertical: 2.h),
+                                            horizontal: 2.w, vertical: 1.h),
                                         margin: EdgeInsets.symmetric(
                                             vertical: 0.5.h),
                                         decoration: BoxDecoration(
@@ -376,8 +377,8 @@ class _MySupsState extends State<MySups> {
                                                 Container(
                                                   margin: EdgeInsets.symmetric(
                                                       horizontal: 1.w),
-                                                  height: 22.w,
-                                                  width: 22.w,
+                                                  height: 20.w,
+                                                  width: 20.w,
                                                   child: ClipRRect(
                                                     borderRadius:
                                                         BorderRadius.circular(
@@ -403,7 +404,7 @@ class _MySupsState extends State<MySups> {
                                                   ),
                                                 ),
                                                 SizedBox(
-                                                  width: 5.w,
+                                                  width: 4.w,
                                                 ),
                                                 Column(
                                                   mainAxisAlignment:
@@ -428,16 +429,14 @@ class _MySupsState extends State<MySups> {
                                                                   .name ??
                                                               "",
                                                       style: TextStyle(
-                                                          fontSize: 16.sp,
+                                                          fontSize: 13.sp,
                                                           fontWeight:
                                                               FontWeight.bold,
                                                           letterSpacing: 1,
                                                           fontFamily: 'sofi',
                                                           color: Colors.black),
                                                     ),
-                                                    SizedBox(
-                                                      height: 1.h,
-                                                    ),
+
                                                     SizedBox(
                                                       width: 55.w,
                                                       child: Text(
@@ -459,7 +458,7 @@ class _MySupsState extends State<MySups> {
                                                                 '',
                                                         maxLines: 2,
                                                         style: TextStyle(
-                                                          fontSize: 14.sp,
+                                                          fontSize: 13.sp,
                                                           fontWeight:
                                                               FontWeight.bold,
                                                           fontFamily: 'sofi',
@@ -500,10 +499,11 @@ class _MySupsState extends State<MySups> {
                                                         child: Container(
                                                           alignment:
                                                               Alignment.center,
-                                                          height: 4.5.h,
+                                                          height: 4.h,
                                                           width: 38.w,
                                                           decoration: BoxDecoration(
-                                                              color:buttoncolor,
+                                                              color:
+                                                                  buttoncolor,
                                                               borderRadius:
                                                                   BorderRadius
                                                                       .circular(
@@ -513,7 +513,7 @@ class _MySupsState extends State<MySups> {
                                                             style: TextStyle(
                                                               color:
                                                                   Colors.white,
-                                                              fontSize: 13.sp,
+                                                              fontSize: 12.sp,
                                                               fontFamily:
                                                                   'sofi',
                                                               fontWeight:
@@ -635,8 +635,8 @@ class _MySupsState extends State<MySups> {
                                                 Container(
                                                   margin: EdgeInsets.symmetric(
                                                       horizontal: 1.w),
-                                                  height: 22.w,
-                                                  width: 22.w,
+                                                  height: 20.w,
+                                                  width: 20.w,
                                                   child: ClipRRect(
                                                     borderRadius:
                                                         BorderRadius.circular(
@@ -725,7 +725,7 @@ class _MySupsState extends State<MySups> {
                                                                 "",
                                                         maxLines: 2,
                                                         style: TextStyle(
-                                                          fontSize: 14.sp,
+                                                          fontSize: 13.sp,
                                                           fontWeight:
                                                               FontWeight.bold,
                                                           fontFamily: 'sofi',
@@ -756,6 +756,7 @@ class _MySupsState extends State<MySups> {
                                                             service: mysupps
                                                                 ?.suppliersDetails?[
                                                                     index]
+
                                                                 .services
                                                                 ?.category
                                                                 ?.categoryName,
@@ -764,11 +765,11 @@ class _MySupsState extends State<MySups> {
                                                         child: Container(
                                                           alignment:
                                                               Alignment.center,
-                                                          height: 4.5.h,
+                                                          height: 4.h,
                                                           width: 38.w,
                                                           decoration: BoxDecoration(
                                                               color:
-                                                              buttoncolor,
+                                                                  buttoncolor,
                                                               borderRadius:
                                                                   BorderRadius
                                                                       .circular(
@@ -778,7 +779,7 @@ class _MySupsState extends State<MySups> {
                                                             style: TextStyle(
                                                               color:
                                                                   Colors.white,
-                                                              fontSize: 13.sp,
+                                                              fontSize: 12.sp,
                                                               fontFamily:
                                                                   'sofi',
                                                               fontWeight:
@@ -817,7 +818,7 @@ class _MySupsState extends State<MySups> {
                                         },
                                         child: Container(
                                           alignment: Alignment.center,
-                                          height: 5.h,
+                                          height: 4.h,
                                           width: 38.w,
                                           decoration: BoxDecoration(
                                               color: buttoncolor,
@@ -827,7 +828,7 @@ class _MySupsState extends State<MySups> {
                                             more ? 'View More' : 'View Less',
                                             style: TextStyle(
                                               color: Colors.white,
-                                              fontSize: 13.sp,
+                                              fontSize: 12.sp,
                                               fontFamily: 'sofi',
                                               fontWeight: FontWeight.bold,
                                               letterSpacing: 2,
@@ -920,6 +921,4 @@ class _MySupsState extends State<MySups> {
       }
     });
   }
-
-
 }

@@ -1,10 +1,10 @@
 import 'dart:convert';
 import 'dart:io';
+
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
 import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 import 'package:get/get.dart';
@@ -14,6 +14,7 @@ import 'package:wedding_planner/Modal/deleteItineraryModal.dart';
 import 'package:wedding_planner/Modal/itienraryModal.dart';
 import 'package:wedding_planner/widgets/drawer.dart';
 import 'package:wedding_planner/widgets/load.dart';
+
 import '../Modal/VenuedetailModal.dart';
 import '../Modal/itenraryUploadModal.dart';
 import '../Provider/taskprovider.dart';
@@ -24,6 +25,7 @@ import 'Itenrary Details.dart';
 
 class AddViewItenrary extends StatefulWidget {
   const AddViewItenrary({super.key});
+
   @override
   State<AddViewItenrary> createState() => _AddViewItenraryState();
 }
@@ -54,221 +56,235 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
         body: isLoading
             ? Container()
             : Column(
-          children: [
-            SizedBox(
-              height: 5.h,
-            ),
-            header(
-                text: "Itinerary",
-                callback1: () {
-                  scaffoldKey16.currentState?.openDrawer();
-                }),
-            SizedBox(height: 1.h),
-            itienrarymodal?.status == "0" && itienrarymodal?.data == null
-                ? Container()
-                : Row(
-              mainAxisAlignment: MainAxisAlignment.end,
-              children: [
-                SizedBox(
-                  height: isPhone ? 0.h : 7.h,
-                ),
-                InkWell(
-                    onTap: () {
-                      buildErrorDialog2(context, '',
-                          'Are You Sure You Want to Remove Your Itinerary This Can\'t be Undone ?',
-                              () {
-                            Get.back();
-                            deleteitineraryApi();
-                          }, buttonname: 'Remove');
-                    },
-                    child: Icon(
-                      CupertinoIcons.trash,
-                      color: Colors.red,
-                      size: 15.sp,
-                    )),
-                SizedBox(width: 3.w),
-              ],
-            ),
-            mailSending?Container(height: 75.h,child: Center(child: CupertinoActivityIndicator(),),): itienrarymodal?.status == "0" && itienrarymodal?.data == null
-                ? Container(
-              height: 83.h,
-              child: Column(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  crossAxisAlignment: CrossAxisAlignment.center,
-                  children: [
-                    Image.asset('assets/Upload.png',
-                        height: 27.h, color: buttoncolor),
-                    SizedBox(height: 3.h),
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.center,
-                      crossAxisAlignment:
-                      CrossAxisAlignment.center,
-                      children: [
-                        SizedBox(width: 2.7.w),
-                        InkWell(onTap: () {
-                          addcheklistdialog();
-                        },
-                          child: Text(
-                            'Upload Your File / Image',
-                            style: TextStyle(
-                                color: buttoncolor,
-                                fontSize: 15.5.sp,
-                                fontFamily: 'sofi',
-                                fontWeight: FontWeight.bold),
-                          ),
-                        ),
-                      ],
-                    ),SizedBox(height: 1.h),
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.center,
-                      crossAxisAlignment:
-                      CrossAxisAlignment.center,
-                      children: [
-                        SizedBox(width: 2.7.w),
-                        Text(
-                          'or',
-                          style: TextStyle(
-                              color: buttoncolor,
-                              fontSize: 15.5.sp,
-                              fontFamily: 'sofi',
-                              fontWeight: FontWeight.bold),
-                        ),
-                      ],
-                    ),SizedBox(height: 1.h),
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.center,
-                      crossAxisAlignment: CrossAxisAlignment.center,
-                      children: [
-                        SizedBox(width: 2.7.w),
-                        InkWell(
-                          onTap: () {
-                            addcheklistmaildialog();
-                          },
-                          child: Container(
-                            alignment: Alignment.center,
-                            width: 55.w,
-                            height: 4.5.h,
-                            decoration: BoxDecoration(
-                              color: buttoncolor,
-                              borderRadius: BorderRadius.circular(25.sp),
+                children: [
+                  SizedBox(
+                    height: 5.h,
+                  ),
+                  header(
+                      text: "Itinerary",
+                      callback1: () {
+                        scaffoldKey16.currentState?.openDrawer();
+                      }),
+                  SizedBox(height: 1.h),
+                  itienrarymodal?.status == "0" && itienrarymodal?.data == null
+                      ? Container()
+                      : Row(
+                          mainAxisAlignment: MainAxisAlignment.end,
+                          children: [
+                            SizedBox(
+                              height: isPhone ? 0.h : 7.h,
                             ),
-                            child: Text(
-                              'Share File via email',
-                              style: TextStyle(
-                                color: Colors.white,
-                                fontSize: 14.sp,
-                                fontFamily: 'sofi',
-                                fontWeight: FontWeight.bold,
-                              ),
-                            ),
-                          ),
+                            InkWell(
+                                onTap: () {
+                                  buildErrorDialog2(context, '',
+                                      'Are You Sure You Want to Remove Your Itinerary This Can\'t be Undone ?',
+                                      () {
+                                    Get.back();
+                                    deleteitineraryApi();
+                                  }, buttonname: 'Remove');
+                                },
+                                child: Icon(
+                                  CupertinoIcons.trash,
+                                  color: Colors.red,
+                                  size: 15.sp,
+                                )),
+                            SizedBox(width: 3.w),
+                          ],
                         ),
-                      ],
-                    ),
-
-                    SizedBox(height: 5.w),
-                  ]),
-            )
-                : Container(
-              height: 78.h,
-              child: InkWell(
-                onTap: () {
-                  String filePath =
-                      itienrarymodal?.data?.filePath ?? "";
-                  print(filePath);
-                  if (filePath.endsWith('.pdf')) {
-                    Get.to(ItenraryDetails(link: filePath));
-                  } else if (filePath.isNotEmpty) {
-                    // Assuming it's an image if it's not a PDF
-                    showDialog(
-                      context: context,
-                      builder: (BuildContext context) {
-                        return AlertDialog(
-                          content: Stack(
-                            children: [
-                              CachedNetworkImage(
-                                fit: BoxFit.cover,
-                                imageUrl: filePath ?? '',
-                                progressIndicatorBuilder: (context,
-                                    url, progress) =>
-                                    Center(
-                                        child:
-                                        CircularProgressIndicator()),
-                                errorWidget:
-                                    (context, url, error) =>
-                                    Image.asset(
-                                      'assets/def.jpeg',
-                                    ),
-                              ),
-                              Positioned(
-                                  top: 1.h,
-                                  left: 58.w,
-                                  child: Container(
-                                      height: 10.w,
-                                      width: 10.w,
-                                      alignment: Alignment.center,
-                                      decoration: BoxDecoration(
-                                        borderRadius:
-                                        BorderRadius.circular(100),
-                                        color: buttoncolor,
-                                      ),
-                                      child: InkWell(
+                  mailSending
+                      ? Container(
+                          height: 75.h,
+                          child: Center(
+                            child: CupertinoActivityIndicator(),
+                          ),
+                        )
+                      : itienrarymodal?.status == "0" &&
+                              itienrarymodal?.data == null
+                          ? Container(
+                              height: 83.h,
+                              child: Column(
+                                  mainAxisAlignment: MainAxisAlignment.center,
+                                  crossAxisAlignment: CrossAxisAlignment.center,
+                                  children: [
+                                    Image.asset('assets/Upload.png',
+                                        height: 27.h, color: buttoncolor),
+                                    SizedBox(height: 3.h),
+                                    Row(
+                                      mainAxisAlignment:
+                                          MainAxisAlignment.center,
+                                      crossAxisAlignment:
+                                          CrossAxisAlignment.center,
+                                      children: [
+                                        SizedBox(width: 2.7.w),
+                                        InkWell(
                                           onTap: () {
-                                            Get.back();
+                                            addcheklistdialog();
                                           },
-                                          child: Icon(
-                                            Icons.close,
-                                            color: Colors.white,
-                                          ))))
-                            ],
-                          ),
-                        );
-                      },
-                    );
-                  }
-                },
-                child: Column(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    crossAxisAlignment: CrossAxisAlignment.center,
-                    children: [
-                      Image.asset(
-                          (itienrarymodal?.data?.filePath
-                              .toString())!
-                              .endsWith('.pdf')
-                              ? 'assets/pdf.png'
-                              : 'assets/VImage.png',
-                          height: 27.h,
-                          color: buttoncolor),
-                      SizedBox(height: 2.h),
-                      Row(
-                        mainAxisAlignment: MainAxisAlignment.center,
-                        crossAxisAlignment:
-                        CrossAxisAlignment.center,
-                        children: [
-                          SizedBox(width: 2.7.w),
-                          Text(
-                            (itienrarymodal?.data?.filePath
-                                .toString())!
-                                .endsWith('.pdf')
-                                ? 'View Your File'
-                                : 'View Your Image',
-                            style: TextStyle(
-                                color: buttoncolor,
-                                fontSize: 15.5.sp,
-                                fontFamily: 'sofi',
-                                fontWeight: FontWeight.bold),
-                          ),
-                        ],
-                      ),
-
-
-                    ]),
+                                          child: Text(
+                                            'Upload Your File / Image',
+                                            style: TextStyle(
+                                                color: buttoncolor,
+                                                fontSize: 15.5.sp,
+                                                fontFamily: 'sofi',
+                                                fontWeight: FontWeight.bold),
+                                          ),
+                                        ),
+                                      ],
+                                    ),
+                                    SizedBox(height: 1.h),
+                                    Row(
+                                      mainAxisAlignment:MainAxisAlignment.center,
+                                      crossAxisAlignment:CrossAxisAlignment.center,
+                                      children: [
+                                        SizedBox(width: 2.7.w),
+                                        Text(
+                                          'or',
+                                          style: TextStyle(
+                                              color: buttoncolor,
+                                              fontSize: 15.5.sp,
+                                              fontFamily: 'sofi',
+                                              fontWeight: FontWeight.bold),
+                                        ),
+                                      ],
+                                    ),
+                                    SizedBox(height: 1.h),
+                                    Row(
+                                      mainAxisAlignment:
+                                          MainAxisAlignment.center,
+                                      crossAxisAlignment:
+                                          CrossAxisAlignment.center,
+                                      children: [
+                                        SizedBox(width: 2.7.w),
+                                        InkWell(
+                                          onTap: () {
+                                            addcheklistmaildialog();
+                                          },
+                                          child: Container(
+                                            alignment: Alignment.center,
+                                            width: 55.w,
+                                            height: 4.5.h,
+                                            decoration: BoxDecoration(
+                                              color: buttoncolor,
+                                              borderRadius:
+                                                  BorderRadius.circular(25.sp),
+                                            ),
+                                            child: Text(
+                                              'Share File via email',
+                                              style: TextStyle(
+                                                color: Colors.white,
+                                                fontSize: 14.sp,
+                                                fontFamily: 'sofi',
+                                                fontWeight: FontWeight.bold,
+                                              ),
+                                            ),
+                                          ),
+                                        ),
+                                      ],
+                                    ),
+                                    SizedBox(height: 5.w),
+                                  ]),
+                            )
+                          : Container(
+                              height: 78.h,
+                              child: InkWell(
+                                onTap: () {
+                                  String filePath =
+                                      itienrarymodal?.data?.filePath ?? "";
+                                  print(filePath);
+                                  if (filePath.endsWith('.pdf')) {
+                                    Get.to(ItenraryDetails(link: filePath));
+                                  } else if (filePath.isNotEmpty) {
+                                    // Assuming it's an image if it's not a PDF
+                                    showDialog(
+                                      context: context,
+                                      builder: (BuildContext context) {
+                                        return AlertDialog(
+                                          content: Stack(
+                                            children: [
+                                              CachedNetworkImage(
+                                                fit: BoxFit.cover,
+                                                imageUrl: filePath ?? '',
+                                                progressIndicatorBuilder: (context,
+                                                        url, progress) =>
+                                                    Center(
+                                                        child:
+                                                            CircularProgressIndicator()),
+                                                errorWidget:
+                                                    (context, url, error) =>
+                                                        Image.asset(
+                                                  'assets/def.jpeg',
+                                                ),
+                                              ),
+                                              Positioned(
+                                                  top: 1.h,
+                                                  left: 58.w,
+                                                  child: Container(
+                                                      height: 10.w,
+                                                      width: 10.w,
+                                                      alignment:
+                                                          Alignment.center,
+                                                      decoration: BoxDecoration(
+                                                        borderRadius:
+                                                            BorderRadius
+                                                                .circular(100),
+                                                        color: buttoncolor,
+                                                      ),
+                                                      child: InkWell(
+                                                          onTap: () {
+                                                            Get.back();
+                                                          },
+                                                          child: Icon(
+                                                            Icons.close,
+                                                            color: Colors.white,
+                                                          ))))
+                                            ],
+                                          ),
+                                        );
+                                      },
+                                    );
+                                  }
+                                },
+                                child: Column(
+                                    mainAxisAlignment: MainAxisAlignment.center,
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.center,
+                                    children: [
+                                      Image.asset(
+                                          (itienrarymodal?.data?.filePath
+                                                      .toString())!
+                                                  .endsWith('.pdf')
+                                              ? 'assets/pdf.png'
+                                              : 'assets/VImage.png',
+                                          height: 27.h,
+                                          color: buttoncolor),
+                                      SizedBox(height: 2.h),
+                                      Row(
+                                        mainAxisAlignment:
+                                            MainAxisAlignment.center,
+                                        crossAxisAlignment:
+                                            CrossAxisAlignment.center,
+                                        children: [
+                                          SizedBox(width: 2.7.w),
+                                          Text(
+                                            (itienrarymodal?.data?.filePath
+                                                        .toString())!
+                                                    .endsWith('.pdf')
+                                                ? 'View Your File'
+                                                : 'View Your Image',
+                                            style: TextStyle(
+                                                color: buttoncolor,
+                                                fontSize: 15.5.sp,
+                                                fontFamily: 'sofi',
+                                                fontWeight: FontWeight.bold),
+                                          ),
+                                        ],
+                                      ),
+                                    ]),
+                              ),
+                            ),
+                  // Add the "Send File to Email" button below
+                ],
               ),
-            ),
-            // Add the "Send File to Email" button below
-
-          ],
-        ),
       ),
     );
   }
@@ -327,7 +343,6 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
 
                                         Get.back();
                                       });
-
                                     } else {}
                                   },
                                   child: Container(
@@ -369,18 +384,22 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                         ),
                       ))),
               Positioned(
-                  right:isPhone?0:2.w,
+                  right: isPhone ? 0 : 2.w,
                   child: IconButton(
                       onPressed: () {
                         Get.back();
                       },
-                      icon: Icon(CupertinoIcons.clear_circled_solid,size: 15.sp,)))
+                      icon: Icon(
+                        CupertinoIcons.clear_circled_solid,
+                        size: 15.sp,
+                      )))
             ],
           ),
         );
       },
     );
   }
+
   addcheklistmaildialog() {
     bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     showDialog(
@@ -435,7 +454,6 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
 
                                         Get.back();
                                       });
-
                                     } else {}
                                   },
                                   child: Container(
@@ -477,12 +495,15 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                         ),
                       ))),
               Positioned(
-                  right:isPhone?0:2.w,
+                  right: isPhone ? 0 : 2.w,
                   child: IconButton(
                       onPressed: () {
                         Get.back();
                       },
-                      icon: Icon(CupertinoIcons.clear_circled_solid,size: 15.sp,)))
+                      icon: Icon(
+                        CupertinoIcons.clear_circled_solid,
+                        size: 15.sp,
+                      )))
             ],
           ),
         );
@@ -548,6 +569,7 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
       }
     });
   }
+
   IteinraryMailUploadApi() {
     EasyLoading.show(
         status: 'Uploading Please Wait ..',
@@ -623,24 +645,12 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
     checkInternet().then((internet) async {
       if (internet) {
         taskprovider().sendemailapi(data).then((response) async {
-          EmailSenddata =
-              EmailSendModel.fromJson(json.decode(response.body));
+          EmailSenddata = EmailSendModel.fromJson(json.decode(response.body));
           if (response.statusCode == 200 && EmailSenddata?.status == "1") {
             EasyLoading.dismiss();
             Fluttertoast.showToast(
-
-                msg: "Itinerary Send To Successfully ${venuedetail?.venueDetails
-                    ?.email ==
-                    "" ||
-                    venuedetail
-                        ?.venueDetails
-                        ?.email ==
-                        null
-                    ? "N/A"
-                    : venuedetail
-                    ?.venueDetails
-                    ?.email ??
-                    ""}",
+                msg:
+                    "Itinerary Send To Successfully ${venuedetail?.venueDetails?.email == "" || venuedetail?.venueDetails?.email == null ? "N/A" : venuedetail?.venueDetails?.email ?? ""}",
                 toastLength: Toast.LENGTH_SHORT,
                 timeInSecForIosWeb: 4,
                 backgroundColor: buttoncolor,
@@ -689,5 +699,4 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
       }
     });
   }
-
 }

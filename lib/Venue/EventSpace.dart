@@ -133,7 +133,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                   child: Icon(
                                                     CupertinoIcons.person,
                                                     color: textfieldcolor,
-                                                    size: 18.sp,
+                                                    size: 15.sp,
                                                   ),
                                                 ),
                                                 SizedBox(width: 5.w),
@@ -146,7 +146,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                     Text(
                                                       'Event Space Name : ',
                                                       style: TextStyle(
-                                                          fontSize: 17.sp,
+                                                          fontSize: 15.sp,
                                                           color: buttoncolor,
                                                           fontFamily: 'sofi',
                                                           letterSpacing: 1,
@@ -168,7 +168,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                                     ?.eventSpaceName ??
                                                                 "",
                                                         style: TextStyle(
-                                                            fontSize: 15.sp,
+                                                            fontSize: 13.sp,
                                                             color: Colors.black
                                                                 .withOpacity(
                                                                     0.8),
@@ -193,7 +193,7 @@ class _EventSpaceState extends State<EventSpace> {
                                     children: [
                                       Text("Capacity : ",
                                           style: TextStyle(
-                                              fontSize: 17.sp,
+                                              fontSize: 15.sp,
                                               color: buttoncolor,
                                               fontFamily: 'sofi',
                                               letterSpacing: 1,
@@ -240,7 +240,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                 child: Icon(
                                                   CupertinoIcons.person_2,
                                                   color: textfieldcolor,
-                                                  size: 18.sp,
+                                                  size: 15.sp,
                                                 ),
                                               ),
                                               SizedBox(width: 5.w),
@@ -255,7 +255,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                       Text(
                                                         'Name :- ',
                                                         style: TextStyle(
-                                                            fontSize: 17.sp,
+                                                            fontSize: 15.sp,
                                                             color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
@@ -281,7 +281,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                                     .capacityName ??
                                                                 "",
                                                         style: TextStyle(
-                                                            fontSize: 15.sp,
+                                                            fontSize: 13.sp,
                                                             color: Colors.black
                                                                 .withOpacity(
                                                                     0.8),
@@ -299,7 +299,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                       Text(
                                                         'Capacity :- ',
                                                         style: TextStyle(
-                                                            fontSize: 17.sp,
+                                                            fontSize: 15.sp,
                                                             color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
@@ -325,7 +325,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                                     .capacity ??
                                                                 "",
                                                         style: TextStyle(
-                                                            fontSize: 15.sp,
+                                                            fontSize: 13.sp,
                                                             color: Colors.black
                                                                 .withOpacity(
                                                                     0.8),
@@ -400,7 +400,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                 child: Icon(
                                                   CupertinoIcons.person_2,
                                                   color: textfieldcolor,
-                                                  size: 18.sp,
+                                                  size: 15.sp,
                                                 ),
                                               ),
                                               SizedBox(width: 5.w),
@@ -415,7 +415,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                       Text(
                                                         'Name :- ',
                                                         style: TextStyle(
-                                                            fontSize: 17.sp,
+                                                            fontSize: 15.sp,
                                                             color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
@@ -441,7 +441,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                                     .itemName ??
                                                                 "",
                                                         style: TextStyle(
-                                                            fontSize: 15.sp,
+                                                            fontSize: 13.sp,
                                                             color: Colors.black
                                                                 .withOpacity(
                                                                     0.8),
@@ -459,7 +459,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                       Text(
                                                         'ItemDetails :- ',
                                                         style: TextStyle(
-                                                            fontSize: 17.sp,
+                                                            fontSize: 15.sp,
                                                             color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
@@ -487,7 +487,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                                       .itemDetails ??
                                                                   "",
                                                           style: TextStyle(
-                                                              fontSize: 15.sp,
+                                                              fontSize: 13.sp,
                                                               color: Colors
                                                                   .black
                                                                   .withOpacity(
@@ -580,7 +580,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                 style: TextStyle(
                                                   fontFamily: 'pop',
                                                   fontWeight: FontWeight.bold,
-                                                  fontSize: 14.sp,
+                                                  fontSize: 12.sp,
                                                   letterSpacing: 1,
                                                 ),
                                               ),

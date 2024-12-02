@@ -4,6 +4,7 @@ import 'dart:io';
 
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:get/get.dart';
 import 'package:intl/intl.dart';
 import 'package:sizer/sizer.dart';
@@ -110,6 +111,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
   bool istap = false;
   int? mydata;
   bool isLoading = true;
+
   List<String> type = ["My Suppliers", "To Do", "Meeting"];
 
   @override
@@ -946,7 +948,9 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                         viewmeetingapi(meetingmodal
                                                 ?.meetingsByDate?[i].id ??
                                             "");
-                                        addmeetttttingdialog();
+
+                                          addmeetttttingdialog();
+
                                       },
                                       child: Container(
                                         padding: EdgeInsets.symmetric(
@@ -1138,13 +1142,17 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
       ),
       child: TextField(
         controller: _search,
-        onChanged: (value) {
-          if (value.isNotEmpty) {
-            print(value);
-            searchap();
-          } else {
-            homeap();
-          }
+        // onChanged: (value) {
+        //   // if (value.isNotEmpty) {
+        //   //   print(value);
+        //   //   searchap();
+        //   // } else {
+        //   //   homeap();
+        //   // }
+        //   Get.to(Check_list());
+        // },
+        onTap: () {
+          Get.to(Check_list());
         },
         style: TextStyle(
             color: Colors.black,
@@ -1822,7 +1830,8 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
     }
   }
 
-  Widget buildCountdownBox(String label, int value,{required double progress}) { return Column(
+  Widget buildCountdownBox(String label, int value,
+      {required double progress}) { return Column(
       children: [
         Stack(
           alignment: Alignment.center,
@@ -1861,28 +1870,25 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
           ),
         ),
       ],
-    ); }
+    );}
 
-  viewmeetingapi(String value) {
-    final Map<String, String> data = {};
-    data['meeting_id'] = value.toString();
-    print(data);
+  Future<void> viewmeetingapi(String meetingId) async {
+    final Map<String, String> data = {'meeting_id': meetingId};
     checkInternet().then((internet) async {
       if (internet) {
-        taskprovider().viewmeetingapi(data).then((response) async {
-          viewmeetinmodal =
-              ViewMeetinModal.fromJson(json.decode(response.body));
-          if (response.statusCode == 200 && viewmeetinmodal?.status == 1) {
-            print("done api");
-            setState(() {});
+        final response = await taskprovider().viewmeetingapi(data);
+        if (response.statusCode == 200) {
+          viewmeetinmodal = ViewMeetinModal.fromJson(json.decode(response.body));
+          if (viewmeetinmodal?.status == 1) {
+            print("Data loaded successfully");
           } else {
-            buildErrorDialog(
-                context, " Error", (viewmeetinmodal?.message ?? "").toString());
-            setState(() {});
+            throw Exception(viewmeetinmodal?.message ?? "Unknown error");
           }
-        });
+        } else {
+          throw Exception("Failed to load data");
+        }
       } else {
-        buildErrorDialog(context, 'Error', "Internet Required");
+        throw Exception("Internet connection required");
       }
     });
   }
@@ -1925,16 +1931,12 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
         return Stack(
           children: [
             Container(
-                // width: 80.w,
-                // height: 70.h,
                 child: Padding(
                     padding:
                         EdgeInsets.symmetric(vertical: 2.h, horizontal: 3.w),
                     child: SingleChildScrollView(
                       child: Column(
-                        // mainAxisAlignment: MainAxisAlignment.start,
                         crossAxisAlignment: CrossAxisAlignment.start,
-                        // mainAxisSize: MainAxisSize.min,
                         children: [
                           Center(
                             child: Text(
@@ -2117,4 +2119,5 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
       },
     );
   }
+
 }

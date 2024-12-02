@@ -91,7 +91,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                       Text(
                         "Select Category :- ",
                         style: TextStyle(
-                            fontSize: 16.sp,
+                            fontSize: 15.sp,
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
@@ -121,7 +121,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                             'Select Category',
                             style: TextStyle(
                                 color: Colors.black.withOpacity(0.4),
-                                fontSize: 13.sp,
+                                fontSize: 14.sp,
                                 fontFamily: "task"),
                           ),
                           // Not necessary for Option 1
@@ -160,7 +160,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                       Text(
                         "Company Name :- ",
                         style: TextStyle(
-                            fontSize: 16.sp,
+                            fontSize: 14.sp,
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
@@ -232,7 +232,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                       Text(
                         "Contact Name :- ",
                         style: TextStyle(
-                            fontSize: 16.sp,
+                            fontSize: 14.sp,
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
@@ -303,7 +303,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                       Text(
                         "Email :-",
                         style: TextStyle(
-                            fontSize: 16.sp,
+                            fontSize: 14.sp,
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
@@ -389,7 +389,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                       Text(
                         "Phone no :- ",
                         style: TextStyle(
-                            fontSize: 16.sp,
+                            fontSize: 14.sp,
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
@@ -460,7 +460,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                       Text(
                         "Category Details :- ",
                         style: TextStyle(
-                            fontSize: 16.sp,
+                            fontSize: 14.sp,
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
@@ -690,7 +690,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                       Text(
                         "Profile Photo :- ",
                         style: TextStyle(
-                            fontSize: 16.sp,
+                            fontSize: 14.sp,
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
@@ -705,8 +705,8 @@ class _RequestSupplierState extends State<RequestSupplier> {
                           });
                         },
                         child: Container(
-                          height: 6.h,
-                          width: 48.w,
+                          height: 5.h,
+                          width: 46.w,
                           alignment: Alignment.center,
                           decoration: BoxDecoration(
                             color: buttoncolor,
@@ -715,7 +715,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                           child: Text(
                             "Select Photo",
                             style: TextStyle(
-                                fontSize: 15.sp,
+                                fontSize: 12.sp,
                                 fontFamily: 'get',
                                 fontWeight: FontWeight.bold,
                                 letterSpacing: 1,
@@ -760,7 +760,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                       Text(
                         "Service Images :- ",
                         style: TextStyle(
-                            fontSize: 16.sp,
+                            fontSize: 14.sp,
                             fontFamily: 'get',
                             fontWeight: FontWeight.bold,
                             letterSpacing: 1,
@@ -787,8 +787,8 @@ class _RequestSupplierState extends State<RequestSupplier> {
                           }
                         },
                         child: Container(
-                          height: 6.h,
-                          width: 40.w,
+                          height: 4.5.h,
+                          width: 38.w,
                           alignment: Alignment.center,
                           decoration: BoxDecoration(
                             color: buttoncolor,
@@ -797,7 +797,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                           child: Text(
                             "Select",
                             style: TextStyle(
-                                fontSize: 15.sp,
+                                fontSize: 12.sp,
                                 fontFamily: 'get',
                                 fontWeight: FontWeight.bold,
                                 letterSpacing: 1,

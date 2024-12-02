@@ -177,7 +177,7 @@ class _AllEventSpacesState extends State<AllEventSpaces> {
                                                           "",
                                                   maxLines: 1,
                                                   style: TextStyle(
-                                                      fontSize: 16.sp,
+                                                      fontSize: 14.sp,
                                                       overflow:
                                                           TextOverflow.ellipsis,
                                                       fontWeight:
@@ -206,7 +206,7 @@ class _AllEventSpacesState extends State<AllEventSpaces> {
                                                   maxLines: 2,
                                                   style: TextStyle(
                                                     height: 1.3,
-                                                    fontSize: 14.sp,
+                                                    fontSize: 13.sp,
                                                     overflow:
                                                         TextOverflow.ellipsis,
                                                     fontWeight: FontWeight.bold,
@@ -229,7 +229,7 @@ class _AllEventSpacesState extends State<AllEventSpaces> {
                                                   },
                                                   child: Container(
                                                     alignment: Alignment.center,
-                                                    height: 4.5.h,
+                                                    height: 4.h,
                                                     padding:
                                                         EdgeInsets.symmetric(
                                                             horizontal: 2.w),
@@ -242,7 +242,7 @@ class _AllEventSpacesState extends State<AllEventSpaces> {
                                                       'View Details',
                                                       style: TextStyle(
                                                         color: textfieldcolor,
-                                                        fontSize: 13.sp,
+                                                        fontSize: 12.sp,
                                                         fontFamily: 'sofi',
                                                         fontWeight:
                                                             FontWeight.bold,
@@ -279,7 +279,7 @@ class _AllEventSpacesState extends State<AllEventSpaces> {
                                     },
                                     child: Container(
                                       alignment: Alignment.center,
-                                      height: 5.h,
+                                      height: 4.h,
                                       width: 38.w,
                                       decoration: BoxDecoration(
                                           color: buttoncolor,
@@ -289,7 +289,7 @@ class _AllEventSpacesState extends State<AllEventSpaces> {
                                         more ? 'View More' : 'View Less',
                                         style: TextStyle(
                                           color: textfieldcolor,
-                                          fontSize: 13.sp,
+                                          fontSize: 12.sp,
                                           fontFamily: 'sofi',
                                           fontWeight: FontWeight.bold,
                                           letterSpacing: 2,

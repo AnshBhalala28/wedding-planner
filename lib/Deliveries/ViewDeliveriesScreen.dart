@@ -160,7 +160,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                                     ?.company ??
                                                                 "",
                                                         style: TextStyle(
-                                                            fontSize: 15.sp,
+                                                            fontSize: 13.sp,
                                                             color: Colors.black
                                                                 .withOpacity(
                                                                     0.8),
@@ -225,7 +225,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                         Text(
                                                           'Event Name : ',
                                                           style: TextStyle(
-                                                              fontSize: 17.sp,
+                                                              fontSize: 15.sp,
                                                               color:
                                                                   buttoncolor,
                                                               fontFamily:
@@ -253,7 +253,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                                         ?.eventName ??
                                                                     "",
                                                             style: TextStyle(
-                                                                fontSize: 15.sp,
+                                                                fontSize: 13.sp,
                                                                 color: Colors
                                                                     .black
                                                                     .withOpacity(
@@ -319,7 +319,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                 Text(
                                                   'Contact : ',
                                                   style: TextStyle(
-                                                      fontSize: 17.sp,
+                                                      fontSize: 15.sp,
                                                       color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
@@ -343,7 +343,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                                 ?.contactDetails ??
                                                             "",
                                                     style: TextStyle(
-                                                        fontSize: 16.sp,
+                                                        fontSize: 13.sp,
                                                         color: Colors.black
                                                             .withOpacity(0.8),
                                                         fontFamily: 'sofi',
@@ -402,7 +402,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                 Text(
                                                   'Items: ',
                                                   style: TextStyle(
-                                                      fontSize: 17.sp,
+                                                      fontSize: 15.sp,
                                                       color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
@@ -425,7 +425,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                                 ?.data?.items ??
                                                             "",
                                                     style: TextStyle(
-                                                        fontSize: 15.sp,
+                                                        fontSize: 13.sp,
                                                         color: Colors.black
                                                             .withOpacity(0.8),
                                                         fontFamily: 'sofi',
@@ -485,7 +485,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                 Text(
                                                   'Comments: ',
                                                   style: TextStyle(
-                                                      fontSize: 17.sp,
+                                                      fontSize: 15.sp,
                                                       color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
@@ -509,7 +509,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                                 ?.comments ??
                                                             "",
                                                     style: TextStyle(
-                                                        fontSize: 15.sp,
+                                                        fontSize: 13.sp,
                                                         color: Colors.black
                                                             .withOpacity(0.8),
                                                         fontFamily: 'sofi',
@@ -568,7 +568,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                 Text(
                                                   'Scheduled Date: ',
                                                   style: TextStyle(
-                                                      fontSize: 16.sp,
+                                                      fontSize: 15.sp,
                                                       color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
@@ -592,7 +592,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                                 ?.scheduledDate ??
                                                             "",
                                                     style: TextStyle(
-                                                        fontSize: 15.sp,
+                                                        fontSize: 13.sp,
                                                         color: Colors.black
                                                             .withOpacity(0.8),
                                                         fontFamily: 'sofi',
@@ -716,7 +716,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                 Text(
                                                   'Time : ',
                                                   style: TextStyle(
-                                                      fontSize: 16.sp,
+                                                      fontSize: 15.sp,
                                                       color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
@@ -740,7 +740,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                                 ?.updatedAt ??
                                                             "",
                                                     style: TextStyle(
-                                                        fontSize: 15.sp,
+                                                        fontSize: 13.sp,
                                                         color: Colors.black
                                                             .withOpacity(0.8),
                                                         fontFamily: 'sofi',
@@ -799,7 +799,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                 Text(
                                                   'Delivery Status: ',
                                                   style: TextStyle(
-                                                      fontSize: 16.sp,
+                                                      fontSize: 15.sp,
                                                       color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
@@ -825,7 +825,7 @@ class _MyDeliveriesCollentionsViewScreenState
                                                             ? "Completed"
                                                             : "Pending",
                                                     style: TextStyle(
-                                                        fontSize: 15.sp,
+                                                        fontSize: 13.sp,
                                                         color: Colors.black
                                                             .withOpacity(0.8),
                                                         fontFamily: 'sofi',

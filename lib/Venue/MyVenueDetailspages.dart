@@ -143,7 +143,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                         Text(
                                                           'Loading/Unloading : ',
                                                           style: TextStyle(
-                                                              fontSize: 17.sp,
+                                                              fontSize: 15.sp,
                                                               color:
                                                               buttoncolor,
                                                               fontFamily:
@@ -172,7 +172,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                                         ?.loadingUnloading ??
                                                                     "",
                                                             style: TextStyle(
-                                                                fontSize: 15.sp,
+                                                                fontSize: 13.sp,
                                                                 color: Colors
                                                                     .black
                                                                     .withOpacity(
@@ -218,7 +218,6 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                             children: [
                                               Container(
                                                 width: 90.w,
-                                               
                                                 padding:
                                                     EdgeInsets.only(left: 2.w),
                                                 decoration: BoxDecoration(
@@ -258,7 +257,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                         Text(
                                                           'Parking: ',
                                                           style: TextStyle(
-                                                              fontSize: 17.sp,
+                                                              fontSize: 15.sp,
                                                               color:
                                                               buttoncolor,
                                                               fontFamily:
@@ -268,7 +267,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                                   FontWeight
                                                                       .bold),
                                                         ),
-                                                        SizedBox(height: 0.5.h),
+
                                                         SizedBox(
                                                           width: 52.w,
                                                           child: Text(
@@ -287,7 +286,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                                         ?.parkingInfo ??
                                                                     "",
                                                             style: TextStyle(
-                                                                fontSize: 15.sp,
+                                                                fontSize: 13.sp,
                                                                 color: Colors
                                                                     .black
                                                                     .withOpacity(
@@ -355,7 +354,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                 Text(
                                                   'Furniture : ',
                                                   style: TextStyle(
-                                                      fontSize: 17.sp,
+                                                      fontSize: 15.sp,
                                                       color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
@@ -383,7 +382,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                                 ?.furnitureInfo ??
                                                             "",
                                                     style: TextStyle(
-                                                        fontSize: 15.sp,
+                                                        fontSize: 13.sp,
                                                         color: Colors.black
                                                             .withOpacity(0.8),
                                                         fontFamily: 'sofi',
@@ -442,7 +441,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                 Text(
                                                   'Kitchen/Bar : ',
                                                   style: TextStyle(
-                                                      fontSize: 17.sp,
+                                                      fontSize: 15.sp,
                                                       color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
@@ -470,7 +469,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                                 ?.kitchenBarInfo ??
                                                             "",
                                                     style: TextStyle(
-                                                        fontSize: 15.sp,
+                                                        fontSize: 13.sp,
                                                         color: Colors.black
                                                             .withOpacity(0.8),
                                                         fontFamily: 'sofi',
@@ -528,7 +527,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                 Text(
                                                   'Sound Restrictions : ',
                                                   style: TextStyle(
-                                                      fontSize: 17.sp,
+                                                      fontSize: 15.sp,
                                                       color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
@@ -556,7 +555,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                                 ?.soundInfo ??
                                                             "",
                                                     style: TextStyle(
-                                                        fontSize: 15.sp,
+                                                        fontSize: 13.sp,
                                                         color: Colors.black
                                                             .withOpacity(0.8),
                                                         fontFamily: 'sofi',
@@ -615,7 +614,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                 Text(
                                                   'Firesafety Restrictions: ',
                                                   style: TextStyle(
-                                                      fontSize: 17.sp,
+                                                      fontSize: 15.sp,
                                                       color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
@@ -643,7 +642,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                                 ?.safetyInfo ??
                                                             "",
                                                     style: TextStyle(
-                                                        fontSize: 15.sp,
+                                                        fontSize: 13.sp,
                                                         color: Colors.black
                                                             .withOpacity(0.8),
                                                         fontFamily: 'sofi',
@@ -702,7 +701,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                 Text(
                                                   'Suppliers Timings: ',
                                                   style: TextStyle(
-                                                      fontSize: 17.sp,
+                                                      fontSize: 15.sp,
                                                       color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
@@ -730,7 +729,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                                 ?.supplierAccess ??
                                                             "",
                                                     style: TextStyle(
-                                                        fontSize: 15.sp,
+                                                        fontSize: 13.sp,
                                                         color: Colors.black
                                                             .withOpacity(0.8),
                                                         fontFamily: 'sofi',
@@ -789,7 +788,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                 Text(
                                                   'Guest Timings: ',
                                                   style: TextStyle(
-                                                      fontSize: 17.sp,
+                                                      fontSize: 15.sp,
                                                       color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
@@ -817,7 +816,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                                 ?.guestAccess ??
                                                             "",
                                                     style: TextStyle(
-                                                        fontSize: 15.sp,
+                                                        fontSize: 13.sp,
                                                         color: Colors.black
                                                             .withOpacity(0.8),
                                                         fontFamily: 'sofi',
@@ -876,7 +875,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                 Text(
                                                   'Accommodation Details: ',
                                                   style: TextStyle(
-                                                      fontSize: 17.sp,
+                                                      fontSize: 15.sp,
                                                       color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
@@ -904,7 +903,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                                 ?.onsiteAccomodation ??
                                                             "",
                                                     style: TextStyle(
-                                                        fontSize: 15.sp,
+                                                        fontSize: 13.sp,
                                                         color: Colors.black
                                                             .withOpacity(0.8),
                                                         fontFamily: 'sofi',
@@ -963,7 +962,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                 Text(
                                                   'Rigging Allowed: ',
                                                   style: TextStyle(
-                                                      fontSize: 17.sp,
+                                                      fontSize: 15.sp,
                                                       color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
@@ -991,7 +990,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                                 ?.riggingAllowed ??
                                                             "",
                                                     style: TextStyle(
-                                                        fontSize: 15.sp,
+                                                        fontSize: 13.sp,
                                                         color: Colors.black
                                                             .withOpacity(0.8),
                                                         fontFamily: 'sofi',

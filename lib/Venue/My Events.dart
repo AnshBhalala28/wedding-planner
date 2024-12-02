@@ -157,7 +157,7 @@ class _My_EventState extends State<My_Event> {
                                                           Text(
                                                             'Event Owner Name : ',
                                                             style: TextStyle(
-                                                                fontSize: 17.sp,
+                                                                fontSize: 15.sp,
                                                                 color:
                                                                 buttoncolor,
                                                                 fontFamily:
@@ -185,7 +185,7 @@ class _My_EventState extends State<My_Event> {
                                                                   : "${myevent?.eventDetails?.groomName} ${myevent?.eventDetails?.brideName}",
                                                               style: TextStyle(
                                                                   fontSize:
-                                                                      15.sp,
+                                                                      13.sp,
                                                                   color: Colors
                                                                       .black
                                                                       .withOpacity(
@@ -204,8 +204,6 @@ class _My_EventState extends State<My_Event> {
                                                     ],
                                                   ),
                                                 ),
-
-
                                                 myevent?.eventDetails?.eventCompanies
                                                                 ?.length ==
                                                             0 ||
@@ -409,7 +407,7 @@ class _My_EventState extends State<My_Event> {
                                                                 'Event Date :',
                                                                 style: TextStyle(
                                                                     fontSize:
-                                                                        17.sp,
+                                                                        15.sp,
                                                                     color: buttoncolor,
                                                                     fontFamily:
                                                                         'sofi',
@@ -434,7 +432,7 @@ class _My_EventState extends State<My_Event> {
                                                                         "",
                                                                 style: TextStyle(
                                                                     fontSize:
-                                                                        16.sp,
+                                                                        13.sp,
                                                                     color: Colors
                                                                         .black
                                                                         .withOpacity(
@@ -511,7 +509,7 @@ class _My_EventState extends State<My_Event> {
                                                                 'Event Name : ',
                                                                 style: TextStyle(
                                                                     fontSize:
-                                                                        17.sp,
+                                                                        15.sp,
                                                                     color: buttoncolor,
                                                                     fontFamily:
                                                                         'sofi',
@@ -538,7 +536,7 @@ class _My_EventState extends State<My_Event> {
                                                                           "",
                                                                   style: TextStyle(
                                                                       fontSize:
-                                                                          15.sp,
+                                                                          13.sp,
                                                                       color: Colors
                                                                           .black
                                                                           .withOpacity(
@@ -616,7 +614,7 @@ class _My_EventState extends State<My_Event> {
                                                                 'Event Type : ',
                                                                 style: TextStyle(
                                                                     fontSize:
-                                                                        17.sp,
+                                                                        15.sp,
                                                                     color: buttoncolor,
                                                                     fontFamily:
                                                                         'sofi',
@@ -643,7 +641,7 @@ class _My_EventState extends State<My_Event> {
                                                                           "",
                                                                   style: TextStyle(
                                                                       fontSize:
-                                                                          15.sp,
+                                                                          13.sp,
                                                                       color: Colors
                                                                           .black
                                                                           .withOpacity(
@@ -721,7 +719,7 @@ class _My_EventState extends State<My_Event> {
                                                                 'Booking Type : ',
                                                                 style: TextStyle(
                                                                     fontSize:
-                                                                    17.sp,
+                                                                    15.sp,
                                                                     color: buttoncolor,
                                                                     fontFamily:
                                                                     'sofi',
@@ -748,7 +746,7 @@ class _My_EventState extends State<My_Event> {
                                                                       "",
                                                                   style: TextStyle(
                                                                       fontSize:
-                                                                      15.sp,
+                                                                      13.sp,
                                                                       color: Colors
                                                                           .black
                                                                           .withOpacity(
@@ -826,7 +824,7 @@ class _My_EventState extends State<My_Event> {
                                                                 'Event Comments : ',
                                                                 style: TextStyle(
                                                                     fontSize:
-                                                                    17.sp,
+                                                                    15.sp,
                                                                     color: buttoncolor,
                                                                     fontFamily:
                                                                     'sofi',
@@ -847,7 +845,7 @@ class _My_EventState extends State<My_Event> {
                                                                       : parseHtmlString(myevent?.eventDetails?.event_comments ?? ""),
 
                                                                   style: TextStyle(
-                                                                    fontSize: 15.sp,
+                                                                    fontSize: 13.sp,
                                                                     color: Colors.black.withOpacity(0.8),
                                                                     fontFamily: 'sofi',
                                                                     letterSpacing: 1,
@@ -866,7 +864,7 @@ class _My_EventState extends State<My_Event> {
                                                 Text(
                                                   'Event Space Timings :',
                                                   style: TextStyle(
-                                                      fontSize: 17.sp,
+                                                      fontSize: 15.sp,
                                                       color: buttoncolor,
                                                       fontFamily: 'sofi',
                                                       letterSpacing: 1,
@@ -958,7 +956,7 @@ class _My_EventState extends State<My_Event> {
                                                                             myevent?.eventDetails?.eventSpaceIds?[i].eventSpaceName ??
                                                                                 '',
                                                                             style: TextStyle(
-                                                                                fontSize: 17.sp,
+                                                                                fontSize: 15.sp,
                                                                                 color: buttoncolor,
                                                                                 fontFamily: 'sofi',
                                                                                 letterSpacing: 1,
@@ -970,7 +968,7 @@ class _My_EventState extends State<My_Event> {
                                                                             myevent?.eventDetails?.eventSpaceIds?[i].eventSpaceTime ??
                                                                                 '',
                                                                             style: TextStyle(
-                                                                                fontSize: 16.sp,
+                                                                                fontSize: 13.sp,
                                                                                 color: Colors.black.withOpacity(0.8),
                                                                                 fontFamily: 'sofi',
                                                                                 letterSpacing: 1,
@@ -1036,7 +1034,7 @@ class _My_EventState extends State<My_Event> {
                                                       Text(
                                                         'Event Email : ',
                                                         style: TextStyle(
-                                                            fontSize: 17.sp,
+                                                            fontSize: 15.sp,
                                                             color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
@@ -1058,7 +1056,7 @@ class _My_EventState extends State<My_Event> {
                                                                       ?.email ??
                                                                   "",
                                                           style: TextStyle(
-                                                              fontSize: 15.sp,
+                                                              fontSize: 13.sp,
                                                               color: Colors
                                                                   .black
                                                                   .withOpacity(
@@ -1125,7 +1123,7 @@ class _My_EventState extends State<My_Event> {
                                                       Text(
                                                         'Contact : ',
                                                         style: TextStyle(
-                                                            fontSize: 17.sp,
+                                                            fontSize: 15.sp,
                                                             color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
@@ -1147,7 +1145,7 @@ class _My_EventState extends State<My_Event> {
                                                                     ?.phone ??
                                                                 "",
                                                         style: TextStyle(
-                                                            fontSize: 16.sp,
+                                                            fontSize: 13.sp,
                                                             color: Colors.black
                                                                 .withOpacity(
                                                                     0.8),
@@ -1212,7 +1210,7 @@ class _My_EventState extends State<My_Event> {
                                                       Text(
                                                         'Guests : ',
                                                         style: TextStyle(
-                                                            fontSize: 17.sp,
+                                                            fontSize: 15.sp,
                                                             color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
@@ -1234,7 +1232,7 @@ class _My_EventState extends State<My_Event> {
                                                                     ?.guests ??
                                                                 "",
                                                         style: TextStyle(
-                                                            fontSize: 16.sp,
+                                                            fontSize: 13.sp,
                                                             color: Colors.black
                                                                 .withOpacity(
                                                                     0.8),
@@ -1299,7 +1297,7 @@ class _My_EventState extends State<My_Event> {
                                                       Text(
                                                         'Furniture Required :',
                                                         style: TextStyle(
-                                                            fontSize: 17.sp,
+                                                            fontSize: 15.sp,
                                                             color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
@@ -1321,7 +1319,7 @@ class _My_EventState extends State<My_Event> {
                                                                     ?.guests ??
                                                                 "",
                                                         style: TextStyle(
-                                                            fontSize: 16.sp,
+                                                            fontSize: 13.sp,
                                                             color: Colors.black
                                                                 .withOpacity(
                                                                     0.8),
@@ -1385,7 +1383,7 @@ class _My_EventState extends State<My_Event> {
                                                       Text(
                                                         'Venue coordinator :',
                                                         style: TextStyle(
-                                                            fontSize: 17.sp,
+                                                            fontSize: 15.sp,
                                                             color: buttoncolor,
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
@@ -1407,7 +1405,7 @@ class _My_EventState extends State<My_Event> {
                                                                     ?.guests ??
                                                                 "",
                                                         style: TextStyle(
-                                                            fontSize: 16.sp,
+                                                            fontSize: 13.sp,
                                                             color: Colors.black
                                                                 .withOpacity(
                                                                     0.8),
@@ -1524,7 +1522,7 @@ class _My_EventState extends State<My_Event> {
                                                                   '',
                                                               style: TextStyle(
                                                                   fontSize:
-                                                                      17.sp,
+                                                                      15.sp,
                                                                   color: buttoncolor,
                                                                   fontFamily:
                                                                       'sofi',
