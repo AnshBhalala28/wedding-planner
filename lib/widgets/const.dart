@@ -9,6 +9,7 @@ import 'package:wedding_planner/Modal/ChangepassModal.dart';
 import 'package:wedding_planner/Modal/ChatListModal.dart';
 import 'package:wedding_planner/Modal/ChatSerchModal.dart';
 import 'package:wedding_planner/Modal/CheckListModal.dart';
+import 'package:wedding_planner/Modal/DeleateGuestsModel.dart';
 import 'package:wedding_planner/Modal/DeleateModel.dart';
 import 'package:wedding_planner/Modal/EmailSendModel.dart';
 import 'package:wedding_planner/Modal/FavouritelistModal.dart';
@@ -33,6 +34,7 @@ import 'package:wedding_planner/Modal/UpdateprofileModal.dart';
 import 'package:wedding_planner/Modal/UserModal.dart';
 import 'package:wedding_planner/Modal/UserProfileModal.dart';
 import 'package:wedding_planner/Modal/VenuedetailModal.dart';
+import 'package:wedding_planner/Modal/ViewAccommodationModel.dart';
 import 'package:wedding_planner/Modal/ViewPostModal.dart';
 import 'package:wedding_planner/Modal/ViewguestModal.dart';
 import 'package:wedding_planner/Modal/addchecklistmodal.dart';
@@ -41,6 +43,7 @@ import 'package:wedding_planner/Modal/itienraryModal.dart';
 import 'package:wedding_planner/Modal/markcompletedmodal.dart';
 import 'package:wedding_planner/Modal/removetodoModal.dart';
 
+import '../Modal/AddGuestModel.dart';
 import '../Modal/AddpostModal.dart';
 import '../Modal/AddtopicModal.dart';
 import '../Modal/AllCatagoriesModal.dart';
@@ -182,6 +185,12 @@ GetcontractsListModel?GetcontractsListdata;
 DeleateModel?Deleatedata;
 ContractsUploadModel?ContractsUploaddata;
 
+
+
+
+ViewAccommodationModel?ViewAccommodationdata;
+AddGuestModel?AddGuestdata;
+DeleateGuestsModel1?deleateGuestsdata;
 
 /// color string
 const Color bgcolor = Color(0xffdae0db);

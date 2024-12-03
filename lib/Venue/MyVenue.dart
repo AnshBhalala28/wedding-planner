@@ -1,5 +1,4 @@
 import 'dart:convert';
-
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/cupertino.dart';
@@ -25,6 +24,7 @@ class VenueView extends StatefulWidget {
 
 final GlobalKey<ScaffoldState> scaffoldKey27 = GlobalKey<ScaffoldState>();
 final controller = PageController(viewportFraction: 0.8, keepPage: true);
+
 List HotelIm = [
   'https://i0.wp.com/decorsutrablog.com/wp-content/uploads/2020/06/DecorSutra_Wedding-Decor-9_Royal-Decor.jpg?fit=780%2C425&ssl=1',
   'https://i.pinimg.com/originals/2f/10/f6/2f10f6363ce6fd2461cec2bd46dbc916.jpg',
@@ -33,7 +33,10 @@ List HotelIm = [
   'https://cdn0.weddingwire.in/vendor/8241/3_2/960/jpg/img-20180903-wa0013_15_158241.jpeg',
   'https://www.dreamzkraft.com/admin/blog-images/big/decoration-for-wedding/wedding-decoration%E2%80%93royal-2.jpg',
 ];
+
 int ind = 0;
+
+
 void _makePhoneCall(String phoneNumber) async {
   final Uri launchUri = Uri(
     scheme: 'tel',
@@ -77,11 +80,9 @@ class _VenueViewState extends State<VenueView> {
                             SizedBox(
                               height: 6.h,
                             ),
-                            header(
-                                text: "Venue Profile",
-                                callback1: () {
-                                  scaffoldKey27.currentState?.openDrawer();
-                                }),
+                            header( text: "Venue Profile",callback1: () {scaffoldKey27.currentState?.openDrawer();
+                            }
+                            ),
                             SizedBox(height: 1.h),
                             Container(
                               height: 26.w,
@@ -90,8 +91,7 @@ class _VenueViewState extends State<VenueView> {
                                 borderRadius: BorderRadius.circular(12),
                                 child: CachedNetworkImage(
                                   fit: BoxFit.cover,
-                                  imageUrl:
-                                      venuedetail?.venueDetails?.profile ?? "",
+                                  imageUrl:  venuedetail?.venueDetails?.profile ?? "",
                                   progressIndicatorBuilder:
                                       (context, url, progress) =>
                                           CircularProgressIndicator(),
@@ -585,6 +585,8 @@ class _VenueViewState extends State<VenueView> {
     );
   }
 
+
+
   venueap() {
     checkInternet().then((internet) async {
       if (internet) {
@@ -605,4 +607,7 @@ class _VenueViewState extends State<VenueView> {
       }
     });
   }
+
+
+
 }

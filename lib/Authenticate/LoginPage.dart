@@ -1,8 +1,8 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:get/get.dart';
-import 'package:lottie/lottie.dart';
 import 'package:sizer/sizer.dart';
 import 'package:wedding_planner/Provider/authprovider.dart';
 import 'package:wedding_planner/chnages/yellowHomePage.dart';
@@ -275,6 +275,7 @@ class _LoginPageState extends State<LoginPage> {
 
   login() {
     if (_formKey.currentState!.validate()) {
+      EasyLoading.show(status: "Please Wait..");
       final Map<String, String> data = {};
       data['email'] = _email.text.trim().toString();
       data['password'] = _passwod.text.trim().toString();
@@ -284,10 +285,10 @@ class _LoginPageState extends State<LoginPage> {
             userData = UserModal.fromJson(json.decode(response.body));
             if (response.statusCode == 200 && userData?.status == "1") {
               await SaveDataLocal.saveLogInData(userData!);
+              EasyLoading.showSuccess(userData?.message ?? "");
               Get.off(YellowHomeScreen(sele: 1));
             } else {
-              buildErrorDialog(
-                  context, "Login Error", (userData?.message).toString());
+              EasyLoading.showError(userData?.message ?? "");
             }
           });
         } else {

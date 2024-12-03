@@ -1,3 +1,4 @@
+import 'dart:developer';
 import 'dart:io';
 
 import 'package:flutter/cupertino.dart';
@@ -298,6 +299,47 @@ class taskprovider with ChangeNotifier {
 
     return responseJson;
   }
+
+
+
+  Future<http.Response> AddAGuestviewapi() async {
+    String? url = '$baseUrl/accommodation/${userData?.user?.id.toString()}';
+    log(url);
+    var responseJson;
+    final response = await http.get(Uri.parse(url), headers: headers).timeout(
+      const Duration(seconds: 60),
+      onTimeout: () {
+        throw const SocketException('Something went wrong');
+      },
+    );
+    responseJson = responses(response);
+
+    return responseJson;
+  }
+
+
+
+
+  Future<http.Response> Addmultipalguestapi(String bodyData) async {
+    String? url = '$baseUrl/accommodationStore/${userData?.user?.id.toString()}';
+    print(url);
+    var responseJson;
+    final response = await http
+        .post(Uri.parse(url), body: bodyData, headers: headers)
+        .timeout(
+      const Duration(seconds: 30),
+      onTimeout: () {
+        throw const SocketException('Something went wrong');
+      },
+    );
+    responseJson = responses(response);
+    return responseJson;
+  }
+
+
+
+
+
 
   Future<http.Response> Addtopicap(Map<String, String> bodyData) async {
     String? url = '$baseUrl/saveTopic';
@@ -849,6 +891,26 @@ print("urlurl${url}");
     responseJson = responses(response);
     return responseJson;
   }
+
+
+
+
+  Future<http.Response> deleteguestsapi(String accid) async {
+    String? url = '$baseUrl/accommodationDelete/$accid';
+print("urlurl${url}");
+    var responseJson;
+    final response = await http
+        .post(Uri.parse(url), headers: headers,)
+        .timeout(
+      const Duration(seconds: 60),
+      onTimeout: () {
+        throw const SocketException('Something went wrong');
+      },
+    );
+    responseJson = responses(response);
+    return responseJson;
+  }
+
 
 
 
