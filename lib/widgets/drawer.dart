@@ -685,7 +685,7 @@ class _drawer1State extends State<drawer1> {
                                       // Image.asset("assets/accomo.png",height: 12.w,width: 12.w,color: Colors.orange,fit: BoxFit.cover,),
 
                                       Padding(
-                                        padding: EdgeInsets.all(8.0),
+                                        padding: EdgeInsets.all(4.0),
                                         child: Text(
                                           "Accommodation",
                                           textAlign: TextAlign.center,

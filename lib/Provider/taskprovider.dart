@@ -336,6 +336,22 @@ class taskprovider with ChangeNotifier {
     return responseJson;
   }
 
+  Future<http.Response> editmultipalguestapi(String bodyData,String accomodationid) async {
+    String? url = '$baseUrl/accommodationEdit/$accomodationid';
+    print("To the value${url}");
+    var responseJson;
+    final response = await http
+        .post(Uri.parse(url), body: bodyData, headers: headers)
+        .timeout(
+      const Duration(seconds: 30),
+      onTimeout: () {
+        throw const SocketException('Something went wrong');
+      },
+    );
+    responseJson = responses(response);
+    return responseJson;
+  }
+
 
 
 

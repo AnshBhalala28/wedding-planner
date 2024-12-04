@@ -67,7 +67,7 @@ class _SplashLogoState extends State<SplashLogo> {
             ],
           ),
           Text(
-            'HUBBBLE TECH',
+            'HUBBLE TECH',
             style: TextStyle(
               fontFamily: 'wbold',
               fontSize: 20.sp,

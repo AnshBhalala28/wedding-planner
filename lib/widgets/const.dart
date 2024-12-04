@@ -11,6 +11,7 @@ import 'package:wedding_planner/Modal/ChatSerchModal.dart';
 import 'package:wedding_planner/Modal/CheckListModal.dart';
 import 'package:wedding_planner/Modal/DeleateGuestsModel.dart';
 import 'package:wedding_planner/Modal/DeleateModel.dart';
+import 'package:wedding_planner/Modal/EditGuestModel.dart';
 import 'package:wedding_planner/Modal/EmailSendModel.dart';
 import 'package:wedding_planner/Modal/FavouritelistModal.dart';
 import 'package:wedding_planner/Modal/ForgotpassModal.dart';
@@ -191,6 +192,10 @@ ContractsUploadModel?ContractsUploaddata;
 ViewAccommodationModel?ViewAccommodationdata;
 AddGuestModel?AddGuestdata;
 DeleateGuestsModel1?deleateGuestsdata;
+
+
+
+EditGuestModel?EditGuestdata;
 
 /// color string
 const Color bgcolor = Color(0xffdae0db);
