@@ -259,6 +259,7 @@ class _addchecklistState extends State<addchecklist> {
                           InkWell(
                             onTap: () {
                               addcheckap();
+                              Get.back();
                             },
                             child: Container(
                               alignment: Alignment.center,
@@ -304,7 +305,7 @@ class _addchecklistState extends State<addchecklist> {
     if (_formKey.currentState!.validate()) {
       final Map<String, String> data = {};
       data['title'] = _title.text.trim().toString();
-      data['description'] = 'Done';
+      data['description'] = _desc.text.trim().toString();
       data['category'] = 'Success';
       data['start_time'] = _start.text.trim().toString();
       data['end_time'] = _date.text.trim().toString();
@@ -314,8 +315,7 @@ class _addchecklistState extends State<addchecklist> {
           taskprovider().addchecklistapi(data).then((response) async {
             addchecklistmodal =
                 AddchecklistModal.fromJson(json.decode(response.body));
-            if (response.statusCode == 200 &&
-                addchecklistmodal?.status == "1") {
+            if (response.statusCode == 200 && addchecklistmodal?.status == "1") {
               print("fffd");
               Get.off(Check_list());
             } else {

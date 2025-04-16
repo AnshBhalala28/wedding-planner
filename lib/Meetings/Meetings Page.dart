@@ -1392,7 +1392,6 @@ class _MeetingsPageState extends State<MeetingsPage> {
   viewmeetingapi(String value) {
     final Map<String, String> data = {};
     data['meeting_id'] = value.toString();
-
     print(data);
     checkInternet().then((internet) async {
       if (internet) {
