@@ -5,7 +5,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:html/parser.dart';
 import 'package:sizer/sizer.dart';
-import 'package:wedding_planner/Modal/My_Event_Detials_Modal.dart';
+import 'package:wedding_planner/Modal/MyEventDetailsModal.dart';
 import 'package:wedding_planner/widgets/drawer.dart';
 
 import '../Provider/taskprovider.dart';

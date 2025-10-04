@@ -18,7 +18,7 @@ import 'package:wedding_planner/Modal/ForgotpassModal.dart';
 import 'package:wedding_planner/Modal/FullchatModal.dart';
 import 'package:wedding_planner/Modal/GetcontractsListModel.dart';
 import 'package:wedding_planner/Modal/HomeModal.dart';
-import 'package:wedding_planner/Modal/My_Event_Detials_Modal.dart';
+import 'package:wedding_planner/Modal/MyEventDetailsModal.dart';
 import 'package:wedding_planner/Modal/MybudgetModal.dart';
 import 'package:wedding_planner/Modal/NotificationModal.dart';
 import 'package:wedding_planner/Modal/QuataionRejectModal.dart';
