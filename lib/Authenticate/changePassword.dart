@@ -2,7 +2,6 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:lottie/lottie.dart';
 import 'package:sizer/sizer.dart';
 import 'package:wedding_planner/Authenticate/LoginPage.dart';
 import 'package:wedding_planner/Modal/ChangepassModal.dart';
@@ -54,17 +53,15 @@ class _ChangePasswordState extends State<ChangePassword> {
                     }),
                 // headerwid(text: ""),
                 Container(
-                    height:60.w,
+                    height: 60.w,
                     width: 60.w,
                     decoration: BoxDecoration(
-                        borderRadius: BorderRadius.circular(20.0)
-                    ),
+                        borderRadius: BorderRadius.circular(20.0)),
                     child: ClipRRect(
                         borderRadius: BorderRadius.circular(20.0),
-                        child: Image.asset('assets/newlogo.jpeg')
-                    )
-                  // Lottie.asset('assets/pl.json'),
-                ),
+                        child: Image.asset('assets/newlogo.jpeg'))
+                    // Lottie.asset('assets/pl.json'),
+                    ),
                 // Container(
                 //   height: 30.h,
                 //   width: 100.w,
@@ -97,7 +94,7 @@ class _ChangePasswordState extends State<ChangePassword> {
                         width: 90.w,
                         child: TextFormField(
                           style: TextStyle(
-                            fontSize: isPhone?10.sp:15.sp,
+                            fontSize: isPhone ? 10.sp : 15.sp,
                           ),
                           obscureText: _obscurePassword,
                           controller: _oldpass,
@@ -130,7 +127,8 @@ class _ChangePasswordState extends State<ChangePassword> {
                               icon: Icon(
                                   _obscurePassword
                                       ? Icons.visibility_outlined
-                                      : Icons.visibility_off_outlined,size: 15.sp,
+                                      : Icons.visibility_off_outlined,
+                                  size: 15.sp,
                                   color: Colors.grey),
                               onPressed: () {
                                 setState(() {
@@ -161,7 +159,7 @@ class _ChangePasswordState extends State<ChangePassword> {
                         width: 90.w,
                         child: TextFormField(
                           style: TextStyle(
-                            fontSize: isPhone?10.sp:15.sp,
+                            fontSize: isPhone ? 10.sp : 15.sp,
                           ),
                           obscureText: _obscurePassword1,
                           controller: _newpass,
@@ -194,7 +192,8 @@ class _ChangePasswordState extends State<ChangePassword> {
                               icon: Icon(
                                   _obscurePassword1
                                       ? Icons.visibility_outlined
-                                      : Icons.visibility_off_outlined,size: 15.sp,
+                                      : Icons.visibility_off_outlined,
+                                  size: 15.sp,
                                   color: Colors.grey),
                               onPressed: () {
                                 setState(() {
@@ -225,7 +224,7 @@ class _ChangePasswordState extends State<ChangePassword> {
                         width: 90.w,
                         child: TextFormField(
                           style: TextStyle(
-                            fontSize: isPhone?10.sp:15.sp,
+                            fontSize: isPhone ? 10.sp : 15.sp,
                           ),
                           obscureText: _obscurePassword2,
                           controller: _confpass,
@@ -258,7 +257,8 @@ class _ChangePasswordState extends State<ChangePassword> {
                               icon: Icon(
                                   _obscurePassword2
                                       ? Icons.visibility_outlined
-                                      : Icons.visibility_off_outlined,size: 15.sp,
+                                      : Icons.visibility_off_outlined,
+                                  size: 15.sp,
                                   color: Colors.grey),
                               onPressed: () {
                                 setState(() {

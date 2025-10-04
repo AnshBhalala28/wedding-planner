@@ -491,7 +491,6 @@ class _ViewBookingDetailsPageState extends State<ViewBookingDetailsPage> {
                           height: 1.h,
                         ),
 
-
                         // Row(
                         //   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         //   crossAxisAlignment: CrossAxisAlignment.center,

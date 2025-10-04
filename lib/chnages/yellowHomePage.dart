@@ -4,7 +4,6 @@ import 'dart:io';
 
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:get/get.dart';
 import 'package:intl/intl.dart';
 import 'package:sizer/sizer.dart';
@@ -949,8 +948,7 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
                                                 ?.meetingsByDate?[i].id ??
                                             "");
 
-                                          addmeetttttingdialog();
-
+                                        addmeetttttingdialog();
                                       },
                                       child: Container(
                                         padding: EdgeInsets.symmetric(
@@ -1831,7 +1829,8 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
   }
 
   Widget buildCountdownBox(String label, int value,
-      {required double progress}) { return Column(
+      {required double progress}) {
+    return Column(
       children: [
         Stack(
           alignment: Alignment.center,
@@ -1870,7 +1869,8 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
           ),
         ),
       ],
-    );}
+    );
+  }
 
   Future<void> viewmeetingapi(String meetingId) async {
     final Map<String, String> data = {'meeting_id': meetingId};
@@ -1878,7 +1878,8 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
       if (internet) {
         final response = await taskprovider().viewmeetingapi(data);
         if (response.statusCode == 200) {
-          viewmeetinmodal = ViewMeetinModal.fromJson(json.decode(response.body));
+          viewmeetinmodal =
+              ViewMeetinModal.fromJson(json.decode(response.body));
           if (viewmeetinmodal?.status == 1) {
             print("Data loaded successfully");
           } else {
@@ -2119,5 +2120,4 @@ class _YellowHomeScreenState extends State<YellowHomeScreen> {
       },
     );
   }
-
 }

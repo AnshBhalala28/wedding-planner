@@ -104,7 +104,7 @@ class _ChatlistPageState extends State<ChatlistPage> {
                           callback1: () {
                             scaffoldKey7.currentState?.openDrawer();
                           }),
-                      SizedBox(height: isPhone?2.h:3.5.h),
+                      SizedBox(height: isPhone ? 2.h : 3.5.h),
                       Row(
                         crossAxisAlignment: CrossAxisAlignment.center,
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -351,14 +351,14 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                   vertical: 1.8.h, horizontal: 11.w),
                               alignment: Alignment.center,
                               decoration: BoxDecoration(
-                                  color: sel1 == 1 ? buttoncolor : textfieldcolor,
+                                  color:
+                                      sel1 == 1 ? buttoncolor : textfieldcolor,
                                   borderRadius: BorderRadius.circular(25)),
                               margin: EdgeInsets.symmetric(horizontal: 2.w),
                               child: Column(
                                 crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
-                                  Text(
-                                      'General',
+                                  Text('General',
                                       style: TextStyle(
                                           fontSize: 14.sp,
                                           fontFamily: 'sofi',
@@ -382,7 +382,8 @@ class _ChatlistPageState extends State<ChatlistPage> {
                                   vertical: 1.8.h, horizontal: 11.w),
                               alignment: Alignment.center,
                               decoration: BoxDecoration(
-                                  color: sel1 == 2 ? buttoncolor : textfieldcolor,
+                                  color:
+                                      sel1 == 2 ? buttoncolor : textfieldcolor,
                                   borderRadius: BorderRadius.circular(25)),
                               margin: EdgeInsets.symmetric(horizontal: 2.w),
                               child: Column(
@@ -614,405 +615,375 @@ class _ChatlistPageState extends State<ChatlistPage> {
                       //           )
                       //     :
                       Column(
-                              children: [
-                                SizedBox(height: 2.h),
-                                sel1 == 1
-                                    ? Row(
-                                        children: [
-                                          SizedBox(width: 2.w),
-                                          Text(
-                                            'My Venue ',
-                                            style: TextStyle(
-                                                fontSize: 18.sp,
-                                                fontWeight: FontWeight.bold,
-                                                letterSpacing: 1,
-                                                fontFamily: 'sofi',
-                                                color: Colors.black),
-                                          ),
-                                        ],
-                                      )
-                                    : Container(),
-                                sel1 == 1 ? SizedBox(height: 2.h) : Container(),
-                                sel1 == 1
-                                    ? InkWell(
-                                        onTap: () {
-                                          Get.to(Msg2(
-                                            id: chatlistmodal?.venue?.id,
-                                            name: chatlistmodal?.venue?.name,
-                                            img: chatlistmodal?.venue?.profile,
-                                          ));
-                                        },
-                                        child: Container(
-                                          alignment: Alignment.center,
-                                          padding: EdgeInsets.symmetric(
-                                              horizontal: 3.w, vertical: 1.h),
+                        children: [
+                          SizedBox(height: 2.h),
+                          sel1 == 1
+                              ? Row(
+                                  children: [
+                                    SizedBox(width: 2.w),
+                                    Text(
+                                      'My Venue ',
+                                      style: TextStyle(
+                                          fontSize: 18.sp,
+                                          fontWeight: FontWeight.bold,
+                                          letterSpacing: 1,
+                                          fontFamily: 'sofi',
+                                          color: Colors.black),
+                                    ),
+                                  ],
+                                )
+                              : Container(),
+                          sel1 == 1 ? SizedBox(height: 2.h) : Container(),
+                          sel1 == 1
+                              ? InkWell(
+                                  onTap: () {
+                                    Get.to(Msg2(
+                                      id: chatlistmodal?.venue?.id,
+                                      name: chatlistmodal?.venue?.name,
+                                      img: chatlistmodal?.venue?.profile,
+                                    ));
+                                  },
+                                  child: Container(
+                                    alignment: Alignment.center,
+                                    padding: EdgeInsets.symmetric(
+                                        horizontal: 3.w, vertical: 1.h),
+                                    margin: EdgeInsets.symmetric(vertical: 1.h),
+                                    decoration: BoxDecoration(
+                                      borderRadius: BorderRadius.circular(20),
+                                      color: textfieldcolor,
+                                    ),
+                                    child: Row(
+                                      mainAxisAlignment:
+                                          MainAxisAlignment.spaceBetween,
+                                      crossAxisAlignment:
+                                          CrossAxisAlignment.center,
+                                      children: [
+                                        Container(
                                           margin: EdgeInsets.symmetric(
-                                              vertical: 1.h),
-                                          decoration: BoxDecoration(
+                                              horizontal: 1.w),
+                                          height: 14.w,
+                                          width: 14.w,
+                                          child: ClipRRect(
                                             borderRadius:
-                                                BorderRadius.circular(20),
-                                            color: textfieldcolor,
+                                                BorderRadius.circular(90),
+                                            child: CachedNetworkImage(
+                                              fit: BoxFit.cover,
+                                              imageUrl: chatlistmodal
+                                                      ?.venue?.profile ??
+                                                  "",
+                                              progressIndicatorBuilder: (context,
+                                                      url, progress) =>
+                                                  Center(
+                                                      child:
+                                                          CircularProgressIndicator()),
+                                              errorWidget:
+                                                  (context, url, error) =>
+                                                      Image.asset(
+                                                'assets/user.png',
+                                                color: Colors.black,
+                                              ),
+                                            ),
                                           ),
-                                          child: Row(
-                                            mainAxisAlignment:
-                                                MainAxisAlignment.spaceBetween,
-                                            crossAxisAlignment:
-                                                CrossAxisAlignment.center,
-                                            children: [
-                                              Container(
-                                                margin: EdgeInsets.symmetric(
-                                                    horizontal: 1.w),
-                                                height: 14.w,
-                                                width: 14.w,
-                                                child: ClipRRect(
-                                                  borderRadius:
-                                                      BorderRadius.circular(90),
-                                                  child: CachedNetworkImage(
-                                                    fit: BoxFit.cover,
-                                                    imageUrl: chatlistmodal
-                                                            ?.venue?.profile ??
-                                                        "",
-                                                    progressIndicatorBuilder:
-                                                        (context, url,
-                                                                progress) =>
-                                                            Center(
-                                                                child:
-                                                                    CircularProgressIndicator()),
-                                                    errorWidget:
-                                                        (context, url, error) =>
-                                                            Image.asset(
-                                                      'assets/user.png',
-                                                      color: Colors.black,
+                                        ),
+                                        SizedBox(
+                                          width: 3.w,
+                                        ),
+                                        Column(
+                                          crossAxisAlignment:
+                                              CrossAxisAlignment.start,
+                                          mainAxisAlignment:
+                                              MainAxisAlignment.center,
+                                          children: [
+                                            Container(
+                                              width: 68.w,
+                                              child: Row(
+                                                crossAxisAlignment:
+                                                    CrossAxisAlignment.center,
+                                                mainAxisAlignment:
+                                                    MainAxisAlignment
+                                                        .spaceBetween,
+                                                children: [
+                                                  Text(
+                                                    chatlistmodal?.venue
+                                                                    ?.name ==
+                                                                "" ||
+                                                            chatlistmodal?.venue
+                                                                    ?.name ==
+                                                                null
+                                                        ? "N/A"
+                                                        : chatlistmodal
+                                                                ?.venue?.name ??
+                                                            "",
+                                                    style: TextStyle(
+                                                        fontSize: 16.sp,
+                                                        fontWeight:
+                                                            FontWeight.bold,
+                                                        letterSpacing: 1,
+                                                        fontFamily: 'sofi',
+                                                        color: Colors.black),
+                                                  ),
+                                                  Text(
+                                                    chatlistmodal?.venue
+                                                                ?.lastChatMessageInfo ==
+                                                            null
+                                                        ? "N/A"
+                                                        : DateFormat('HH:mm')
+                                                            .format(DateTime.parse(
+                                                                chatlistmodal
+                                                                        ?.venue
+                                                                        ?.lastChatMessageInfo
+                                                                        ?.createdAt ??
+                                                                    "N/A")),
+                                                    style: TextStyle(
+                                                        fontSize: 10.sp,
+                                                        fontWeight:
+                                                            FontWeight.w400,
+                                                        fontFamily: 'soi',
+                                                        color: Colors.black),
+                                                  ),
+                                                ],
+                                              ),
+                                            ),
+                                            SizedBox(
+                                              height: 0.5.h,
+                                            ),
+                                            SizedBox(
+                                              width: 52.w,
+                                              child: Text(
+                                                chatlistmodal?.venue
+                                                            ?.lastChatMessageInfo ==
+                                                        null
+                                                    ? "N/A"
+                                                    : chatlistmodal
+                                                                ?.venue
+                                                                ?.lastChatMessageInfo
+                                                                ?.messageType ==
+                                                            "2"
+                                                        ? "Image"
+                                                        : chatlistmodal
+                                                                    ?.venue
+                                                                    ?.lastChatMessageInfo
+                                                                    ?.messageType ==
+                                                                "3"
+                                                            ? "Video"
+                                                            : chatlistmodal
+                                                                        ?.venue
+                                                                        ?.lastChatMessageInfo
+                                                                        ?.messageType ==
+                                                                    "4"
+                                                                ? "File"
+                                                                : chatlistmodal
+                                                                        ?.venue
+                                                                        ?.lastChatMessageInfo
+                                                                        ?.message ??
+                                                                    "N/A",
+                                                maxLines: 2,
+                                                style: TextStyle(
+                                                    fontSize: 12.sp,
+                                                    fontWeight: FontWeight.w500,
+                                                    fontFamily: 'soi',
+                                                    color: Colors.black54),
+                                              ),
+                                            )
+                                          ],
+                                        ),
+                                        // SizedBox(
+                                        //   width: 3.w,
+                                        // ),
+                                      ],
+                                    ),
+                                  ),
+                                )
+                              : Container(),
+                          sel1 == 1 ? SizedBox(height: 1.h) : Container(),
+                          sel1 == 1
+                              ? Padding(
+                                  padding:
+                                      EdgeInsets.symmetric(horizontal: 2.w),
+                                  child: Divider(color: Colors.black87),
+                                )
+                              : Container(),
+                          sel1 == 1
+                              ? Container()
+                              : threadlist?.data?.topicDetails?.length == 0
+                                  ? Container(
+                                      height: 60.h,
+                                      alignment: Alignment.center,
+                                      child: Text(
+                                        'No Threads Available',
+                                        textAlign: TextAlign.center,
+                                        style: TextStyle(
+                                            fontSize: 16.sp,
+                                            fontWeight: FontWeight.bold,
+                                            letterSpacing: 1,
+                                            fontFamily: 'sofi',
+                                            color: Colors.black),
+                                      ),
+                                    )
+                                  : Column(
+                                      children: [
+                                        for (int index = 0;
+                                            index <
+                                                (threadlist?.data?.topicDetails
+                                                        ?.length ??
+                                                    0);
+                                            index++) ...[
+                                          Container(
+                                            padding: EdgeInsets.symmetric(
+                                                horizontal: 3.w, vertical: 1.h),
+                                            margin: EdgeInsets.symmetric(
+                                                vertical: 1.h),
+                                            decoration: BoxDecoration(
+                                              borderRadius:
+                                                  BorderRadius.circular(20),
+                                              color: textfieldcolor,
+                                            ),
+                                            child: Row(
+                                              mainAxisAlignment:
+                                                  MainAxisAlignment
+                                                      .spaceBetween,
+                                              crossAxisAlignment:
+                                                  CrossAxisAlignment.center,
+                                              children: [
+                                                Container(
+                                                  margin: EdgeInsets.symmetric(
+                                                      horizontal: 1.w),
+                                                  height: 7.h,
+                                                  width: 15.w,
+                                                  child: ClipRRect(
+                                                    borderRadius:
+                                                        BorderRadius.circular(
+                                                            90),
+                                                    child: CachedNetworkImage(
+                                                      fit: BoxFit.cover,
+                                                      imageUrl: threadlist
+                                                              ?.data
+                                                              ?.topicDetails?[
+                                                                  index]
+                                                              .memberProfile
+                                                              ?.profile ??
+                                                          "",
+                                                      progressIndicatorBuilder:
+                                                          (context, url,
+                                                                  progress) =>
+                                                              CircularProgressIndicator(),
+                                                      errorWidget: (context,
+                                                              url, error) =>
+                                                          Image.asset(
+                                                        'assets/user.png',
+                                                        color: Colors.black,
+                                                      ),
                                                     ),
                                                   ),
                                                 ),
-                                              ),
-                                              SizedBox(
-                                                width: 3.w,
-                                              ),
-                                              Column(
-                                                crossAxisAlignment:
-                                                    CrossAxisAlignment.start,
-                                                mainAxisAlignment:
-                                                    MainAxisAlignment.center,
-                                                children: [
-                                                  Container(
-                                                    width: 68.w,
-                                                    child: Row(
+                                                Row(
+                                                  children: [
+                                                    Column(
                                                       crossAxisAlignment:
                                                           CrossAxisAlignment
-                                                              .center,
+                                                              .start,
                                                       mainAxisAlignment:
                                                           MainAxisAlignment
-                                                              .spaceBetween,
+                                                              .start,
                                                       children: [
-                                                        Text(
-                                                          chatlistmodal?.venue
-                                                                          ?.name ==
-                                                                      "" ||
-                                                                  chatlistmodal
-                                                                          ?.venue
-                                                                          ?.name ==
-                                                                      null
-                                                              ? "N/A"
-                                                              : chatlistmodal
-                                                                      ?.venue
-                                                                      ?.name ??
-                                                                  "",
-                                                          style: TextStyle(
-                                                              fontSize: 16.sp,
-                                                              fontWeight:
-                                                                  FontWeight
-                                                                      .bold,
-                                                              letterSpacing: 1,
-                                                              fontFamily:
-                                                                  'sofi',
-                                                              color:
-                                                                  Colors.black),
+                                                        Container(
+                                                          width: 60.w,
+                                                          child: Text(
+                                                            threadlist
+                                                                    ?.data
+                                                                    ?.topicDetails?[
+                                                                        index]
+                                                                    .topicTitle ??
+                                                                "",
+                                                            style: TextStyle(
+                                                                fontSize: 16.sp,
+                                                                fontWeight:
+                                                                    FontWeight
+                                                                        .bold,
+                                                                letterSpacing:
+                                                                    1,
+                                                                fontFamily:
+                                                                    'sofi',
+                                                                color: Colors
+                                                                    .black),
+                                                          ),
                                                         ),
-                                                        Text(
-                                                          chatlistmodal?.venue
-                                                                      ?.lastChatMessageInfo ==
-                                                                  null
-                                                              ? "N/A"
-                                                              : DateFormat(
-                                                                      'HH:mm')
-                                                                  .format(DateTime.parse(chatlistmodal
-                                                                          ?.venue
-                                                                          ?.lastChatMessageInfo
-                                                                          ?.createdAt ??
-                                                                      "N/A")),
-                                                          style: TextStyle(
-                                                              fontSize: 10.sp,
-                                                              fontWeight:
-                                                                  FontWeight
-                                                                      .w400,
-                                                              fontFamily: 'soi',
-                                                              color:
-                                                                  Colors.black),
+                                                        SizedBox(
+                                                          height: 1.h,
                                                         ),
+                                                        SizedBox(
+                                                          width: 60.w,
+                                                          child: Text(
+                                                            threadlist
+                                                                    ?.data
+                                                                    ?.topicDetails?[
+                                                                        index]
+                                                                    .memberProfile
+                                                                    ?.name ??
+                                                                "",
+                                                            maxLines: 2,
+                                                            style: TextStyle(
+                                                                fontSize: 12.sp,
+                                                                fontWeight:
+                                                                    FontWeight
+                                                                        .w500,
+                                                                fontFamily:
+                                                                    'sofi',
+                                                                color: Colors
+                                                                    .black54),
+                                                          ),
+                                                        )
                                                       ],
                                                     ),
-                                                  ),
-                                                  SizedBox(
-                                                    height: 0.5.h,
-                                                  ),
-                                                  SizedBox(
-                                                    width: 52.w,
-                                                    child: Text(
-                                                      chatlistmodal?.venue
-                                                                  ?.lastChatMessageInfo ==
-                                                              null
-                                                          ? "N/A"
-                                                          : chatlistmodal
-                                                                      ?.venue
-                                                                      ?.lastChatMessageInfo
-                                                                      ?.messageType ==
-                                                                  "2"
-                                                              ? "Image"
-                                                              : chatlistmodal
-                                                                          ?.venue
-                                                                          ?.lastChatMessageInfo
-                                                                          ?.messageType ==
-                                                                      "3"
-                                                                  ? "Video"
-                                                                  : chatlistmodal
-                                                                              ?.venue
-                                                                              ?.lastChatMessageInfo
-                                                                              ?.messageType ==
-                                                                          "4"
-                                                                      ? "File"
-                                                                      : chatlistmodal
-                                                                              ?.venue
-                                                                              ?.lastChatMessageInfo
-                                                                              ?.message ??
-                                                                          "N/A",
-                                                      maxLines: 2,
-                                                      style: TextStyle(
-                                                          fontSize: 12.sp,
-                                                          fontWeight:
-                                                              FontWeight.w500,
-                                                          fontFamily: 'soi',
-                                                          color:
-                                                              Colors.black54),
-                                                    ),
-                                                  )
-                                                ],
-                                              ),
-                                              // SizedBox(
-                                              //   width: 3.w,
-                                              // ),
-                                            ],
-                                          ),
-                                        ),
-                                      )
-                                    : Container(),
-                                sel1 == 1 ? SizedBox(height: 1.h) : Container(),
-                                sel1 == 1
-                                    ? Padding(
-                                        padding: EdgeInsets.symmetric(
-                                            horizontal: 2.w),
-                                        child: Divider(color: Colors.black87),
-                                      )
-                                    : Container(),
-                                sel1 == 1
-                                    ? Container()
-                                    : threadlist?.data?.topicDetails?.length ==
-                                            0
-                                        ? Container(
-                                            height: 60.h,
-                                            alignment: Alignment.center,
-                                            child: Text(
-                                              'No Threads Available',
-                                              textAlign: TextAlign.center,
-                                              style: TextStyle(
-                                                  fontSize: 16.sp,
-                                                  fontWeight: FontWeight.bold,
-                                                  letterSpacing: 1,
-                                                  fontFamily: 'sofi',
-                                                  color: Colors.black),
-                                            ),
-                                          )
-                                        : Column(
-                                            children: [
-                                              for (int index = 0;
-                                                  index <
-                                                      (threadlist
+                                                    InkWell(
+                                                      onTap: () {
+                                                        Get.to(ThreadPage(
+                                                          id: threadlist
                                                               ?.data
-                                                              ?.topicDetails
-                                                              ?.length ??
-                                                          0);
-                                                  index++) ...[
-                                                Container(
-                                                  padding: EdgeInsets.symmetric(
-                                                      horizontal: 3.w,
-                                                      vertical: 1.h),
-                                                  margin: EdgeInsets.symmetric(
-                                                      vertical: 1.h),
-                                                  decoration: BoxDecoration(
-                                                    borderRadius:
-                                                        BorderRadius.circular(
-                                                            20),
-                                                    color: textfieldcolor,
-                                                  ),
-                                                  child: Row(
-                                                    mainAxisAlignment:
-                                                        MainAxisAlignment
-                                                            .spaceBetween,
-                                                    crossAxisAlignment:
-                                                        CrossAxisAlignment
-                                                            .center,
-                                                    children: [
-                                                      Container(
-                                                        margin: EdgeInsets
-                                                            .symmetric(
-                                                                horizontal:
-                                                                    1.w),
-                                                        height: 7.h,
-                                                        width: 15.w,
-                                                        child: ClipRRect(
-                                                          borderRadius:
-                                                              BorderRadius
-                                                                  .circular(90),
-                                                          child:
-                                                              CachedNetworkImage(
-                                                            fit: BoxFit.cover,
-                                                            imageUrl: threadlist
-                                                                    ?.data
-                                                                    ?.topicDetails?[
-                                                                        index]
-                                                                    .memberProfile
-                                                                    ?.profile ??
-                                                                "",
-                                                            progressIndicatorBuilder:
-                                                                (context, url,
-                                                                        progress) =>
-                                                                    CircularProgressIndicator(),
-                                                            errorWidget:
-                                                                (context, url,
-                                                                        error) =>
-                                                                    Image.asset(
-                                                              'assets/user.png',
-                                                              color:
-                                                                  Colors.black,
-                                                            ),
-                                                          ),
+                                                              ?.topicDetails?[
+                                                                  index]
+                                                              .id,
+                                                          name: threadlist
+                                                              ?.data
+                                                              ?.topicDetails?[
+                                                                  index]
+                                                              .topicTitle,
+                                                          img: threadlist
+                                                              ?.data
+                                                              ?.topicDetails?[
+                                                                  index]
+                                                              .memberProfile
+                                                              ?.profile,
+                                                        ));
+                                                      },
+                                                      child: Container(
+                                                        padding: EdgeInsets.all(
+                                                            5.sp),
+                                                        decoration: BoxDecoration(
+                                                            borderRadius:
+                                                                BorderRadius
+                                                                    .circular(
+                                                                        8),
+                                                            color: buttoncolor),
+                                                        child: Image.asset(
+                                                          "assets/bottom/5.png",
+                                                          height: 2.5.h,
+                                                          width: 5.w,
+                                                          color: Colors.white,
                                                         ),
                                                       ),
-                                                      Row(
-                                                        children: [
-                                                          Column(
-                                                            crossAxisAlignment:
-                                                                CrossAxisAlignment
-                                                                    .start,
-                                                            mainAxisAlignment:
-                                                                MainAxisAlignment
-                                                                    .start,
-                                                            children: [
-                                                              Container(
-                                                                width: 60.w,
-                                                                child: Text(
-                                                                  threadlist
-                                                                          ?.data
-                                                                          ?.topicDetails?[
-                                                                              index]
-                                                                          .topicTitle ??
-                                                                      "",
-                                                                  style: TextStyle(
-                                                                      fontSize:
-                                                                          16.sp,
-                                                                      fontWeight:
-                                                                          FontWeight
-                                                                              .bold,
-                                                                      letterSpacing:
-                                                                          1,
-                                                                      fontFamily:
-                                                                          'sofi',
-                                                                      color: Colors
-                                                                          .black),
-                                                                ),
-                                                              ),
-                                                              SizedBox(
-                                                                height: 1.h,
-                                                              ),
-                                                              SizedBox(
-                                                                width: 60.w,
-                                                                child: Text(
-                                                                  threadlist
-                                                                          ?.data
-                                                                          ?.topicDetails?[
-                                                                              index]
-                                                                          .memberProfile
-                                                                          ?.name ??
-                                                                      "",
-                                                                  maxLines: 2,
-                                                                  style: TextStyle(
-                                                                      fontSize:
-                                                                          12.sp,
-                                                                      fontWeight:
-                                                                          FontWeight
-                                                                              .w500,
-                                                                      fontFamily:
-                                                                          'sofi',
-                                                                      color: Colors
-                                                                          .black54),
-                                                                ),
-                                                              )
-                                                            ],
-                                                          ),
-                                                          InkWell(
-                                                            onTap: () {
-                                                              Get.to(ThreadPage(
-                                                                id: threadlist
-                                                                    ?.data
-                                                                    ?.topicDetails?[
-                                                                        index]
-                                                                    .id,
-                                                                name: threadlist
-                                                                    ?.data
-                                                                    ?.topicDetails?[
-                                                                        index]
-                                                                    .topicTitle,
-                                                                img: threadlist
-                                                                    ?.data
-                                                                    ?.topicDetails?[
-                                                                        index]
-                                                                    .memberProfile
-                                                                    ?.profile,
-                                                              ));
-                                                            },
-                                                            child: Container(
-                                                              padding:
-                                                                  EdgeInsets
-                                                                      .all(
-                                                                          5.sp),
-                                                              decoration: BoxDecoration(
-                                                                  borderRadius:
-                                                                      BorderRadius
-                                                                          .circular(
-                                                                              8),
-                                                                  color:buttoncolor),
-                                                              child:
-                                                                  Image.asset(
-                                                                "assets/bottom/5.png",
-                                                                height: 2.5.h,
-                                                                width: 5.w,
-                                                                color: Colors
-                                                                    .white,
-                                                              ),
-                                                            ),
-                                                          ),
-                                                        ],
-                                                      ),
-                                                    ],
-                                                  ),
-                                                )
-                                              ]
-                                            ],
-                                          ),
-                                SizedBox(height: 1.h),
-                              ],
-                            ),
+                                                    ),
+                                                  ],
+                                                ),
+                                              ],
+                                            ),
+                                          )
+                                        ]
+                                      ],
+                                    ),
+                          SizedBox(height: 1.h),
+                        ],
+                      ),
                       SizedBox(
                         height: 10.h,
                       ),
@@ -1070,8 +1041,8 @@ class _ChatlistPageState extends State<ChatlistPage> {
         style: TextStyle(color: Colors.black, fontFamily: 'Meta1'),
         decoration: InputDecoration(
           border: InputBorder.none,
-          prefixIcon: Icon(CupertinoIcons.search,size: 15.sp,
-              color: Colors.black.withOpacity(0.65)),
+          prefixIcon: Icon(CupertinoIcons.search,
+              size: 15.sp, color: Colors.black.withOpacity(0.65)),
           hintText: 'Search',
           hintStyle: TextStyle(
               color: Colors.black.withOpacity(0.65), fontFamily: 'Meta1'),

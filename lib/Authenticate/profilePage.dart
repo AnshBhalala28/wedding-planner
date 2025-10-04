@@ -65,12 +65,14 @@ class _MyProfileState extends State<MyProfile> {
             ? Container()
             : Container(
                 decoration: BoxDecoration(
-                    image:  DecorationImage(
-                  image: isPhone?AssetImage(
-                    'assets/profile.png',
-                  ):AssetImage(
-                    'assets/profile.png',
-                  ),
+                    image: DecorationImage(
+                  image: isPhone
+                      ? AssetImage(
+                          'assets/profile.png',
+                        )
+                      : AssetImage(
+                          'assets/profile.png',
+                        ),
                   fit: BoxFit.cover,
                 )),
                 padding: EdgeInsets.symmetric(horizontal: 3.w),
@@ -316,54 +318,63 @@ class _MyProfileState extends State<MyProfile> {
                         Column(
                           mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                           children: [
-                            SizedBox(height: isPhone?0.h:2.h,),
-                            userprofile?.userDetails?.groomName
-                                ==
-                                null||userprofile?.userDetails?.groomName
-                                ==
-                                ""?Container():Row(
-                              mainAxisAlignment: MainAxisAlignment.center,
-                              children: [
-                                Text(
-                                    "Groom : " +
-                                        ((userprofile?.userDetails?.groomName
-                                                         ==
-                                                    null ||
-                                                userprofile?.userDetails?.groomName
-                                                         ==
-                                                    "")
-                                            ? homemodal?.events?.companyNames?.length==0 ?"N/A":(homemodal?.events
-                                            ?.companyNames?[0])
-                                            .toString()
-                                            : (userprofile?.userDetails?.groomName)
-                                                .toString()),
-                                    style: header1),
-                              ],
+                            SizedBox(
+                              height: isPhone ? 0.h : 2.h,
                             ),
+                            userprofile?.userDetails?.groomName == null ||
+                                    userprofile?.userDetails?.groomName == ""
+                                ? Container()
+                                : Row(
+                                    mainAxisAlignment: MainAxisAlignment.center,
+                                    children: [
+                                      Text(
+                                          "Groom : " +
+                                              ((userprofile?.userDetails
+                                                              ?.groomName ==
+                                                          null ||
+                                                      userprofile?.userDetails
+                                                              ?.groomName ==
+                                                          "")
+                                                  ? homemodal
+                                                              ?.events
+                                                              ?.companyNames
+                                                              ?.length ==
+                                                          0
+                                                      ? "N/A"
+                                                      : (homemodal?.events
+                                                                  ?.companyNames?[
+                                                              0])
+                                                          .toString()
+                                                  : (userprofile?.userDetails
+                                                          ?.groomName)
+                                                      .toString()),
+                                          style: header1),
+                                    ],
+                                  ),
                             SizedBox(
                               height: 1.h,
                             ),
-                            userprofile?.userDetails?.brideName
-                                ==
-                                null||userprofile?.userDetails?.brideName
-                                ==
-                                ""?Container():Row(
-                              mainAxisAlignment: MainAxisAlignment.center,
-                              children: [
-                                Text(
-                                    "Bride : " +
-                                        ((userprofile?.userDetails?.brideName
-                                                         ==
-                                                    null ||
-                                                userprofile?.userDetails?.brideName
-                                                         ==
-                                                    "")
-                                            ? "N/A"
-                                            : (userprofile?.userDetails?.brideName)
-                                                .toString()),
-                                    style: header1),
-                              ],
-                            ),
+                            userprofile?.userDetails?.brideName == null ||
+                                    userprofile?.userDetails?.brideName == ""
+                                ? Container()
+                                : Row(
+                                    mainAxisAlignment: MainAxisAlignment.center,
+                                    children: [
+                                      Text(
+                                          "Bride : " +
+                                              ((userprofile?.userDetails
+                                                              ?.brideName ==
+                                                          null ||
+                                                      userprofile?.userDetails
+                                                              ?.brideName ==
+                                                          "")
+                                                  ? "N/A"
+                                                  : (userprofile?.userDetails
+                                                          ?.brideName)
+                                                      .toString()),
+                                          style: header1),
+                                    ],
+                                  ),
                             SizedBox(
                               height: 1.h,
                             ),
@@ -606,8 +617,7 @@ class _MyProfileState extends State<MyProfile> {
                                       decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(7),
-                                          color: buttoncolor
-                                      ),
+                                          color: buttoncolor),
                                       child: Icon(
                                         CupertinoIcons.home,
                                         color: Colors.white,

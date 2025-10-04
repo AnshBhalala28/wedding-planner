@@ -4,7 +4,7 @@
 
 list(APPEND FLUTTER_PLUGIN_LIST
   file_selector_windows
-  modal_progress_hud_nsn
+  flutter_inappwebview_windows
   syncfusion_pdfviewer_windows
   url_launcher_windows
 )

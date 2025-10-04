@@ -47,21 +47,21 @@ class Data {
 
   Data(
       {this.id,
-        this.supplierId,
-        this.venueId,
-        this.bridegroomId,
-        this.categoryId,
-        this.uploadedBy,
-        this.contactTitle,
-        this.contractFile,
-        this.contractDate,
-        this.contractDesc,
-        this.contractAmount,
-        this.createdAt,
-        this.supplierName,
-        this.supplierEmail,
-        this.venueName,
-        this.venueEmail});
+      this.supplierId,
+      this.venueId,
+      this.bridegroomId,
+      this.categoryId,
+      this.uploadedBy,
+      this.contactTitle,
+      this.contractFile,
+      this.contractDate,
+      this.contractDesc,
+      this.contractAmount,
+      this.createdAt,
+      this.supplierName,
+      this.supplierEmail,
+      this.venueName,
+      this.venueEmail});
 
   Data.fromJson(Map<String, dynamic> json) {
     id = json['id'];

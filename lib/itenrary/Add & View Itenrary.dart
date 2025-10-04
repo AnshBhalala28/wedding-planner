@@ -133,8 +133,10 @@ class _AddViewItenraryState extends State<AddViewItenrary> {
                                     ),
                                     SizedBox(height: 1.h),
                                     Row(
-                                      mainAxisAlignment:MainAxisAlignment.center,
-                                      crossAxisAlignment:CrossAxisAlignment.center,
+                                      mainAxisAlignment:
+                                          MainAxisAlignment.center,
+                                      crossAxisAlignment:
+                                          CrossAxisAlignment.center,
                                       children: [
                                         SizedBox(width: 2.7.w),
                                         Text(

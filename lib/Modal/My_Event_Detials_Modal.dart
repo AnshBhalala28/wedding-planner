@@ -201,7 +201,6 @@ class EventDetails {
   }
 }
 
-
 class TeamMembers {
   String? id;
   String? fullName;

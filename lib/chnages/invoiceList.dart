@@ -169,7 +169,8 @@ class _InvoiceListState extends State<InvoiceList> {
                                     color: Colors.white),
                                 child: Row(
                                   crossAxisAlignment: CrossAxisAlignment.start,
-                                  mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                                  mainAxisAlignment:
+                                      MainAxisAlignment.spaceBetween,
                                   children: [
                                     Container(
                                       margin:
@@ -424,7 +425,8 @@ class _InvoiceListState extends State<InvoiceList> {
           ),
           border: InputBorder.none,
           hintText: 'Search',
-          hintStyle: TextStyle( color: Colors.black.withOpacity(0.65), fontFamily: 'get'),
+          hintStyle: TextStyle(
+              color: Colors.black.withOpacity(0.65), fontFamily: 'get'),
         ),
       ),
     );

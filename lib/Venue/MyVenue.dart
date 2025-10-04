@@ -1,9 +1,8 @@
 import 'dart:convert';
+
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
 import 'package:sizer/sizer.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:wedding_planner/Modal/VenuedetailModal.dart';
@@ -36,7 +35,6 @@ List HotelIm = [
 
 int ind = 0;
 
-
 void _makePhoneCall(String phoneNumber) async {
   final Uri launchUri = Uri(
     scheme: 'tel',
@@ -44,6 +42,7 @@ void _makePhoneCall(String phoneNumber) async {
   );
   await launchUrl(launchUri);
 }
+
 class _VenueViewState extends State<VenueView> {
   @override
   void initState() {
@@ -80,9 +79,11 @@ class _VenueViewState extends State<VenueView> {
                             SizedBox(
                               height: 6.h,
                             ),
-                            header( text: "Venue Profile",callback1: () {scaffoldKey27.currentState?.openDrawer();
-                            }
-                            ),
+                            header(
+                                text: "Venue Profile",
+                                callback1: () {
+                                  scaffoldKey27.currentState?.openDrawer();
+                                }),
                             SizedBox(height: 1.h),
                             Container(
                               height: 26.w,
@@ -91,7 +92,8 @@ class _VenueViewState extends State<VenueView> {
                                 borderRadius: BorderRadius.circular(12),
                                 child: CachedNetworkImage(
                                   fit: BoxFit.cover,
-                                  imageUrl:  venuedetail?.venueDetails?.profile ?? "",
+                                  imageUrl:
+                                      venuedetail?.venueDetails?.profile ?? "",
                                   progressIndicatorBuilder:
                                       (context, url, progress) =>
                                           CircularProgressIndicator(),
@@ -106,9 +108,11 @@ class _VenueViewState extends State<VenueView> {
                             Stack(
                               children: [
                                 Padding(
-                                  padding: EdgeInsets.symmetric(horizontal: 2.w),
+                                  padding:
+                                      EdgeInsets.symmetric(horizontal: 2.w),
                                   child: Column(
-                                    crossAxisAlignment: CrossAxisAlignment.center,
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.center,
                                     mainAxisAlignment: MainAxisAlignment.center,
                                     children: [
                                       SizedBox(height: 1.5.h),
@@ -126,37 +130,45 @@ class _VenueViewState extends State<VenueView> {
                                             children: [
                                               Row(
                                                 mainAxisAlignment:
-                                                    MainAxisAlignment.spaceBetween,
+                                                    MainAxisAlignment
+                                                        .spaceBetween,
                                                 crossAxisAlignment:
                                                     CrossAxisAlignment.center,
                                                 children: [
                                                   Container(
                                                     width: 90.w,
                                                     height: 10.h,
-                                                    padding:
-                                                        EdgeInsets.only(left: 2.w),
+                                                    padding: EdgeInsets.only(
+                                                        left: 2.w),
                                                     decoration: BoxDecoration(
                                                       borderRadius:
-                                                          BorderRadius.circular(15),
+                                                          BorderRadius.circular(
+                                                              15),
                                                       color: textfieldcolor,
                                                     ),
                                                     child: Row(
                                                       mainAxisAlignment:
-                                                          MainAxisAlignment.start,
+                                                          MainAxisAlignment
+                                                              .start,
                                                       crossAxisAlignment:
-                                                          CrossAxisAlignment.center,
+                                                          CrossAxisAlignment
+                                                              .center,
                                                       children: [
                                                         Container(
                                                           padding:
-                                                              EdgeInsets.all(3.w),
+                                                              EdgeInsets.all(
+                                                                  3.w),
                                                           decoration: BoxDecoration(
                                                               borderRadius:
                                                                   BorderRadius
-                                                                      .circular(7),
-                                                              color: buttoncolor),
+                                                                      .circular(
+                                                                          7),
+                                                              color:
+                                                                  buttoncolor),
                                                           child: Icon(
                                                             Icons.person,
-                                                            color: textfieldcolor,
+                                                            color:
+                                                                textfieldcolor,
                                                             size: 15.sp,
                                                           ),
                                                         ),
@@ -172,26 +184,26 @@ class _VenueViewState extends State<VenueView> {
                                                             Text(
                                                               'Venue Name : ',
                                                               style: TextStyle(
-                                                                  fontSize: 15.sp,
+                                                                  fontSize:
+                                                                      15.sp,
                                                                   color:
-                                                                  buttoncolor,
+                                                                      buttoncolor,
                                                                   fontFamily:
                                                                       'sofi',
-                                                                  letterSpacing: 1,
+                                                                  letterSpacing:
+                                                                      1,
                                                                   fontWeight:
                                                                       FontWeight
                                                                           .bold),
                                                             ),
-                                                            SizedBox(height: 0.5.h),
+                                                            SizedBox(
+                                                                height: 0.5.h),
                                                             SizedBox(
                                                               width: 52.w,
                                                               child: Text(
-                                                                venuedetail?.venueDetails
-                                                                                ?.vName ==
+                                                                venuedetail?.venueDetails?.vName ==
                                                                             "" ||
-                                                                        venuedetail
-                                                                                ?.venueDetails
-                                                                                ?.vName ==
+                                                                        venuedetail?.venueDetails?.vName ==
                                                                             null
                                                                     ? "N/A"
                                                                     : venuedetail
@@ -199,7 +211,8 @@ class _VenueViewState extends State<VenueView> {
                                                                             ?.vName ??
                                                                         "",
                                                                 style: TextStyle(
-                                                                    fontSize: 13.sp,
+                                                                    fontSize:
+                                                                        13.sp,
                                                                     color: Colors
                                                                         .black
                                                                         .withOpacity(
@@ -249,7 +262,8 @@ class _VenueViewState extends State<VenueView> {
                                                   padding: EdgeInsets.all(3.w),
                                                   decoration: BoxDecoration(
                                                       borderRadius:
-                                                          BorderRadius.circular(7),
+                                                          BorderRadius.circular(
+                                                              7),
                                                       color: buttoncolor),
                                                   child: Icon(
                                                     CupertinoIcons.mail,
@@ -293,11 +307,13 @@ class _VenueViewState extends State<VenueView> {
                                                         style: TextStyle(
                                                             fontSize: 13.sp,
                                                             color: Colors.black
-                                                                .withOpacity(0.8),
+                                                                .withOpacity(
+                                                                    0.8),
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
                                                             fontWeight:
-                                                                FontWeight.bold),
+                                                                FontWeight
+                                                                    .bold),
                                                       ),
                                                     ),
                                                   ],
@@ -309,14 +325,16 @@ class _VenueViewState extends State<VenueView> {
                                       ),
                                       SizedBox(height: 1.5.h),
                                       Row(
-                                        mainAxisAlignment: MainAxisAlignment.start,
+                                        mainAxisAlignment:
+                                            MainAxisAlignment.start,
                                         crossAxisAlignment:
                                             CrossAxisAlignment.start,
                                         children: [
                                           Container(
                                             width: 90.w,
                                             height: 10.h,
-                                            padding: EdgeInsets.only(left: 2.15.w),
+                                            padding:
+                                                EdgeInsets.only(left: 2.15.w),
                                             decoration: BoxDecoration(
                                               borderRadius:
                                                   BorderRadius.circular(15),
@@ -330,7 +348,8 @@ class _VenueViewState extends State<VenueView> {
                                                   padding: EdgeInsets.all(3.w),
                                                   decoration: BoxDecoration(
                                                       borderRadius:
-                                                          BorderRadius.circular(7),
+                                                          BorderRadius.circular(
+                                                              7),
                                                       color: buttoncolor),
                                                   child: Icon(
                                                     Icons.home,
@@ -387,15 +406,19 @@ class _VenueViewState extends State<VenueView> {
                                       ),
                                       SizedBox(height: 1.5.h),
                                       Row(
-                                        mainAxisAlignment: MainAxisAlignment.start,
-                                        crossAxisAlignment: CrossAxisAlignment.start,
+                                        mainAxisAlignment:
+                                            MainAxisAlignment.start,
+                                        crossAxisAlignment:
+                                            CrossAxisAlignment.start,
                                         children: [
                                           Container(
                                             width: 90.w,
                                             height: 10.h,
-                                            padding: EdgeInsets.only(left: 2.15.w),
+                                            padding:
+                                                EdgeInsets.only(left: 2.15.w),
                                             decoration: BoxDecoration(
-                                              borderRadius: BorderRadius.circular(15),
+                                              borderRadius:
+                                                  BorderRadius.circular(15),
                                               color: textfieldcolor,
                                             ),
                                             child: Row(
@@ -403,7 +426,9 @@ class _VenueViewState extends State<VenueView> {
                                                 Container(
                                                   padding: EdgeInsets.all(3.w),
                                                   decoration: BoxDecoration(
-                                                    borderRadius: BorderRadius.circular(7),
+                                                    borderRadius:
+                                                        BorderRadius.circular(
+                                                            7),
                                                     color: buttoncolor,
                                                   ),
                                                   child: Icon(
@@ -414,8 +439,10 @@ class _VenueViewState extends State<VenueView> {
                                                 ),
                                                 SizedBox(width: 5.w),
                                                 Column(
-                                                  crossAxisAlignment: CrossAxisAlignment.start,
-                                                  mainAxisAlignment: MainAxisAlignment.center,
+                                                  crossAxisAlignment:
+                                                      CrossAxisAlignment.start,
+                                                  mainAxisAlignment:
+                                                      MainAxisAlignment.center,
                                                   children: [
                                                     Text(
                                                       'Contact : ',
@@ -424,43 +451,55 @@ class _VenueViewState extends State<VenueView> {
                                                         color: buttoncolor,
                                                         fontFamily: 'sofi',
                                                         letterSpacing: 1,
-                                                        fontWeight: FontWeight.bold,
+                                                        fontWeight:
+                                                            FontWeight.bold,
                                                       ),
                                                     ),
                                                     SizedBox(height: 0.5.h),
                                                     Text(
-                                                      venuedetail?.venueDetails?.contact == '' ||
-                                                          venuedetail?.venueDetails?.contact == null
+                                                      venuedetail?.venueDetails
+                                                                      ?.contact ==
+                                                                  '' ||
+                                                              venuedetail
+                                                                      ?.venueDetails
+                                                                      ?.contact ==
+                                                                  null
                                                           ? 'N/A'
-                                                          : venuedetail?.venueDetails?.contact ?? "",
+                                                          : venuedetail
+                                                                  ?.venueDetails
+                                                                  ?.contact ??
+                                                              "",
                                                       style: TextStyle(
                                                         fontSize: 13.sp,
-                                                        color: Colors.black.withOpacity(0.8),
+                                                        color: Colors.black
+                                                            .withOpacity(0.8),
                                                         fontFamily: 'sofi',
                                                         letterSpacing: 1,
-                                                        fontWeight: FontWeight.bold,
+                                                        fontWeight:
+                                                            FontWeight.bold,
                                                       ),
                                                     ),
                                                   ],
                                                 ),
 
                                                 // Add Call Button
-
                                               ],
                                             ),
                                           ),
                                         ],
                                       ),
-
                                       SizedBox(height: 1.5.h),
                                       Row(
-                                        mainAxisAlignment: MainAxisAlignment.start,
+                                        mainAxisAlignment:
+                                            MainAxisAlignment.start,
                                         crossAxisAlignment:
                                             CrossAxisAlignment.start,
                                         children: [
                                           Container(
-                                            width: 90.w,height: 10.h,
-                                            padding: EdgeInsets.only(left: 2.15.w),
+                                            width: 90.w,
+                                            height: 10.h,
+                                            padding:
+                                                EdgeInsets.only(left: 2.15.w),
                                             decoration: BoxDecoration(
                                               borderRadius:
                                                   BorderRadius.circular(15),
@@ -474,7 +513,8 @@ class _VenueViewState extends State<VenueView> {
                                                   padding: EdgeInsets.all(3.w),
                                                   decoration: BoxDecoration(
                                                       borderRadius:
-                                                          BorderRadius.circular(7),
+                                                          BorderRadius.circular(
+                                                              7),
                                                       color: buttoncolor),
                                                   child: Icon(
                                                     Icons.email_outlined,
@@ -518,11 +558,13 @@ class _VenueViewState extends State<VenueView> {
                                                         style: TextStyle(
                                                             fontSize: 13.sp,
                                                             color: Colors.black
-                                                                .withOpacity(0.8),
+                                                                .withOpacity(
+                                                                    0.8),
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
                                                             fontWeight:
-                                                                FontWeight.bold),
+                                                                FontWeight
+                                                                    .bold),
                                                       ),
                                                     ),
                                                   ],
@@ -538,36 +580,40 @@ class _VenueViewState extends State<VenueView> {
                                 ),
                                 Positioned(
                                   bottom: 15.h,
-                                    right: 6.w,
-                                    child: ElevatedButton(
-                                      onPressed: () {
-                                        if (venuedetail?.venueDetails?.contact != null &&
-                                            venuedetail!.venueDetails!.contact!.isNotEmpty) {
-                                          // Call functionality
-                                          launch('tel:${venuedetail?.venueDetails?.contact}');
-                                        }
-                                      },
-                                      style: ElevatedButton.styleFrom(
-                                        backgroundColor: buttoncolor,
-                                        shape: RoundedRectangleBorder(
-                                          borderRadius: BorderRadius.circular(8),
-                                        ),
-                                      ),
-                                      child: Row(
-                                        children: [
-                                          Icon(Icons.call, color: textfieldcolor, size: 15.sp),
-                                          SizedBox(width: 2.w),
-                                          Text(
-                                            'Call Us',
-                                            style: TextStyle(
-                                              fontSize: 12.sp,
-                                              color: textfieldcolor,
-                                              fontWeight: FontWeight.bold,
-                                            ),
-                                          ),
-                                        ],
+                                  right: 6.w,
+                                  child: ElevatedButton(
+                                    onPressed: () {
+                                      if (venuedetail?.venueDetails?.contact !=
+                                              null &&
+                                          venuedetail!.venueDetails!.contact!
+                                              .isNotEmpty) {
+                                        // Call functionality
+                                        launch(
+                                            'tel:${venuedetail?.venueDetails?.contact}');
+                                      }
+                                    },
+                                    style: ElevatedButton.styleFrom(
+                                      backgroundColor: buttoncolor,
+                                      shape: RoundedRectangleBorder(
+                                        borderRadius: BorderRadius.circular(8),
                                       ),
                                     ),
+                                    child: Row(
+                                      children: [
+                                        Icon(Icons.call,
+                                            color: textfieldcolor, size: 15.sp),
+                                        SizedBox(width: 2.w),
+                                        Text(
+                                          'Call Us',
+                                          style: TextStyle(
+                                            fontSize: 12.sp,
+                                            color: textfieldcolor,
+                                            fontWeight: FontWeight.bold,
+                                          ),
+                                        ),
+                                      ],
+                                    ),
+                                  ),
                                 )
                               ],
                             ),
@@ -584,8 +630,6 @@ class _VenueViewState extends State<VenueView> {
       ),
     );
   }
-
-
 
   venueap() {
     checkInternet().then((internet) async {
@@ -607,7 +651,4 @@ class _VenueViewState extends State<VenueView> {
       }
     });
   }
-
-
-
 }

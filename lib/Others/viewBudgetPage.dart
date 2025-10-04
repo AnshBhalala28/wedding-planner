@@ -41,7 +41,9 @@ class _ViewBudgetState extends State<ViewBudget> {
     });
     viewbudgetap();
   }
+
   int? setid;
+
   @override
   Widget build(BuildContext context) {
     return commanScreen(
@@ -67,7 +69,7 @@ class _ViewBudgetState extends State<ViewBudget> {
                                 text: "Budget",
                                 callback1: () {
                                   scaffoldKey20.currentState?.openDrawer();
-                                }), 
+                                }),
                             SizedBox(
                               height: 2.h,
                             ),
@@ -467,10 +469,8 @@ class _ViewBudgetState extends State<ViewBudget> {
                                                         ],
                                                       ),
                                                     ],
-                                                  )
-                                              ),
+                                                  )),
                                             ),
-
                                             Positioned(
                                               left: 84.w,
                                               bottom: 14.5.h,
@@ -486,7 +486,6 @@ class _ViewBudgetState extends State<ViewBudget> {
                                                     color: buttoncolor),
                                               ),
                                             )
-
                                           ],
                                         ),
                                       ]
@@ -550,7 +549,7 @@ class _ViewBudgetState extends State<ViewBudget> {
                   key: _formKey,
                   child: TextFormField(
                     style: TextStyle(
-                      fontSize: isPhone?10.sp:15.sp,
+                      fontSize: isPhone ? 10.sp : 15.sp,
                     ),
                     controller: _budget,
                     decoration: InputDecoration(

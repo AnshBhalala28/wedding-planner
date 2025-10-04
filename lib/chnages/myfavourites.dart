@@ -226,7 +226,6 @@ class _myfavouriteState extends State<myfavourite> {
                       //       scaffoldKey.currentState?.openDrawer();
                       //     }),
 
-
                       SizedBox(
                         height: 2.h,
                       ),
@@ -354,7 +353,7 @@ class _myfavouriteState extends State<myfavourite> {
                                                                         index]
                                                                     .name ??
                                                                 '',
-                                                           style: TextStyle(
+                                                        style: TextStyle(
                                                             fontSize: 16.sp,
                                                             fontWeight:
                                                                 FontWeight.bold,
@@ -470,7 +469,8 @@ class _myfavouriteState extends State<myfavourite> {
                                                                   buttoncolor),
                                                           child: Icon(
                                                             Icons.favorite,
-                                                            color: textfieldcolor,
+                                                            color:
+                                                                textfieldcolor,
                                                             size: 18.sp,
                                                           ),
                                                         ),
@@ -629,12 +629,15 @@ class _myfavouriteState extends State<myfavourite> {
               ),
             ),
             Positioned(
-                right: isPhone?0:1.w,
+                right: isPhone ? 0 : 1.w,
                 child: IconButton(
                     onPressed: () {
                       Get.back();
                     },
-                    icon: Icon(CupertinoIcons.clear_circled_solid,size: 15.sp,)))
+                    icon: Icon(
+                      CupertinoIcons.clear_circled_solid,
+                      size: 15.sp,
+                    )))
           ],
         );
       },
@@ -664,6 +667,4 @@ class _myfavouriteState extends State<myfavourite> {
       }
     });
   }
-
-
 }

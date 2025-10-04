@@ -56,7 +56,7 @@ class _PedingDeliversScreenState extends State<PedingDeliversScreen> {
                           scaffoldKey24.currentState?.openDrawer();
                         }),
                     SizedBox(
-                      height: isPhone?1.h:3.h,
+                      height: isPhone ? 1.h : 3.h,
                     ),
                     pedingseliverycollecationmodal?.data?.length == "" ||
                             pedingseliverycollecationmodal?.data?.length == 0 ||
@@ -236,7 +236,8 @@ class _PedingDeliversScreenState extends State<PedingDeliversScreen> {
                                                                   vertical:
                                                                       1.3.h),
                                                           decoration: BoxDecoration(
-                                                              color: buttoncolor,
+                                                              color:
+                                                                  buttoncolor,
                                                               borderRadius:
                                                                   BorderRadius
                                                                       .circular(

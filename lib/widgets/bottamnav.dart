@@ -1,4 +1,5 @@
 import 'dart:convert';
+
 import 'package:convex_bottom_bar/convex_bottom_bar.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
@@ -8,6 +9,7 @@ import 'package:wedding_planner/Modal/UnreadmsgModal.dart';
 import 'package:wedding_planner/Provider/taskprovider.dart';
 import 'package:wedding_planner/widgets/buildErrorDialog.dart';
 import 'package:wedding_planner/widgets/const.dart';
+
 import '../Chat/ChatListPage.dart';
 import '../Others/NotificationScreen.dart';
 import '../chnages/yellowHomePage.dart';
@@ -58,7 +60,7 @@ class _bottomnavbarState extends State<bottomnavbar> {
     bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     // _controller = NotchBottomBarController(index: widget.selit!);
     return ConvexAppBar(
-      height: isPhone?6.h:6.h,
+      height: isPhone ? 6.h : 6.h,
       backgroundColor: Colors.white,
       elevation: 0.09,
       initialActiveIndex: widget.selit,
@@ -67,7 +69,7 @@ class _bottomnavbarState extends State<bottomnavbar> {
       items: [
         TabItem(
           fontFamily: 'sofi',
-          icon:Icon(
+          icon: Icon(
             CupertinoIcons.bell_fill,
             size: isPhone ? 20.sp : 25.sp, // Adjust icon size for iPad
             color: buttoncolor,
@@ -77,21 +79,21 @@ class _bottomnavbarState extends State<bottomnavbar> {
             size: isPhone ? 20.sp : 25.sp, // Adjust icon size for iPad
             color: Colors.white,
           ),
-          title: isPhone?'Notifications':"",
+          title: isPhone ? 'Notifications' : "",
         ),
         TabItem(
           fontFamily: 'sofi',
-          icon:Icon(
+          icon: Icon(
             CupertinoIcons.house_fill,
             size: isPhone ? 20.sp : 25.sp, // Adjust icon size for iPad
             color: buttoncolor,
           ),
-          activeIcon:Icon(
+          activeIcon: Icon(
             CupertinoIcons.house_fill,
             size: isPhone ? 20.sp : 25.sp, // Adjust icon size for iPad
             color: Colors.white,
           ),
-          title: isPhone?'Home':"",
+          title: isPhone ? 'Home' : "",
         ),
         TabItem(
           fontFamily: 'sofi',
@@ -105,7 +107,7 @@ class _bottomnavbarState extends State<bottomnavbar> {
             size: isPhone ? 21.sp : 25.sp, // Adjust icon size for iPad
             color: Colors.white,
           ),
-          title: isPhone?'Message':"",
+          title: isPhone ? 'Message' : "",
         ),
       ],
       onTap: _onItemTapped,
@@ -240,6 +242,4 @@ class _bottomnavbarState extends State<bottomnavbar> {
       }
     });
   }
-
-
 }

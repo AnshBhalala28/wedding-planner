@@ -20,12 +20,15 @@ class _MainScreenState extends State<MainScreen> {
     bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return Scaffold(
       body: Stack(children: [
-        isPhone?Image.asset('assets/bg.png',
-            height: double.infinity, width: double.infinity, fit: BoxFit.cover
-        ):Image.asset('assets/bg1.jpeg',
-            height: double.infinity, width: double.infinity, fit: BoxFit.cover
-        ),
-
+        isPhone
+            ? Image.asset('assets/bg.png',
+                height: double.infinity,
+                width: double.infinity,
+                fit: BoxFit.cover)
+            : Image.asset('assets/bg1.jpeg',
+                height: double.infinity,
+                width: double.infinity,
+                fit: BoxFit.cover),
         Positioned(
             top: 58.h,
             left: 22.w,
@@ -37,7 +40,7 @@ class _MainScreenState extends State<MainScreen> {
                   'Wedding',
                   style: TextStyle(
                       fontFamily: 'wed',
-                      fontSize: isPhone?40.sp:36.sp,
+                      fontSize: isPhone ? 40.sp : 36.sp,
                       color: Colors.blue,
                       letterSpacing: 1,
                       fontWeight: FontWeight.w600),
@@ -46,17 +49,15 @@ class _MainScreenState extends State<MainScreen> {
                   'Touch',
                   style: TextStyle(
                       fontFamily: 'wed',
-                      fontSize: isPhone?40.sp:36.sp,
+                      fontSize: isPhone ? 40.sp : 36.sp,
                       color: Colors.blue,
                       letterSpacing: 1,
                       fontWeight: FontWeight.w600),
                 ),
               ],
             )),
-
-
         Positioned(
-            top: isPhone?76.5.h:82.h,
+            top: isPhone ? 76.5.h : 82.h,
             left: 4.w,
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
@@ -76,10 +77,8 @@ class _MainScreenState extends State<MainScreen> {
                 ),
               ],
             )),
-
-
         Positioned(
-          top: isPhone?84.5.h:91.h,
+          top: isPhone ? 84.5.h : 91.h,
           left: 4.5.w,
           child: InkWell(
             onTap: () async {
@@ -103,7 +102,6 @@ class _MainScreenState extends State<MainScreen> {
             ),
           ),
         ),
-
       ]),
     );
   }

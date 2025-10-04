@@ -107,7 +107,7 @@ class _ThreadPageState extends State<ThreadPage> {
                       },
                       icon: Icon(
                         Icons.arrow_back_ios_new_rounded,
-                        color:buttoncolor,
+                        color: buttoncolor,
                       )),
                   Container(
                     margin: EdgeInsets.symmetric(horizontal: 1.w),
@@ -338,7 +338,7 @@ class _ThreadPageState extends State<ThreadPage> {
                                                                     1.3.h),
                                                         decoration:
                                                             BoxDecoration(
-                                                          color:buttoncolor,
+                                                          color: buttoncolor,
                                                           borderRadius:
                                                               BorderRadius.only(
                                                             bottomLeft:
@@ -812,73 +812,77 @@ class _ThreadPageState extends State<ThreadPage> {
                             mainAxisAlignment: MainAxisAlignment.center,
                             crossAxisAlignment: CrossAxisAlignment.center,
                             children: [
-                          IconButton(
-                              onPressed: () {
-                                selectoption();
-                              },
-                              icon: Icon(
-                                Icons.attach_file,
-                                size: 20.sp,
-                                color:buttoncolor,
-                              )),
-                          Container(
-                            padding: EdgeInsets.symmetric(
-                                horizontal: 3.w, vertical: 0.5.h),
-                            decoration: BoxDecoration(
-                                color: Colors.white,
-                                borderRadius: BorderRadius.circular(25)),
-                            width: 68.w,
-                            child: TextField(
-                              controller: _msg,
-                              style: TextStyle(
-                                  color: Colors.black,
-                                  fontSize: 12.3.sp,
-                                  fontFamily: 'sofi'),
-                              decoration: InputDecoration(
-                                contentPadding: EdgeInsets.zero,
-                                focusedBorder: OutlineInputBorder(
-                                  borderSide: BorderSide(color: Colors.white),
-                                  borderRadius: BorderRadius.circular(90),
-                                ),
-                                disabledBorder: OutlineInputBorder(
-                                  borderSide: BorderSide(color: Colors.white),
-                                  borderRadius: BorderRadius.circular(90),
-                                ),
-                                enabledBorder: OutlineInputBorder(
-                                  borderSide: BorderSide(color: Colors.white),
-                                  borderRadius: BorderRadius.circular(90),
-                                ),
-                                border: InputBorder.none,
-                                hintText: 'Send a message',
-                                hintStyle: TextStyle(
-                                    color: Colors.black, fontFamily: 'get'),
-                              ),
-                            ),
-                          ),
-                          SizedBox(
-                            width: 1.5.w,
-                          ),
-                          InkWell(
-                              onTap: () {
-                                setState(() {
-                                  type = 1;
-                                  FocusScope.of(context).unfocus();
-                                  sendmessageap();
-                                });
-                              },
-                              child: Container(
-                                  alignment: Alignment.center,
-                                  padding: EdgeInsets.all(2.5.w),
-                                  decoration: BoxDecoration(
-                                      color:buttoncolor,
-                                      borderRadius: BorderRadius.circular(90)),
-                                  child: Center(
-                                      child: Icon(
-                                    Icons.send,
-                                    size: 18.sp,
+                              IconButton(
+                                  onPressed: () {
+                                    selectoption();
+                                  },
+                                  icon: Icon(
+                                    Icons.attach_file,
+                                    size: 20.sp,
+                                    color: buttoncolor,
+                                  )),
+                              Container(
+                                padding: EdgeInsets.symmetric(
+                                    horizontal: 3.w, vertical: 0.5.h),
+                                decoration: BoxDecoration(
                                     color: Colors.white,
-                                  ))))
-                        ]),
+                                    borderRadius: BorderRadius.circular(25)),
+                                width: 68.w,
+                                child: TextField(
+                                  controller: _msg,
+                                  style: TextStyle(
+                                      color: Colors.black,
+                                      fontSize: 12.3.sp,
+                                      fontFamily: 'sofi'),
+                                  decoration: InputDecoration(
+                                    contentPadding: EdgeInsets.zero,
+                                    focusedBorder: OutlineInputBorder(
+                                      borderSide:
+                                          BorderSide(color: Colors.white),
+                                      borderRadius: BorderRadius.circular(90),
+                                    ),
+                                    disabledBorder: OutlineInputBorder(
+                                      borderSide:
+                                          BorderSide(color: Colors.white),
+                                      borderRadius: BorderRadius.circular(90),
+                                    ),
+                                    enabledBorder: OutlineInputBorder(
+                                      borderSide:
+                                          BorderSide(color: Colors.white),
+                                      borderRadius: BorderRadius.circular(90),
+                                    ),
+                                    border: InputBorder.none,
+                                    hintText: 'Send a message',
+                                    hintStyle: TextStyle(
+                                        color: Colors.black, fontFamily: 'get'),
+                                  ),
+                                ),
+                              ),
+                              SizedBox(
+                                width: 1.5.w,
+                              ),
+                              InkWell(
+                                  onTap: () {
+                                    setState(() {
+                                      type = 1;
+                                      FocusScope.of(context).unfocus();
+                                      sendmessageap();
+                                    });
+                                  },
+                                  child: Container(
+                                      alignment: Alignment.center,
+                                      padding: EdgeInsets.all(2.5.w),
+                                      decoration: BoxDecoration(
+                                          color: buttoncolor,
+                                          borderRadius:
+                                              BorderRadius.circular(90)),
+                                      child: Center(
+                                          child: Icon(
+                                        Icons.send,
+                                        size: 18.sp,
+                                        color: Colors.white,
+                                      ))))
+                            ]),
                       ),
                     ],
                   ),
@@ -983,7 +987,7 @@ class _ThreadPageState extends State<ThreadPage> {
                                       width: 50.0,
                                       decoration: BoxDecoration(
                                           shape: BoxShape.circle,
-                                          color:buttoncolor),
+                                          color: buttoncolor),
                                       child: Icon(
                                         Icons.video_camera_back,
                                         color: Colors.white,
@@ -1028,7 +1032,7 @@ class _ThreadPageState extends State<ThreadPage> {
                                       width: 50.0,
                                       decoration: BoxDecoration(
                                           shape: BoxShape.circle,
-                                          color:buttoncolor),
+                                          color: buttoncolor),
                                       child: Icon(
                                         Icons.photo,
                                         color: Colors.white,
@@ -1074,7 +1078,7 @@ class _ThreadPageState extends State<ThreadPage> {
                                       width: 50.0,
                                       decoration: BoxDecoration(
                                           shape: BoxShape.circle,
-                                          color:buttoncolor),
+                                          color: buttoncolor),
                                       child: Icon(
                                         Icons.contact_page,
                                         color: Colors.white,

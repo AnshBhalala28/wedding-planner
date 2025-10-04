@@ -65,7 +65,6 @@ Widget header({
                             .map((item) {
                           return PopupMenuItem<String>(
                             value: item.id,
-
                             child: Column(
                               children: [
                                 Container(
@@ -196,11 +195,9 @@ Widget header({
                             height: 4.w,
                             alignment: Alignment.center,
                             decoration: BoxDecoration(
-                                color: Colors.red, shape: BoxShape.circle
-                            ),
+                                color: Colors.red, shape: BoxShape.circle),
                             child:
-                                Text(
-                                    (unreadnotimodal?.unreadNoti).toString(),
+                                Text((unreadnotimodal?.unreadNoti).toString(),
                                     style: TextStyle(
                                       fontSize: 10.sp,
                                       fontWeight: FontWeight.bold,

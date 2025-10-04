@@ -136,9 +136,9 @@ class _RequestSupplierState extends State<RequestSupplier> {
                               child: Text(
                                 (location.categoryName).toString(),
                                 style: TextStyle(
-                                    color: Colors.black87,
-                                    fontFamily: 'task',
-                                    fontSize: 14.sp,
+                                  color: Colors.black87,
+                                  fontFamily: 'task',
+                                  fontSize: 14.sp,
                                 ),
                               ),
                               value: location.categoryId,
@@ -179,7 +179,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                       width: 90.w,
                       child: TextFormField(
                         style: TextStyle(
-                          fontSize: isPhone?10.sp:15.sp,
+                          fontSize: isPhone ? 10.sp : 15.sp,
                         ),
                         controller: _name,
                         decoration: InputDecoration(
@@ -249,9 +249,10 @@ class _RequestSupplierState extends State<RequestSupplier> {
                   children: [
                     SizedBox(
                       width: 90.w,
-                      child: TextFormField(   style: TextStyle(
-                        fontSize: isPhone?10.sp:15.sp,
-                      ),
+                      child: TextFormField(
+                        style: TextStyle(
+                          fontSize: isPhone ? 10.sp : 15.sp,
+                        ),
                         controller: _cname,
                         decoration: InputDecoration(
                           hintText: 'Enter Contact Name',
@@ -320,9 +321,10 @@ class _RequestSupplierState extends State<RequestSupplier> {
                   children: [
                     SizedBox(
                       width: 90.w,
-                      child: TextFormField(   style: TextStyle(
-                        fontSize: isPhone?10.sp:15.sp,
-                      ),
+                      child: TextFormField(
+                        style: TextStyle(
+                          fontSize: isPhone ? 10.sp : 15.sp,
+                        ),
                         controller: _email,
                         decoration: InputDecoration(
                           hintText: 'Enter Email Address',
@@ -406,9 +408,10 @@ class _RequestSupplierState extends State<RequestSupplier> {
                   children: [
                     SizedBox(
                       width: 90.w,
-                      child: TextFormField(   style: TextStyle(
-                        fontSize: isPhone?10.sp:15.sp,
-                      ),
+                      child: TextFormField(
+                        style: TextStyle(
+                          fontSize: isPhone ? 10.sp : 15.sp,
+                        ),
                         controller: _contact,
                         decoration: InputDecoration(
                           hintText: 'Enter Suppliers Contact',
@@ -477,9 +480,10 @@ class _RequestSupplierState extends State<RequestSupplier> {
                   children: [
                     SizedBox(
                       width: 90.w,
-                      child: TextFormField(   style: TextStyle(
-                        fontSize: isPhone?10.sp:15.sp,
-                      ),
+                      child: TextFormField(
+                        style: TextStyle(
+                          fontSize: isPhone ? 10.sp : 15.sp,
+                        ),
                         controller: _details,
                         maxLines: 5,
                         decoration: InputDecoration(
@@ -747,11 +751,12 @@ class _RequestSupplierState extends State<RequestSupplier> {
                                 )),
                           ),
                   ],
-                ),_pickedFile == null
-                    ? Container()
-                    :SizedBox(
-                  height: 1.5.h,
                 ),
+                _pickedFile == null
+                    ? Container()
+                    : SizedBox(
+                        height: 1.5.h,
+                      ),
                 Padding(
                   padding: EdgeInsets.symmetric(horizontal: 3.w),
                   child: Row(
@@ -888,8 +893,7 @@ class _RequestSupplierState extends State<RequestSupplier> {
                                                 borderRadius:
                                                     BorderRadius.circular(15),
                                                 border: Border.all(
-                                                    color: Colors.grey)
-                                            ),
+                                                    color: Colors.grey)),
                                             child: ClipRRect(
                                                 borderRadius:
                                                     BorderRadius.circular(15),
@@ -934,8 +938,8 @@ class _RequestSupplierState extends State<RequestSupplier> {
                                                   selectedImages.length >
                                               maxImageLimit) {
                                             // Handle maximum image limit exceeded
-                                            buildErrorDialog(
-                                                context, "", "You selected more than 9 images");
+                                            buildErrorDialog(context, "",
+                                                "You selected more than 9 images");
                                           } else {
                                             setState(() {
                                               print(selectedImages);
@@ -1050,13 +1054,12 @@ class _RequestSupplierState extends State<RequestSupplier> {
             reqsetssuppliersmodal =
                 ReqsetsSuppliersModal.fromJson(json.decode(response.body));
             if (response.statusCode == 200 &&
-              reqsetssuppliersmodal?.status == "1") {
+                reqsetssuppliersmodal?.status == "1") {
               EasyLoading.showSuccess('success');
               Get.off(ReqestventSupplierscreen(sele: 0));
               List<File> selectedImages = [];
               List<String> imagePaths = [];
               List<XFile> imagesList = <XFile>[];
-
             } else {
               buildErrorDialog(
                   context, " Error", (updateprofile?.message).toString());
@@ -1068,6 +1071,4 @@ class _RequestSupplierState extends State<RequestSupplier> {
       });
     }
   }
-
-
 }

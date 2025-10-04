@@ -30,7 +30,7 @@ class _webviewState extends State<webview> {
         ),
         body: InAppWebView(
           initialUrlRequest:
-              URLRequest(url: Uri.parse((widget.data).toString())),
+              URLRequest(url: WebUri.uri(Uri.parse((widget.data).toString()))),
           androidOnGeolocationPermissionsShowPrompt:
               (InAppWebViewController controller, String origin) async {
             return GeolocationPermissionShowPromptResponse(

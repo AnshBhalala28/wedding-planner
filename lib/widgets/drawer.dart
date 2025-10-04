@@ -4,7 +4,6 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:sizer/sizer.dart';
-import 'package:wedding_planner/Accommodation_New.dart';
 import 'package:wedding_planner/Accommodation_View.dart';
 import 'package:wedding_planner/Authenticate/changePassword.dart';
 import 'package:wedding_planner/Authenticate/profilePage.dart';
@@ -37,7 +36,6 @@ import '../Meetings/PedingMeetingScreen.dart';
 import '../Modal/NotificationModal.dart';
 import '../Suppliers/ApprovedSuppliersScreen.dart';
 import '../Venue/MyVenue.dart';
-import '../wait/Accomendation Page.dart';
 
 class drawer1 extends StatefulWidget {
   const drawer1({Key? key}) : super(key: key);
@@ -412,9 +410,6 @@ class _drawer1State extends State<drawer1> {
                             //   ),
                             // ),
 
-
-
-
                             //meetings
 
                             Positioned(
@@ -663,9 +658,9 @@ class _drawer1State extends State<drawer1> {
                                 //   });
                                 //   delivery();
                                 // },
-                             onTap: (){
-                               Get.to(Accommodation_View());
-                             },
+                                onTap: () {
+                                  Get.to(Accommodation_View());
+                                },
                                 child: Container(
                                   height: 24.w,
                                   width: 24.w,
@@ -893,7 +888,7 @@ class _drawer1State extends State<drawer1> {
                 height: 24.w,
                 width: 24.w,
                 decoration:
-                    BoxDecoration(shape: BoxShape.circle, color:buttoncolor),
+                    BoxDecoration(shape: BoxShape.circle, color: buttoncolor),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -1056,7 +1051,8 @@ class _drawer1State extends State<drawer1> {
                           fontSize: 9.sp,
                           fontFamily: 'sofi',
                           letterSpacing: 1,
-                          fontWeight: FontWeight.bold,     color: Colors.white,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white,
                         ),
                       ),
                     ),
@@ -1100,7 +1096,8 @@ class _drawer1State extends State<drawer1> {
                           fontSize: 9.sp,
                           fontFamily: 'sofi',
                           letterSpacing: 1,
-                          fontWeight: FontWeight.bold,     color: Colors.white,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white,
                         ),
                       ),
                     ),

@@ -315,7 +315,8 @@ class _addchecklistState extends State<addchecklist> {
           taskprovider().addchecklistapi(data).then((response) async {
             addchecklistmodal =
                 AddchecklistModal.fromJson(json.decode(response.body));
-            if (response.statusCode == 200 && addchecklistmodal?.status == "1") {
+            if (response.statusCode == 200 &&
+                addchecklistmodal?.status == "1") {
               print("fffd");
               Get.off(Check_list());
             } else {

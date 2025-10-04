@@ -300,8 +300,6 @@ class taskprovider with ChangeNotifier {
     return responseJson;
   }
 
-
-
   Future<http.Response> AddAGuestviewapi() async {
     String? url = '$baseUrl/accommodation/${userData?.user?.id.toString()}';
     log(url);
@@ -317,11 +315,9 @@ class taskprovider with ChangeNotifier {
     return responseJson;
   }
 
-
-
-
   Future<http.Response> Addmultipalguestapi(String bodyData) async {
-    String? url = '$baseUrl/accommodationStore/${userData?.user?.id.toString()}';
+    String? url =
+        '$baseUrl/accommodationStore/${userData?.user?.id.toString()}';
     print(url);
     var responseJson;
     final response = await http
@@ -336,7 +332,8 @@ class taskprovider with ChangeNotifier {
     return responseJson;
   }
 
-  Future<http.Response> editmultipalguestapi(String bodyData,String accomodationid) async {
+  Future<http.Response> editmultipalguestapi(
+      String bodyData, String accomodationid) async {
     String? url = '$baseUrl/accommodationEdit/$accomodationid';
     print("To the value${url}");
     var responseJson;
@@ -351,11 +348,6 @@ class taskprovider with ChangeNotifier {
     responseJson = responses(response);
     return responseJson;
   }
-
-
-
-
-
 
   Future<http.Response> Addtopicap(Map<String, String> bodyData) async {
     String? url = '$baseUrl/saveTopic';
@@ -558,7 +550,7 @@ class taskprovider with ChangeNotifier {
   Future<http.Response> meetingapi(String? date1) async {
     String? url = '$baseUrl/myMeetings/${userData?.user?.id}?date=${date1}';
     // String? url="https://wedding.fableadtechnolabs.com/wedding/portal/api/myMeetings/17?date=25/10/2023";
-print("urlurlurl${url}");
+    print("urlurlurl${url}");
     var responseJson;
     final response = await http
         .get(
@@ -891,10 +883,9 @@ print("urlurlurl${url}");
     return responseJson;
   }
 
-
   Future<http.Response> contardeleteapi(Map<String, String> bodyData) async {
     String? url = '$baseUrl/deleteContract';
-print("urlurl${url}");
+    print("urlurl${url}");
     var responseJson;
     final response = await http
         .post(Uri.parse(url), headers: headers, body: bodyData)
@@ -908,15 +899,15 @@ print("urlurl${url}");
     return responseJson;
   }
 
-
-
-
   Future<http.Response> deleteguestsapi(String accid) async {
     String? url = '$baseUrl/accommodationDelete/$accid';
-print("urlurl${url}");
+    print("urlurl${url}");
     var responseJson;
     final response = await http
-        .post(Uri.parse(url), headers: headers,)
+        .post(
+      Uri.parse(url),
+      headers: headers,
+    )
         .timeout(
       const Duration(seconds: 60),
       onTimeout: () {
@@ -926,10 +917,6 @@ print("urlurl${url}");
     responseJson = responses(response);
     return responseJson;
   }
-
-
-
-
 
   Future<http.Response> seatingapiflutterapi() async {
     String? url = '$baseUrl/myGuestSeating/${userData?.user?.id}';
@@ -971,7 +958,8 @@ print("urlurl${url}");
   }
 
   // Contracts upload file api
-  Future<http.Response> contractfileuploadapi(Map<String, String> bodyData) async {
+  Future<http.Response> contractfileuploadapi(
+      Map<String, String> bodyData) async {
     String? url = '$baseUrl/uploadContract/${userData?.user?.id}';
     var responseJson;
     final imageUploadRequest = http.MultipartRequest('POST', Uri.parse(url));
@@ -988,7 +976,6 @@ print("urlurl${url}");
     return responseJson;
   }
 
-
   // send email api
   Future<http.Response> sendemailapi(Map<String, String> bodyData) async {
     String? url = '$baseUrl/mailItenerary/${userData?.user?.id}';
@@ -1004,7 +991,6 @@ print("urlurl${url}");
     responseJson = responses(response);
     return responseJson;
   }
-
 
   Future<http.Response> FloorplansList() async {
     String? url = '$baseUrl/venueFloorPlans/${userData?.user?.vid}';
@@ -1044,8 +1030,6 @@ print("urlurl${url}");
     print(response.bodyBytes);
     return responseJson;
   }
-
-
 
   Future<http.Response> contarstlistapi() async {
     String? url = '$baseUrl/contracts/${userData?.user?.id}';
@@ -1163,7 +1147,8 @@ print("urlurl${url}");
   }
 
   Future<http.Response> alldelivaryshowapi() async {
-    String? url = '$baseUrl/all_delivery_collection?user_id=${userData?.user?.id.toString()}';
+    String? url =
+        '$baseUrl/all_delivery_collection?user_id=${userData?.user?.id.toString()}';
     print(url);
     var responseJson;
     final response = await http.get(Uri.parse(url), headers: headers).timeout(
@@ -1258,7 +1243,8 @@ print("urlurl${url}");
   }
 
   Future<http.Response> pedingdeliveryapi() async {
-    String? url = '$baseUrl/get_delivery_collection?user_id=${userData?.user?.id.toString()}';
+    String? url =
+        '$baseUrl/get_delivery_collection?user_id=${userData?.user?.id.toString()}';
     print(url);
     var responseJson;
     final response = await http.get(Uri.parse(url), headers: headers).timeout(

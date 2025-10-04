@@ -94,7 +94,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                               scaffoldKey14.currentState?.openDrawer();
                             }),
                         // headerwid(text: ""),
-                        SizedBox(height: isPhone?1.5.h:4.h),
+                        SizedBox(height: isPhone ? 1.5.h : 4.h),
                         Row(
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
                           children: [
@@ -150,7 +150,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                             // ),
                           ],
                         ),
-                        SizedBox(height: isPhone?2.h:2.h),
+                        SizedBox(height: isPhone ? 2.h : 2.h),
                       ],
                     ),
                     SizedBox(
@@ -329,8 +329,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                                             .bottomCenter,
                                                         colors: [
                                                           buttoncolor,
-                                                          Colors
-                                                              .white,
+                                                          Colors.white,
                                                           Colors.white12
                                                         ],
                                                       ),
@@ -536,8 +535,10 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                     color: Colors.black.withOpacity(0.67),
                                     fontFamily: 'Meta1'),
                                 decoration: InputDecoration(
-                                  prefixIcon:
-                                      Icon(Icons.note_add, color:buttoncolor,),
+                                  prefixIcon: Icon(
+                                    Icons.note_add,
+                                    color: buttoncolor,
+                                  ),
                                   border: InputBorder.none,
                                   fillColor: Colors.white,
                                   filled: true,
@@ -672,8 +673,10 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                     color: Colors.black.withOpacity(0.67),
                                     fontFamily: 'Meta1'),
                                 decoration: InputDecoration(
-                                  prefixIcon: Icon(Icons.calendar_month,
-                                      color: buttoncolor,),
+                                  prefixIcon: Icon(
+                                    Icons.calendar_month,
+                                    color: buttoncolor,
+                                  ),
                                   border: InputBorder.none,
                                   fillColor: Colors.white,
                                   filled: true,
@@ -727,8 +730,10 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                     color: Colors.black.withOpacity(0.67),
                                     fontFamily: 'Meta1'),
                                 decoration: InputDecoration(
-                                  prefixIcon: Icon(Icons.access_time_rounded,
-                                      color:buttoncolor,),
+                                  prefixIcon: Icon(
+                                    Icons.access_time_rounded,
+                                    color: buttoncolor,
+                                  ),
                                   border: InputBorder.none,
                                   fillColor: Colors.white,
                                   filled: true,
@@ -836,6 +841,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
       });
     }
   }
+
   addmeetingap() {
     if (formKey.currentState!.validate()) {
       final Map<String, String> data = {};
@@ -911,7 +917,8 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                 children: [
                                   Icon(
                                     Icons.edit,
-                                    color: buttoncolor, size: 15.sp,
+                                    color: buttoncolor,
+                                    size: 15.sp,
                                   ),
                                   SizedBox(width: 2.w),
                                   Text(
@@ -953,7 +960,8 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                     children: [
                                       Icon(
                                         Icons.description,
-                                        color: buttoncolor, size: 15.sp,
+                                        color: buttoncolor,
+                                        size: 15.sp,
                                       ),
                                       SizedBox(width: 2.w),
                                       Text(
@@ -992,7 +1000,8 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                 children: [
                                   Icon(
                                     Icons.calendar_month,
-                                    color: buttoncolor, size: 15.sp,
+                                    color: buttoncolor,
+                                    size: 15.sp,
                                   ),
                                   SizedBox(width: 2.w),
                                   Text(
@@ -1028,7 +1037,7 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                                 children: [
                                   Icon(
                                     Icons.info,
-                                    color:buttoncolor,
+                                    color: buttoncolor,
                                     size: 15.sp,
                                   ),
                                   SizedBox(width: 2.w),
@@ -1065,12 +1074,15 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
                         ))),
                 Positioned(
                     top: 1.1.h,
-                    right: isPhone?0:2.w,
+                    right: isPhone ? 0 : 2.w,
                     child: IconButton(
                         onPressed: () {
                           Get.back();
                         },
-                        icon: Icon(CupertinoIcons.clear_circled_solid,size: 15.sp,)))
+                        icon: Icon(
+                          CupertinoIcons.clear_circled_solid,
+                          size: 15.sp,
+                        )))
               ],
             );
           },
@@ -1110,6 +1122,4 @@ class _PedingMeetingScreenState extends State<PedingMeetingScreen> {
       }
     });
   }
-
-
 }

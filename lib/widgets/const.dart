@@ -179,28 +179,20 @@ PedingDeliveryCollecationModal? pedingseliverycollecationmodal;
 PedingMeetinModal? pedingmeetinmodal;
 ViewMeetinModal? viewmeetinmodal;
 
+EmailSendModel? EmailSenddata;
+GetcontractsListModel? GetcontractsListdata;
+DeleateModel? Deleatedata;
+ContractsUploadModel? ContractsUploaddata;
 
+ViewAccommodationModel? ViewAccommodationdata;
+AddGuestModel? AddGuestdata;
+DeleateGuestsModel1? deleateGuestsdata;
 
-EmailSendModel?EmailSenddata;
-GetcontractsListModel?GetcontractsListdata;
-DeleateModel?Deleatedata;
-ContractsUploadModel?ContractsUploaddata;
-
-
-
-
-ViewAccommodationModel?ViewAccommodationdata;
-AddGuestModel?AddGuestdata;
-DeleateGuestsModel1?deleateGuestsdata;
-
-
-
-EditGuestModel?EditGuestdata;
+EditGuestModel? EditGuestdata;
 
 /// color string
 const Color bgcolor = Color(0xffdae0db);
 const Color textfieldcolor = Color(0xffecf3ef);
 const Color buttoncolor = Color(0xff563C5B);
-
 
 const String baseUrl = 'https://wedding.londontechequity.co.uk/portal/api';

@@ -1,7 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
@@ -88,7 +87,7 @@ class _EventSpaceState extends State<EventSpace> {
                                 callback1: () {
                                   scaffoldKey27.currentState?.openDrawer();
                                 }),
-                            SizedBox(height: isPhone?1.h:3.h),
+                            SizedBox(height: isPhone ? 1.h : 3.h),
                             Padding(
                               padding: EdgeInsets.symmetric(horizontal: 2.w),
                               child: Column(
@@ -534,7 +533,7 @@ class _EventSpaceState extends State<EventSpace> {
                               Container(
                                 margin: EdgeInsets.symmetric(vertical: 1.h),
                                 padding: EdgeInsets.all(2.w),
-                                height: isPhone?13.h:19.h,
+                                height: isPhone ? 13.h : 19.h,
                                 width: 90.w,
                                 decoration: BoxDecoration(
                                     borderRadius: BorderRadius.circular(25),
@@ -688,7 +687,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                             timeInSecForIosWeb:
                                                                 1,
                                                             backgroundColor:
-                                                            buttoncolor,
+                                                                buttoncolor,
                                                             textColor:
                                                                 textfieldcolor,
                                                             fontSize: 13.sp);
@@ -701,7 +700,7 @@ class _EventSpaceState extends State<EventSpace> {
                                                       maxLines: 2,
                                                       style: TextStyle(
                                                         fontFamily: 'pop',
-                                                        color:buttoncolor,
+                                                        color: buttoncolor,
                                                         fontWeight:
                                                             FontWeight.bold,
                                                         fontSize: 13.sp,

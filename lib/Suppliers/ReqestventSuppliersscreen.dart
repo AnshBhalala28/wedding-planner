@@ -74,7 +74,7 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
                           callback1: () {
                             scaffoldKey23.currentState?.openDrawer();
                           }),
-                      SizedBox(height: isPhone?1.h:3.h),
+                      SizedBox(height: isPhone ? 1.h : 3.h),
                       Row(
                         mainAxisAlignment: MainAxisAlignment.end,
                         children: [
@@ -171,8 +171,8 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
                                             Container(
                                               margin: EdgeInsets.symmetric(
                                                   horizontal: 1.w),
-                                              height: isPhone?22.w:18.w,
-                                              width:  isPhone?22.w:18.w,
+                                              height: isPhone ? 22.w : 18.w,
+                                              width: isPhone ? 22.w : 18.w,
                                               child: ClipRRect(
                                                 borderRadius:
                                                     BorderRadius.circular(90),
@@ -309,7 +309,8 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
                                                         child: Text(
                                                           'Edit',
                                                           style: TextStyle(
-                                                            color: textfieldcolor,
+                                                            color:
+                                                                textfieldcolor,
                                                             fontSize: 13.sp,
                                                             fontFamily: 'sofi',
                                                             fontWeight:
@@ -346,7 +347,8 @@ class _ReqestventSupplierscreenState extends State<ReqestventSupplierscreen> {
                                                         child: Text(
                                                           'Delete',
                                                           style: TextStyle(
-                                                            color: textfieldcolor,
+                                                            color:
+                                                                textfieldcolor,
                                                             fontSize: 13.sp,
                                                             fontFamily: 'sofi',
                                                             fontWeight:

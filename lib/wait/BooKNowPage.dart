@@ -415,7 +415,6 @@ class _BooKNowPageState extends State<BooKNowPage> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-
                             "Drop-Off",
                             style: TextStyle(
                                 fontSize: 14.sp,

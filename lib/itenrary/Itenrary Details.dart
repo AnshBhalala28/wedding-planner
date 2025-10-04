@@ -61,7 +61,7 @@ class _ItenraryDetailsState extends State<ItenraryDetails> {
               ],
             ),
             SizedBox(
-             height: 2.h,
+              height: 2.h,
             ),
             SizedBox(
               height: 85.h,

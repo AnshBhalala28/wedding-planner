@@ -28,8 +28,7 @@ class SupplierfourScreen extends StatefulWidget {
       {super.key,
       required this.suppid,
       required this.catid,
-      required this.service}
-      );
+      required this.service});
 
   @override
   State<SupplierfourScreen> createState() => _SupplierfourScreenState();
@@ -104,8 +103,7 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
                                     fontFamily: 'sofi',
                                     letterSpacing: 1,
                                     fontSize: 17.sp,
-                                    color: Colors.black.withOpacity(0.75)
-                                ),
+                                    color: Colors.black.withOpacity(0.75)),
                               ),
                             ],
                           ),
@@ -516,9 +514,12 @@ class _SupplierfourScreenState extends State<SupplierfourScreen> {
                                                                       BorderRadius
                                                                           .circular(
                                                                               90),
-                                                                  color: buttoncolor,
-                                                                  border: Border.all(
-                                                                      color: buttoncolor)),
+                                                                  color:
+                                                                      buttoncolor,
+                                                                  border: Border
+                                                                      .all(
+                                                                          color:
+                                                                              buttoncolor)),
                                                               padding:
                                                                   EdgeInsets
                                                                       .all(2.w),

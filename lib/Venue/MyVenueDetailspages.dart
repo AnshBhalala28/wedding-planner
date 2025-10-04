@@ -1,6 +1,5 @@
 import 'dart:convert';
 
-import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
 import 'package:sizer/sizer.dart';
 import 'package:wedding_planner/widgets/drawer.dart';
@@ -75,7 +74,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                 callback1: () {
                                   scaffoldKey27.currentState?.openDrawer();
                                 }),
-                            SizedBox(height: isPhone?1.h:3.h),
+                            SizedBox(height: isPhone ? 1.h : 3.h),
                             Padding(
                               padding: EdgeInsets.symmetric(horizontal: 2.w),
                               child: Column(
@@ -103,7 +102,6 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                             children: [
                                               Container(
                                                 width: 90.w,
-                                                
                                                 padding:
                                                     EdgeInsets.only(left: 2.w),
                                                 decoration: BoxDecoration(
@@ -145,7 +143,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                           style: TextStyle(
                                                               fontSize: 15.sp,
                                                               color:
-                                                              buttoncolor,
+                                                                  buttoncolor,
                                                               fontFamily:
                                                                   'sofi',
                                                               letterSpacing: 1,
@@ -259,7 +257,7 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                           style: TextStyle(
                                                               fontSize: 15.sp,
                                                               color:
-                                                              buttoncolor,
+                                                                  buttoncolor,
                                                               fontFamily:
                                                                   'sofi',
                                                               letterSpacing: 1,
@@ -267,7 +265,6 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                                                   FontWeight
                                                                       .bold),
                                                         ),
-
                                                         SizedBox(
                                                           width: 52.w,
                                                           child: Text(
@@ -320,7 +317,6 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                     children: [
                                       Container(
                                         width: 90.w,
-
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
@@ -407,7 +403,6 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                     children: [
                                       Container(
                                         width: 90.w,
-
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
@@ -580,7 +575,6 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                     children: [
                                       Container(
                                         width: 90.w,
-
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
@@ -667,7 +661,6 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                     children: [
                                       Container(
                                         width: 90.w,
-
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
@@ -754,7 +747,6 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                     children: [
                                       Container(
                                         width: 90.w,
-
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
@@ -841,7 +833,6 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                     children: [
                                       Container(
                                         width: 90.w,
-
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),
@@ -928,7 +919,6 @@ class _VenueDetailsviewState extends State<VenueDetailsview> {
                                     children: [
                                       Container(
                                         width: 90.w,
-
                                         decoration: BoxDecoration(
                                           borderRadius:
                                               BorderRadius.circular(15),

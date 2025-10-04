@@ -1,11 +1,13 @@
 import 'dart:convert';
-import 'package:html/parser.dart';
+
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:html/parser.dart';
 import 'package:sizer/sizer.dart';
 import 'package:wedding_planner/Modal/My_Event_Detials_Modal.dart';
 import 'package:wedding_planner/widgets/drawer.dart';
+
 import '../Provider/taskprovider.dart';
 import '../widgets/buildErrorDialog.dart';
 import '../widgets/const.dart';
@@ -31,9 +33,11 @@ List HotelIm = [
 ];
 int ind = 0;
 bool isLoading = true;
+
 String parseHtmlString(String htmlString) {
   final document = parse(htmlString);
-  final String parsedString = parse(document.body?.text ?? "").documentElement?.text ?? "";
+  final String parsedString =
+      parse(document.body?.text ?? "").documentElement?.text ?? "";
   return parsedString;
 }
 
@@ -137,8 +141,7 @@ class _My_EventState extends State<My_Event> {
                                                                 BorderRadius
                                                                     .circular(
                                                                         7),
-                                                            color: buttoncolor
-                                                        ),
+                                                            color: buttoncolor),
                                                         child: Icon(
                                                           CupertinoIcons.person,
                                                           color: textfieldcolor,
@@ -159,7 +162,7 @@ class _My_EventState extends State<My_Event> {
                                                             style: TextStyle(
                                                                 fontSize: 15.sp,
                                                                 color:
-                                                                buttoncolor,
+                                                                    buttoncolor,
                                                                 fontFamily:
                                                                     'sofi',
                                                                 letterSpacing:
@@ -179,9 +182,16 @@ class _My_EventState extends State<My_Event> {
                                                                       myevent?.eventDetails
                                                                               ?.groomName ==
                                                                           null
-                                                                  ? homemodal?.events?.companyNames?.length==0 ?"N/A":(homemodal?.events
-                                                                  ?.companyNames?[0])
-                                                                  .toString()
+                                                                  ? homemodal
+                                                                              ?.events
+                                                                              ?.companyNames
+                                                                              ?.length ==
+                                                                          0
+                                                                      ? "N/A"
+                                                                      : (homemodal
+                                                                              ?.events
+                                                                              ?.companyNames?[0])
+                                                                          .toString()
                                                                   : "${myevent?.eventDetails?.groomName} ${myevent?.eventDetails?.brideName}",
                                                               style: TextStyle(
                                                                   fontSize:
@@ -240,17 +250,23 @@ class _My_EventState extends State<My_Event> {
                                                                 FontWeight
                                                                     .bold),
                                                       ),
-                                                myevent?.eventDetails?.eventCompanies
-                                                                ?.length ==
+                                                myevent?.eventDetails
+                                                                ?.eventCompanies?.length ==
                                                             0 ||
                                                         myevent
                                                                 ?.eventDetails
                                                                 ?.eventCompanies
                                                                 ?.length ==
                                                             null ||
-                                                    myevent?.eventDetails
-                                                        ?.eventCompanies?.length==0||myevent?.eventDetails
-                                                                ?.eventCompanies?.length ==
+                                                        myevent
+                                                                ?.eventDetails
+                                                                ?.eventCompanies
+                                                                ?.length ==
+                                                            0 ||
+                                                        myevent
+                                                                ?.eventDetails
+                                                                ?.eventCompanies
+                                                                ?.length ==
                                                             null
                                                     ? Container()
                                                     : SizedBox(height: 0.5.h),
@@ -385,7 +401,8 @@ class _My_EventState extends State<My_Event> {
                                                                     BorderRadius
                                                                         .circular(
                                                                             7),
-                                                                color: buttoncolor),
+                                                                color:
+                                                                    buttoncolor),
                                                             child: Icon(
                                                               Icons
                                                                   .calendar_month,
@@ -408,7 +425,8 @@ class _My_EventState extends State<My_Event> {
                                                                 style: TextStyle(
                                                                     fontSize:
                                                                         15.sp,
-                                                                    color: buttoncolor,
+                                                                    color:
+                                                                        buttoncolor,
                                                                     fontFamily:
                                                                         'sofi',
                                                                     letterSpacing:
@@ -461,7 +479,7 @@ class _My_EventState extends State<My_Event> {
                                                       CrossAxisAlignment.center,
                                                   children: [
                                                     Container(
-                                                     width:90.w ,
+                                                      width: 90.w,
                                                       padding: EdgeInsets.only(
                                                           left: 2.w),
                                                       decoration: BoxDecoration(
@@ -487,7 +505,8 @@ class _My_EventState extends State<My_Event> {
                                                                     BorderRadius
                                                                         .circular(
                                                                             7),
-                                                                color: buttoncolor),
+                                                                color:
+                                                                    buttoncolor),
                                                             child: Icon(
                                                               CupertinoIcons
                                                                   .info,
@@ -510,7 +529,8 @@ class _My_EventState extends State<My_Event> {
                                                                 style: TextStyle(
                                                                     fontSize:
                                                                         15.sp,
-                                                                    color: buttoncolor,
+                                                                    color:
+                                                                        buttoncolor,
                                                                     fontFamily:
                                                                         'sofi',
                                                                     letterSpacing:
@@ -566,7 +586,7 @@ class _My_EventState extends State<My_Event> {
                                                       CrossAxisAlignment.center,
                                                   children: [
                                                     Container(
-                                                     width:90.w ,
+                                                      width: 90.w,
                                                       padding: EdgeInsets.only(
                                                           left: 2.w),
                                                       decoration: BoxDecoration(
@@ -592,7 +612,8 @@ class _My_EventState extends State<My_Event> {
                                                                     BorderRadius
                                                                         .circular(
                                                                             7),
-                                                                color: buttoncolor),
+                                                                color:
+                                                                    buttoncolor),
                                                             child: Icon(
                                                               CupertinoIcons
                                                                   .ellipsis_vertical_circle,
@@ -615,7 +636,8 @@ class _My_EventState extends State<My_Event> {
                                                                 style: TextStyle(
                                                                     fontSize:
                                                                         15.sp,
-                                                                    color: buttoncolor,
+                                                                    color:
+                                                                        buttoncolor,
                                                                     fontFamily:
                                                                         'sofi',
                                                                     letterSpacing:
@@ -665,99 +687,101 @@ class _My_EventState extends State<My_Event> {
                                                 SizedBox(height: 1.5.h),
                                                 Row(
                                                   mainAxisAlignment:
-                                                  MainAxisAlignment
-                                                      .spaceBetween,
+                                                      MainAxisAlignment
+                                                          .spaceBetween,
                                                   crossAxisAlignment:
-                                                  CrossAxisAlignment.center,
+                                                      CrossAxisAlignment.center,
                                                   children: [
                                                     Container(
-                                                      width:90.w ,
+                                                      width: 90.w,
                                                       padding: EdgeInsets.only(
                                                           left: 2.w),
                                                       decoration: BoxDecoration(
                                                         borderRadius:
-                                                        BorderRadius
-                                                            .circular(15),
+                                                            BorderRadius
+                                                                .circular(15),
                                                         color: textfieldcolor,
                                                       ),
                                                       child: Row(
                                                         mainAxisAlignment:
-                                                        MainAxisAlignment
-                                                            .start,
+                                                            MainAxisAlignment
+                                                                .start,
                                                         crossAxisAlignment:
-                                                        CrossAxisAlignment
-                                                            .center,
+                                                            CrossAxisAlignment
+                                                                .center,
                                                         children: [
                                                           Container(
                                                             padding:
-                                                            EdgeInsets.all(
-                                                                3.w),
+                                                                EdgeInsets.all(
+                                                                    3.w),
                                                             decoration: BoxDecoration(
                                                                 borderRadius:
-                                                                BorderRadius
-                                                                    .circular(
-                                                                    7),
-                                                                color: buttoncolor),
+                                                                    BorderRadius
+                                                                        .circular(
+                                                                            7),
+                                                                color:
+                                                                    buttoncolor),
                                                             child: Icon(
                                                               CupertinoIcons
                                                                   .book_fill,
                                                               color:
-                                                              textfieldcolor,
+                                                                  textfieldcolor,
                                                               size: 18.sp,
                                                             ),
                                                           ),
                                                           SizedBox(width: 5.w),
                                                           Column(
                                                             crossAxisAlignment:
-                                                            CrossAxisAlignment
-                                                                .start,
+                                                                CrossAxisAlignment
+                                                                    .start,
                                                             mainAxisAlignment:
-                                                            MainAxisAlignment
-                                                                .center,
+                                                                MainAxisAlignment
+                                                                    .center,
                                                             children: [
                                                               Text(
                                                                 'Booking Type : ',
                                                                 style: TextStyle(
                                                                     fontSize:
-                                                                    15.sp,
-                                                                    color: buttoncolor,
+                                                                        15.sp,
+                                                                    color:
+                                                                        buttoncolor,
                                                                     fontFamily:
-                                                                    'sofi',
+                                                                        'sofi',
                                                                     letterSpacing:
-                                                                    1,
+                                                                        1,
                                                                     fontWeight:
-                                                                    FontWeight
-                                                                        .bold),
+                                                                        FontWeight
+                                                                            .bold),
                                                               ),
                                                               SizedBox(
                                                                   height:
-                                                                  0.5.h),
+                                                                      0.5.h),
                                                               SizedBox(
                                                                 width: 52.w,
                                                                 child: Text(
                                                                   myevent?.eventDetails?.bookingType ==
-                                                                      '' ||
-                                                                      myevent?.eventDetails?.bookingType ==
-                                                                          null
+                                                                              '' ||
+                                                                          myevent?.eventDetails?.bookingType ==
+                                                                              null
                                                                       ? 'N/A'
                                                                       : myevent
-                                                                      ?.eventDetails
-                                                                      ?.bookingType ??
-                                                                      "",
+                                                                              ?.eventDetails
+                                                                              ?.bookingType ??
+                                                                          "",
                                                                   style: TextStyle(
                                                                       fontSize:
-                                                                      13.sp,
+                                                                          13.sp,
                                                                       color: Colors
                                                                           .black
                                                                           .withOpacity(
-                                                                          0.8),
+                                                                              0.8),
                                                                       fontFamily:
-                                                                      'sofi',
+                                                                          'sofi',
                                                                       letterSpacing:
-                                                                      1,
+                                                                          1,
                                                                       fontWeight:
-                                                                      FontWeight
-                                                                          .bold),
+                                                                          FontWeight
+                                                                              .bold),
                                                                 ),
                                                               ),
                                                             ],
@@ -770,86 +794,101 @@ class _My_EventState extends State<My_Event> {
                                                 SizedBox(height: 1.5.h),
                                                 Row(
                                                   mainAxisAlignment:
-                                                  MainAxisAlignment
-                                                      .spaceBetween,
+                                                      MainAxisAlignment
+                                                          .spaceBetween,
                                                   crossAxisAlignment:
-                                                  CrossAxisAlignment.center,
+                                                      CrossAxisAlignment.center,
                                                   children: [
                                                     Container(
-                                                      width:90.w ,
+                                                      width: 90.w,
                                                       padding: EdgeInsets.only(
                                                           left: 2.w),
                                                       decoration: BoxDecoration(
                                                         borderRadius:
-                                                        BorderRadius
-                                                            .circular(15),
+                                                            BorderRadius
+                                                                .circular(15),
                                                         color: textfieldcolor,
                                                       ),
                                                       child: Row(
                                                         mainAxisAlignment:
-                                                        MainAxisAlignment
-                                                            .start,
+                                                            MainAxisAlignment
+                                                                .start,
                                                         crossAxisAlignment:
-                                                        CrossAxisAlignment
-                                                            .center,
+                                                            CrossAxisAlignment
+                                                                .center,
                                                         children: [
                                                           Container(
                                                             padding:
-                                                            EdgeInsets.all(
-                                                                3.w),
+                                                                EdgeInsets.all(
+                                                                    3.w),
                                                             decoration: BoxDecoration(
                                                                 borderRadius:
-                                                                BorderRadius
-                                                                    .circular(
-                                                                    7),
-                                                                color: buttoncolor),
+                                                                    BorderRadius
+                                                                        .circular(
+                                                                            7),
+                                                                color:
+                                                                    buttoncolor),
                                                             child: Icon(
                                                               CupertinoIcons
                                                                   .chat_bubble,
                                                               color:
-                                                              textfieldcolor,
+                                                                  textfieldcolor,
                                                               size: 18.sp,
                                                             ),
                                                           ),
                                                           SizedBox(width: 5.w),
                                                           Column(
                                                             crossAxisAlignment:
-                                                            CrossAxisAlignment
-                                                                .start,
+                                                                CrossAxisAlignment
+                                                                    .start,
                                                             mainAxisAlignment:
-                                                            MainAxisAlignment
-                                                                .center,
+                                                                MainAxisAlignment
+                                                                    .center,
                                                             children: [
                                                               Text(
                                                                 'Event Comments : ',
                                                                 style: TextStyle(
                                                                     fontSize:
-                                                                    15.sp,
-                                                                    color: buttoncolor,
+                                                                        15.sp,
+                                                                    color:
+                                                                        buttoncolor,
                                                                     fontFamily:
-                                                                    'sofi',
+                                                                        'sofi',
                                                                     letterSpacing:
-                                                                    1,
+                                                                        1,
                                                                     fontWeight:
-                                                                    FontWeight
-                                                                        .bold),
+                                                                        FontWeight
+                                                                            .bold),
                                                               ),
                                                               SizedBox(
                                                                   height:
-                                                                  0.5.h),
+                                                                      0.5.h),
                                                               SizedBox(
                                                                 width: 52.w,
                                                                 child: Text(
-                                                                  myevent?.eventDetails?.event_comments == '' || myevent?.eventDetails?.event_comments == null
+                                                                  myevent?.eventDetails?.event_comments ==
+                                                                              '' ||
+                                                                          myevent?.eventDetails?.event_comments ==
+                                                                              null
                                                                       ? 'N/A'
-                                                                      : parseHtmlString(myevent?.eventDetails?.event_comments ?? ""),
-
-                                                                  style: TextStyle(
-                                                                    fontSize: 13.sp,
-                                                                    color: Colors.black.withOpacity(0.8),
-                                                                    fontFamily: 'sofi',
-                                                                    letterSpacing: 1,
-                                                                    fontWeight: FontWeight.bold,
+                                                                      : parseHtmlString(
+                                                                          myevent?.eventDetails?.event_comments ??
+                                                                              ""),
+                                                                  style:
+                                                                      TextStyle(
+                                                                    fontSize:
+                                                                        13.sp,
+                                                                    color: Colors
+                                                                        .black
+                                                                        .withOpacity(
+                                                                            0.8),
+                                                                    fontFamily:
+                                                                        'sofi',
+                                                                    letterSpacing:
+                                                                        1,
+                                                                    fontWeight:
+                                                                        FontWeight
+                                                                            .bold,
                                                                   ),
                                                                 ),
                                                               ),
@@ -920,7 +959,8 @@ class _My_EventState extends State<My_Event> {
                                                                     borderRadius:
                                                                         BorderRadius.circular(
                                                                             15),
-                                                                    color: textfieldcolor,
+                                                                    color:
+                                                                        textfieldcolor,
                                                                   ),
                                                                   child: Row(
                                                                     // mainAxisAlignment: MainAxisAlignment.start,
@@ -1015,7 +1055,7 @@ class _My_EventState extends State<My_Event> {
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(7),
-                                                        color:buttoncolor),
+                                                        color: buttoncolor),
                                                     child: Icon(
                                                       CupertinoIcons.mail,
                                                       color: textfieldcolor,
@@ -1039,14 +1079,16 @@ class _My_EventState extends State<My_Event> {
                                                             fontFamily: 'sofi',
                                                             letterSpacing: 1,
                                                             fontWeight:
-                                                                FontWeight .bold),
+                                                                FontWeight
+                                                                    .bold),
                                                       ),
                                                       SizedBox(height: 0.5.h),
                                                       SizedBox(
                                                         width: 67.w,
                                                         child: Text(
                                                           myevent?.eventDetails
-                                                                          ?.email ==     '' ||
+                                                                          ?.email ==
+                                                                      '' ||
                                                                   myevent?.eventDetails
                                                                           ?.email ==
                                                                       null
@@ -1523,7 +1565,8 @@ class _My_EventState extends State<My_Event> {
                                                               style: TextStyle(
                                                                   fontSize:
                                                                       15.sp,
-                                                                  color: buttoncolor,
+                                                                  color:
+                                                                      buttoncolor,
                                                                   fontFamily:
                                                                       'sofi',
                                                                   letterSpacing:

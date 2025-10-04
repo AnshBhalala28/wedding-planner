@@ -104,7 +104,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                 scaffoldKey14.currentState?.openDrawer();
                               }),
                           // headerwid(text: ""),
-                          SizedBox(height: isPhone?1.5.h:5.h),
+                          SizedBox(height: isPhone ? 1.5.h : 5.h),
                           Row(
                             mainAxisAlignment: MainAxisAlignment.spaceBetween,
                             children: [
@@ -351,8 +351,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                                               .bottomCenter,
                                                           colors: [
                                                             buttoncolor,
-                                                            Colors
-                                                                .white,
+                                                            Colors.white,
                                                             textfieldcolor
                                                           ],
                                                         ),
@@ -563,7 +562,8 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                     decoration: InputDecoration(
                                       prefixIcon: Icon(
                                         Icons.title,
-                                        color: buttoncolor,size: 15.sp,
+                                        color: buttoncolor,
+                                        size: 15.sp,
                                       ),
                                       border: InputBorder.none,
                                       fillColor: textfieldcolor,
@@ -571,27 +571,29 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                       enabledBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
-                                          borderSide:
-                                              BorderSide(color: textfieldcolor)),
+                                          borderSide: BorderSide(
+                                              color: textfieldcolor)),
                                       disabledBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
-                                          borderSide:
-                                              BorderSide(color: textfieldcolor)),
+                                          borderSide: BorderSide(
+                                              color: textfieldcolor)),
                                       focusedBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
-                                          borderSide:
-                                              BorderSide(color: textfieldcolor)),
+                                          borderSide: BorderSide(
+                                              color: textfieldcolor)),
                                       errorBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
-                                          borderSide:
-                                              BorderSide(color: textfieldcolor)),
+                                          borderSide: BorderSide(
+                                              color: textfieldcolor)),
                                       hintText: 'Title',
                                       hintStyle: TextStyle(
-                                          color: Colors.black.withOpacity(0.67),
-                                          fontFamily: 'Meta1', fontSize: isPhone?10.sp:15.sp,),
+                                        color: Colors.black.withOpacity(0.67),
+                                        fontFamily: 'Meta1',
+                                        fontSize: isPhone ? 10.sp : 15.sp,
+                                      ),
                                     ),
                                   ),
                                   SizedBox(height: 1.h),
@@ -638,38 +640,42 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                       }
                                     },
                                     style: TextStyle(
-                                        color: Colors.black.withOpacity(0.67),
-                                        fontFamily: 'Meta1', fontSize: isPhone?10.sp:15.sp,),
+                                      color: Colors.black.withOpacity(0.67),
+                                      fontFamily: 'Meta1',
+                                      fontSize: isPhone ? 10.sp : 15.sp,
+                                    ),
                                     decoration: InputDecoration(
-                                      prefixIcon: Icon(Icons.calendar_month,size: 15.sp,
-                                          color: buttoncolor),
+                                      prefixIcon: Icon(Icons.calendar_month,
+                                          size: 15.sp, color: buttoncolor),
                                       border: InputBorder.none,
                                       fillColor: textfieldcolor,
                                       filled: true,
                                       enabledBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
-                                          borderSide:
-                                              BorderSide(color: textfieldcolor)),
+                                          borderSide: BorderSide(
+                                              color: textfieldcolor)),
                                       disabledBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
-                                          borderSide:
-                                              BorderSide(color: textfieldcolor)),
+                                          borderSide: BorderSide(
+                                              color: textfieldcolor)),
                                       focusedBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
-                                          borderSide:
-                                              BorderSide(color: textfieldcolor)),
+                                          borderSide: BorderSide(
+                                              color: textfieldcolor)),
                                       errorBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
-                                          borderSide:
-                                              BorderSide(color: textfieldcolor)),
+                                          borderSide: BorderSide(
+                                              color: textfieldcolor)),
                                       hintText: 'Date',
                                       hintStyle: TextStyle(
-                                          color: Colors.black.withOpacity(0.67),
-                                          fontFamily: 'Meta1',     fontSize: isPhone?10.sp:15.sp,),
+                                        color: Colors.black.withOpacity(0.67),
+                                        fontFamily: 'Meta1',
+                                        fontSize: isPhone ? 10.sp : 15.sp,
+                                      ),
                                     ),
                                   ),
                                   SizedBox(height: 2.h),
@@ -697,8 +703,11 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                       child: DropdownButton2(
                                         hint: Row(
                                           children: [
-                                            Icon(Icons.access_time_rounded,
-                                                color: buttoncolor,size: 15.sp,),
+                                            Icon(
+                                              Icons.access_time_rounded,
+                                              color: buttoncolor,
+                                              size: 15.sp,
+                                            ),
                                             SizedBox(width: 4.w),
                                             Text(
                                               'Select Time',
@@ -752,13 +761,17 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                             timepicker();
                                           },
                                           style: TextStyle(
-                                              color: Colors.black
-                                                  .withOpacity(0.67),
-                                              fontFamily: 'Meta1', fontSize: isPhone?10.sp:15.sp,),
+                                            color:
+                                                Colors.black.withOpacity(0.67),
+                                            fontFamily: 'Meta1',
+                                            fontSize: isPhone ? 10.sp : 15.sp,
+                                          ),
                                           decoration: InputDecoration(
                                             prefixIcon: Icon(
-                                                Icons.access_time_rounded,
-                                                color: buttoncolor,size: 15.sp,),
+                                              Icons.access_time_rounded,
+                                              color: buttoncolor,
+                                              size: 15.sp,
+                                            ),
                                             border: InputBorder.none,
                                             fillColor: textfieldcolor,
                                             filled: true,
@@ -814,8 +827,11 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                       child: DropdownButton2(
                                         hint: Row(
                                           children: [
-                                            Icon(Icons.place_outlined,
-                                                color: buttoncolor,size: 15.sp,),
+                                            Icon(
+                                              Icons.place_outlined,
+                                              color: buttoncolor,
+                                              size: 15.sp,
+                                            ),
                                             SizedBox(width: 4.w),
                                             Text(
                                               'Select Meeting Place',
@@ -872,8 +888,8 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                               decoration: InputDecoration(
                                                 prefixIcon: Icon(
                                                   Icons.video_call_outlined,
-                                                  color: buttoncolor
-                                                  ,size: 15.sp,
+                                                  color: buttoncolor,
+                                                  size: 15.sp,
                                                 ),
                                                 border: InputBorder.none,
                                                 fillColor: textfieldcolor,
@@ -929,13 +945,17 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                                     return null;
                                                   },
                                                   style: TextStyle(
-                                                      color: Colors.black
-                                                          .withOpacity(0.67),
-                                                      fontFamily: 'Meta1',fontSize: isPhone?10.sp:15.sp,),
+                                                    color: Colors.black
+                                                        .withOpacity(0.67),
+                                                    fontFamily: 'Meta1',
+                                                    fontSize:
+                                                        isPhone ? 10.sp : 15.sp,
+                                                  ),
                                                   decoration: InputDecoration(
                                                     prefixIcon: Icon(
                                                       Icons.call,
-                                                      color: buttoncolor,size: 15.sp,
+                                                      color: buttoncolor,
+                                                      size: 15.sp,
                                                     ),
                                                     border: InputBorder.none,
                                                     fillColor: textfieldcolor,
@@ -1001,7 +1021,6 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                   // ),
                                   // SizedBox(height: 1.h),
                                   TextFormField(
-
                                     maxLines: 5,
                                     controller: _desc,
                                     onChanged: (value) {},
@@ -1012,36 +1031,39 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                       return null;
                                     },
                                     style: TextStyle(
-                                        color: Colors.black.withOpacity(0.67),
-                                        fontFamily: 'Meta1',fontSize: isPhone?10.sp:15.sp,),
+                                      color: Colors.black.withOpacity(0.67),
+                                      fontFamily: 'Meta1',
+                                      fontSize: isPhone ? 10.sp : 15.sp,
+                                    ),
                                     decoration: InputDecoration(
                                       prefixIcon: Icon(
                                         Icons.description,
-                                        color: buttoncolor,size: 15.sp,
+                                        color: buttoncolor,
+                                        size: 15.sp,
                                       ),
                                       border: InputBorder.none,
-                                      fillColor:textfieldcolor,
+                                      fillColor: textfieldcolor,
                                       filled: true,
                                       enabledBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
-                                          borderSide:
-                                              BorderSide(color: textfieldcolor)),
+                                          borderSide: BorderSide(
+                                              color: textfieldcolor)),
                                       disabledBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
-                                          borderSide:
-                                              BorderSide(color: textfieldcolor)),
+                                          borderSide: BorderSide(
+                                              color: textfieldcolor)),
                                       focusedBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
-                                          borderSide:
-                                              BorderSide(color: textfieldcolor)),
+                                          borderSide: BorderSide(
+                                              color: textfieldcolor)),
                                       errorBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
-                                          borderSide:
-                                              BorderSide(color: textfieldcolor)),
+                                          borderSide: BorderSide(
+                                              color: textfieldcolor)),
                                       hintText: 'Comment (Optional)',
                                       hintStyle: TextStyle(
                                           color: Colors.black.withOpacity(0.67),
@@ -1098,12 +1120,15 @@ class _MeetingsPageState extends State<MeetingsPage> {
                             ),
                           ))),
                   Positioned(
-                      right: isPhone?0:2.w,
+                      right: isPhone ? 0 : 2.w,
                       child: IconButton(
                           onPressed: () {
                             Get.back();
                           },
-                          icon: Icon(CupertinoIcons.clear_circled_solid,size: 15.sp,)))
+                          icon: Icon(
+                            CupertinoIcons.clear_circled_solid,
+                            size: 15.sp,
+                          )))
                 ],
               ),
             );
@@ -1199,11 +1224,11 @@ class _MeetingsPageState extends State<MeetingsPage> {
         return Stack(
           children: [
             Container(
-              // width: 80.w,
-              // height: 70.h,
+                // width: 80.w,
+                // height: 70.h,
                 child: Padding(
                     padding:
-                    EdgeInsets.symmetric(vertical: 2.h, horizontal: 3.w),
+                        EdgeInsets.symmetric(vertical: 2.h, horizontal: 3.w),
                     child: SingleChildScrollView(
                       child: Column(
                         // mainAxisAlignment: MainAxisAlignment.start,
@@ -1228,7 +1253,8 @@ class _MeetingsPageState extends State<MeetingsPage> {
                             children: [
                               Icon(
                                 Icons.edit,
-                                color: buttoncolor,size: 15.sp,
+                                color: buttoncolor,
+                                size: 15.sp,
                               ),
                               SizedBox(width: 2.w),
                               Text(
@@ -1245,7 +1271,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                               SizedBox(width: 2.w),
                               Text(
                                 viewmeetinmodal?.data?.startTime == "" ||
-                                    viewmeetinmodal?.data?.startTime == null
+                                        viewmeetinmodal?.data?.startTime == null
                                     ? "N/A"
                                     : viewmeetinmodal?.data?.startTime ?? "",
                                 textAlign: TextAlign.center,
@@ -1268,7 +1294,8 @@ class _MeetingsPageState extends State<MeetingsPage> {
                                 children: [
                                   Icon(
                                     Icons.description,
-                                    color: buttoncolor,size: 15.sp,
+                                    color: buttoncolor,
+                                    size: 15.sp,
                                   ),
                                   SizedBox(width: 2.w),
                                   Text(
@@ -1287,7 +1314,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                               SizedBox(height: 1.h),
                               Text(
                                 viewmeetinmodal?.data?.taskDesc == "" ||
-                                    viewmeetinmodal?.data?.taskDesc == null
+                                        viewmeetinmodal?.data?.taskDesc == null
                                     ? "N/A"
                                     : viewmeetinmodal?.data?.taskDesc ?? "",
                                 textAlign: TextAlign.center,
@@ -1306,7 +1333,8 @@ class _MeetingsPageState extends State<MeetingsPage> {
                             children: [
                               Icon(
                                 Icons.calendar_month,
-                                color: buttoncolor,size: 15.sp,
+                                color: buttoncolor,
+                                size: 15.sp,
                               ),
                               SizedBox(width: 2.w),
                               Text(
@@ -1323,7 +1351,7 @@ class _MeetingsPageState extends State<MeetingsPage> {
                               SizedBox(width: 2.w),
                               Text(
                                 viewmeetinmodal?.data?.endTime == "" ||
-                                    viewmeetinmodal?.data?.endTime == null
+                                        viewmeetinmodal?.data?.endTime == null
                                     ? "N/A"
                                     : viewmeetinmodal?.data?.endTime ?? "",
                                 style: TextStyle(
@@ -1412,5 +1440,4 @@ class _MeetingsPageState extends State<MeetingsPage> {
       }
     });
   }
-
 }

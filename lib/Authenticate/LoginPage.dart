@@ -49,7 +49,7 @@ class _LoginPageState extends State<LoginPage> {
                       },
                       child: Container(
                         child: Icon(
-                         null,
+                          null,
                           color: buttoncolor,
                           size: 23.sp,
                         ),
@@ -57,19 +57,19 @@ class _LoginPageState extends State<LoginPage> {
                     ),
                   ],
                 ),
-                SizedBox(height: 3.h,),
-                Container(
-                  height:60.w,
-                  width: 60.w,
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(20.0)
-                  ),
-                  child: ClipRRect(
-                    borderRadius: BorderRadius.circular(20.0),
-                      child: Image.asset('assets/newlogo.jpeg')
-                  )
-                  // Lottie.asset('assets/pl.json'),
+                SizedBox(
+                  height: 3.h,
                 ),
+                Container(
+                    height: 60.w,
+                    width: 60.w,
+                    decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(20.0)),
+                    child: ClipRRect(
+                        borderRadius: BorderRadius.circular(20.0),
+                        child: Image.asset('assets/newlogo.jpeg'))
+                    // Lottie.asset('assets/pl.json'),
+                    ),
                 SizedBox(
                   height: 2.h,
                 ),
@@ -97,7 +97,7 @@ class _LoginPageState extends State<LoginPage> {
                         width: 90.w,
                         child: TextFormField(
                           style: TextStyle(
-                            fontSize: isPhone?10.sp:15.sp,
+                            fontSize: isPhone ? 10.sp : 15.sp,
                           ),
                           controller: _email,
                           decoration: InputDecoration(
@@ -166,7 +166,7 @@ class _LoginPageState extends State<LoginPage> {
                         width: 90.w,
                         child: TextFormField(
                           style: TextStyle(
-                            fontSize: isPhone?10.sp:15.sp,
+                            fontSize: isPhone ? 10.sp : 15.sp,
                           ),
                           obscureText: _obscurePassword,
                           controller: _passwod,
@@ -197,10 +197,12 @@ class _LoginPageState extends State<LoginPage> {
                                 fontWeight: FontWeight.bold),
                             suffixIcon: IconButton(
                               icon: Icon(
-                                  _obscurePassword
-                                      ? Icons.visibility_outlined
-                                      : Icons.visibility_off_outlined,
-                                  color: Colors.grey,size: 15.sp,),
+                                _obscurePassword
+                                    ? Icons.visibility_outlined
+                                    : Icons.visibility_off_outlined,
+                                color: Colors.grey,
+                                size: 15.sp,
+                              ),
                               onPressed: () {
                                 setState(() {
                                   _obscurePassword = !_obscurePassword;
@@ -297,5 +299,4 @@ class _LoginPageState extends State<LoginPage> {
       });
     }
   }
-
 }

@@ -94,7 +94,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
                         ],
                       ),
                       SizedBox(
-                        height: isPhone?1.h:3.h,
+                        height: isPhone ? 1.h : 3.h,
                       ),
                       Padding(
                         padding: EdgeInsets.symmetric(horizontal: 2.w),
@@ -103,7 +103,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
                           children: [
                             Text(
                               "Notifications",
-                                style: TextStyle(
+                              style: TextStyle(
                                 fontSize: 27.sp,
                                 fontFamily: 'sofi',
                                 color: buttoncolor,
@@ -113,23 +113,23 @@ class _NotificationScreenState extends State<NotificationScreen> {
                             ),
                             Container(
                               margin: EdgeInsets.symmetric(horizontal: 0.5.w),
-                              height: isPhone?8.h:16.w,
+                              height: isPhone ? 8.h : 16.w,
                               padding: EdgeInsets.all(0.7.w),
-                              width: isPhone?17.w:16.w,
-                              decoration:BoxDecoration(
+                              width: isPhone ? 17.w : 16.w,
+                              decoration: BoxDecoration(
                                   borderRadius: BorderRadius.circular(9000),
-                                  border: Border.all(color: buttoncolor, width: 3)),
+                                  border:
+                                      Border.all(color: buttoncolor, width: 3)),
                               child: ClipRRect(
                                 borderRadius: BorderRadius.circular(9000),
                                 child: CachedNetworkImage(
                                   fit: BoxFit.cover,
                                   imageUrl:
-                                  userprofile?.userDetails?.profileImg ??
+                                      userprofile?.userDetails?.profileImg ??
                                           "",
                                   progressIndicatorBuilder:
                                       (context, url, progress) => Center(
-                                          child: CircularProgressIndicator()
-                                      ),
+                                          child: CircularProgressIndicator()),
                                   errorWidget: (context, url, error) =>
                                       Image.asset(
                                     'assets/newlogo.jpeg',
@@ -398,5 +398,4 @@ class _NotificationScreenState extends State<NotificationScreen> {
       }
     });
   }
-
 }

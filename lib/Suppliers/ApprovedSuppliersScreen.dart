@@ -163,7 +163,7 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                             scaffoldKey23.currentState?.openDrawer();
                           }),
                       SizedBox(
-                        height: isPhone?0.h:3.h,
+                        height: isPhone ? 0.h : 3.h,
                       ),
                       Row(
                         crossAxisAlignment: CrossAxisAlignment.start,
@@ -247,7 +247,8 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                                                                       .w600,
                                                               fontSize: 15.sp,
                                                               letterSpacing: 1,
-                                                              color:buttoncolor),
+                                                              color:
+                                                                  buttoncolor),
                                                         ),
                                                         InkWell(
                                                           onTap: () {
@@ -256,7 +257,7 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                                                           child: Icon(
                                                               Icons.close,
                                                               color:
-                                                              buttoncolor),
+                                                                  buttoncolor),
                                                         ),
                                                       ],
                                                     ),
@@ -665,8 +666,8 @@ class _AppRovedSuppliersScreenState extends State<AppRovedSuppliersScreen> {
                                                 Container(
                                                   margin: EdgeInsets.symmetric(
                                                       horizontal: 1.w),
-                                                  height: isPhone?22.w:18.w,
-                                                  width:isPhone?22.w:18.w,
+                                                  height: isPhone ? 22.w : 18.w,
+                                                  width: isPhone ? 22.w : 18.w,
                                                   child: ClipRRect(
                                                     borderRadius:
                                                         BorderRadius.circular(

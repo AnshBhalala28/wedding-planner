@@ -72,7 +72,7 @@ class _EditProfile2State extends State<EditProfile2> {
   Widget build(BuildContext context) {
     bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     return Scaffold(
-       backgroundColor: bgcolor,
+        backgroundColor: bgcolor,
         resizeToAvoidBottomInset: false,
         // drawer: drawer1(),
         key: scaffoldKey,
@@ -94,11 +94,13 @@ class _EditProfile2State extends State<EditProfile2> {
               child: Container(
                 decoration: BoxDecoration(
                     image: DecorationImage(
-                  image:  isPhone?AssetImage(
-                    'assets/profile.png',
-                  ):AssetImage(
-                    'assets/profile.png',
-                  ),
+                  image: isPhone
+                      ? AssetImage(
+                          'assets/profile.png',
+                        )
+                      : AssetImage(
+                          'assets/profile.png',
+                        ),
                   fit: BoxFit.cover,
                 )),
                 child: Padding(
@@ -180,8 +182,8 @@ class _EditProfile2State extends State<EditProfile2> {
                         ),
                       ),
                       Positioned(
-                          top: isPhone?19.5.h:25.5.h,
-                          left: isPhone?52.w:53.5.w,
+                          top: isPhone ? 19.5.h : 25.5.h,
+                          left: isPhone ? 52.w : 53.5.w,
                           child: Container(
                             height: 11.h,
                             width: 11.w,
@@ -206,7 +208,7 @@ class _EditProfile2State extends State<EditProfile2> {
                             ),
                           )),
                       Positioned(
-                        top: 33 .h,
+                        top: 33.h,
                         child: Form(
                           key: _formKey,
                           child: SingleChildScrollView(
@@ -222,7 +224,7 @@ class _EditProfile2State extends State<EditProfile2> {
                                           CrossAxisAlignment.start,
                                       children: [
                                         SizedBox(
-                                          height: isPhone?0.h:6.h,
+                                          height: isPhone ? 0.h : 6.h,
                                         ),
                                         Row(
                                           children: [
@@ -245,7 +247,9 @@ class _EditProfile2State extends State<EditProfile2> {
                                                   width: 45.w,
                                                   child: TextFormField(
                                                     style: TextStyle(
-                                                      fontSize: isPhone?10.sp:15.sp,
+                                                      fontSize: isPhone
+                                                          ? 10.sp
+                                                          : 15.sp,
                                                     ),
                                                     controller: _gname,
                                                     decoration: InputDecoration(
@@ -263,7 +267,7 @@ class _EditProfile2State extends State<EditProfile2> {
                                                           OutlineInputBorder(
                                                         borderSide: BorderSide(
                                                             color:
-                                                            textfieldcolor),
+                                                                textfieldcolor),
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(90),
@@ -272,7 +276,7 @@ class _EditProfile2State extends State<EditProfile2> {
                                                           OutlineInputBorder(
                                                         borderSide: BorderSide(
                                                             color:
-                                                            textfieldcolor),
+                                                                textfieldcolor),
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(90),
@@ -281,7 +285,7 @@ class _EditProfile2State extends State<EditProfile2> {
                                                           OutlineInputBorder(
                                                         borderSide: BorderSide(
                                                             color:
-                                                            textfieldcolor),
+                                                                textfieldcolor),
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(90),
@@ -328,7 +332,9 @@ class _EditProfile2State extends State<EditProfile2> {
                                                   width: 45.w,
                                                   child: TextFormField(
                                                     style: TextStyle(
-                                                      fontSize: isPhone?10.sp:15.sp,
+                                                      fontSize: isPhone
+                                                          ? 10.sp
+                                                          : 15.sp,
                                                     ),
                                                     controller: _bname,
                                                     decoration: InputDecoration(
@@ -346,7 +352,7 @@ class _EditProfile2State extends State<EditProfile2> {
                                                           OutlineInputBorder(
                                                         borderSide: BorderSide(
                                                             color:
-                                                            textfieldcolor),
+                                                                textfieldcolor),
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(90),
@@ -355,7 +361,7 @@ class _EditProfile2State extends State<EditProfile2> {
                                                           OutlineInputBorder(
                                                         borderSide: BorderSide(
                                                             color:
-                                                            textfieldcolor),
+                                                                textfieldcolor),
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(90),
@@ -364,7 +370,7 @@ class _EditProfile2State extends State<EditProfile2> {
                                                           OutlineInputBorder(
                                                         borderSide: BorderSide(
                                                             color:
-                                                            textfieldcolor),
+                                                                textfieldcolor),
                                                         borderRadius:
                                                             BorderRadius
                                                                 .circular(90),
@@ -413,7 +419,8 @@ class _EditProfile2State extends State<EditProfile2> {
                                               width: 95.w,
                                               child: TextFormField(
                                                 style: TextStyle(
-                                                  fontSize: isPhone?10.sp:15.sp,
+                                                  fontSize:
+                                                      isPhone ? 10.sp : 15.sp,
                                                 ),
                                                 controller: _phone,
                                                 keyboardType:
@@ -423,7 +430,7 @@ class _EditProfile2State extends State<EditProfile2> {
                                                   enabledBorder:
                                                       OutlineInputBorder(
                                                     borderSide: BorderSide(
-                                                      color:textfieldcolor,
+                                                      color: textfieldcolor,
                                                     ),
                                                     borderRadius:
                                                         BorderRadius.circular(
@@ -555,7 +562,8 @@ class _EditProfile2State extends State<EditProfile2> {
                                               width: 95.w,
                                               child: TextFormField(
                                                 style: TextStyle(
-                                                  fontSize: isPhone?10.sp:15.sp,
+                                                  fontSize:
+                                                      isPhone ? 10.sp : 15.sp,
                                                 ),
                                                 controller: _address,
                                                 decoration: InputDecoration(
@@ -572,7 +580,7 @@ class _EditProfile2State extends State<EditProfile2> {
                                                   disabledBorder:
                                                       OutlineInputBorder(
                                                     borderSide: BorderSide(
-                                                        color:textfieldcolor),
+                                                        color: textfieldcolor),
                                                     borderRadius:
                                                         BorderRadius.circular(
                                                             90),
@@ -678,8 +686,6 @@ class _EditProfile2State extends State<EditProfile2> {
     );
   }
 
-
-
   updateprofileap() {
     if (_formKey.currentState!.validate()) {
       final Map<String, String> data = {};
@@ -717,7 +723,4 @@ class _EditProfile2State extends State<EditProfile2> {
       });
     }
   }
-
-
-
 }

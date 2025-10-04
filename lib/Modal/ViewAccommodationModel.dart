@@ -41,14 +41,14 @@ class Accommodation {
 
   Accommodation(
       {this.id,
-        this.uid,
-        this.numberOfRooms,
-        this.guest,
-        this.note,
-        this.link,
-        this.bookedBy,
-        this.createdAt,
-        this.updatedAt});
+      this.uid,
+      this.numberOfRooms,
+      this.guest,
+      this.note,
+      this.link,
+      this.bookedBy,
+      this.createdAt,
+      this.updatedAt});
 
   Accommodation.fromJson(Map<String, dynamic> json) {
     id = json['id'];

@@ -7,8 +7,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 import 'package:get/get.dart';
-import 'package:http/http.dart' as http;
-import 'package:path_provider/path_provider.dart';
 import 'package:sizer/sizer.dart';
 import 'package:wedding_planner/Modal/DeleateModel.dart';
 import 'package:wedding_planner/widgets/buildErrorDialog.dart';
@@ -591,7 +589,4 @@ class _ContractsState extends State<Contracts> {
       }
     });
   }
-
-
-
 }

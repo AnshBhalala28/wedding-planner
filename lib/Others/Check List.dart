@@ -115,13 +115,17 @@ class _Check_listState extends State<Check_list> {
                                 scaffoldKey16.currentState?.openDrawer();
                               }),
                           // headerwid(text: "Check List"),
-                          SizedBox(height: isPhone?1.h:4.h,),
+                          SizedBox(
+                            height: isPhone ? 1.h : 4.h,
+                          ),
                           searchBox1(),
-                          SizedBox(height: isPhone?1.h:3.h,),
+                          SizedBox(
+                            height: isPhone ? 1.h : 3.h,
+                          ),
                           _search.text == ''
                               ? Container(
                                   width: MediaQuery.of(context).size.width,
-                                  height: isPhone?4.5.h:6.h,
+                                  height: isPhone ? 4.5.h : 6.h,
                                   child: ListView.builder(
                                       scrollDirection: Axis.horizontal,
                                       itemCount: 4,
@@ -250,7 +254,8 @@ class _Check_listState extends State<Check_list> {
                                                                   ? Icon(
                                                                       Icons
                                                                           .check_box_rounded,
-                                                                      color: buttoncolor,
+                                                                      color:
+                                                                          buttoncolor,
                                                                       size:
                                                                           22.sp,
                                                                     )
@@ -297,7 +302,8 @@ class _Check_listState extends State<Check_list> {
                                                                           .lineThrough
                                                                       : TextDecoration
                                                                           .none),
-                                                                  decorationColor: buttoncolor,
+                                                                  decorationColor:
+                                                                      buttoncolor,
                                                                   decorationThickness:
                                                                       2,
                                                                   fontSize:
@@ -447,7 +453,7 @@ class _Check_listState extends State<Check_list> {
                                                                   style: TextStyle(
                                                                       color: (checklistmodal?.todayAlerts?[index].isCompleted ==
                                                                               "1"
-                                                                          ?buttoncolor
+                                                                          ? buttoncolor
                                                                           : Colors
                                                                               .black87),
                                                                       decoration: (checklistmodal?.todayAlerts?[index].isCompleted ==
@@ -456,7 +462,8 @@ class _Check_listState extends State<Check_list> {
                                                                               .lineThrough
                                                                           : TextDecoration
                                                                               .none),
-                                                                      decorationColor: buttoncolor,
+                                                                      decorationColor:
+                                                                          buttoncolor,
                                                                       decorationThickness:
                                                                           2,
                                                                       fontSize:
@@ -480,7 +487,8 @@ class _Check_listState extends State<Check_list> {
                                                                     Icons
                                                                         .delete_forever,
                                                                     color: Colors
-                                                                        .red,size: 13.sp,
+                                                                        .red,
+                                                                    size: 13.sp,
                                                                   ))
                                                             ],
                                                           ),
@@ -528,7 +536,8 @@ class _Check_listState extends State<Check_list> {
                                                         },
                                                         child: Container(
                                                           child: Card(
-                                                            color: textfieldcolor,
+                                                            color:
+                                                                textfieldcolor,
                                                             elevation: 2,
                                                             shape: RoundedRectangleBorder(
                                                                 borderRadius:
@@ -594,7 +603,8 @@ class _Check_listState extends State<Check_list> {
                                                                                   .lineThrough
                                                                               : TextDecoration
                                                                                   .none),
-                                                                          decorationColor: buttoncolor,
+                                                                          decorationColor:
+                                                                              buttoncolor,
                                                                           decorationThickness:
                                                                               2,
                                                                           fontSize: 13
@@ -649,7 +659,8 @@ class _Check_listState extends State<Check_list> {
                                                         },
                                                         child: Container(
                                                           child: Card(
-                                                            color: textfieldcolor,
+                                                            color:
+                                                                textfieldcolor,
                                                             elevation: 2,
                                                             shape: RoundedRectangleBorder(
                                                                 borderRadius:
@@ -691,7 +702,7 @@ class _Check_listState extends State<Check_list> {
                                                                         ? Icon(
                                                                             Icons.check_box_rounded,
                                                                             color:
-                                                                            buttoncolor,
+                                                                                buttoncolor,
                                                                             size:
                                                                                 22.sp,
                                                                           )
@@ -723,9 +734,10 @@ class _Check_listState extends State<Check_list> {
                                                                           decoration: (checklistmodal?.pending?[index].isCompleted == "1"
                                                                               ? TextDecoration
                                                                                   .lineThrough
-                                                                              : TextDecoration.none),
-
-                                                                          decorationColor: buttoncolor,
+                                                                              : TextDecoration
+                                                                                  .none),
+                                                                          decorationColor:
+                                                                              buttoncolor,
                                                                           decorationThickness:
                                                                               2,
                                                                           fontSize: 13
@@ -748,7 +760,9 @@ class _Check_listState extends State<Check_list> {
                                                                         Icons
                                                                             .delete_forever,
                                                                         color: Colors
-                                                                            .red,size: 13.sp,
+                                                                            .red,
+                                                                        size: 13
+                                                                            .sp,
                                                                       ))
                                                                 ],
                                                               ),
@@ -913,7 +927,8 @@ class _Check_listState extends State<Check_list> {
                                                             icon: Icon(
                                                               Icons
                                                                   .delete_forever,
-                                                              color: Colors.red,size: 13.sp,
+                                                              color: Colors.red,
+                                                              size: 13.sp,
                                                             ))
                                                   ],
                                                 ),
@@ -926,7 +941,7 @@ class _Check_listState extends State<Check_list> {
                         ]),
                       ),
                       Positioned(
-                        top: isPhone?91.5.h:90.h,
+                        top: isPhone ? 91.5.h : 90.h,
                         left: 25.w,
                         child: InkWell(
                             onTap: () {
@@ -969,7 +984,6 @@ class _Check_listState extends State<Check_list> {
   }
 
   Widget checkdetails() {
-
     return Container(
       width: 80.w,
       padding: const EdgeInsets.symmetric(horizontal: 15),
@@ -978,10 +992,12 @@ class _Check_listState extends State<Check_list> {
         borderRadius: BorderRadius.circular(20),
       ),
       child: TextField(
-
         // controller: _search,
         onChanged: (value) {},
-        style: TextStyle(color: Colors.black, fontFamily: 'Meta1',),
+        style: TextStyle(
+          color: Colors.black,
+          fontFamily: 'Meta1',
+        ),
         decoration: InputDecoration(
           border: InputBorder.none,
           hintText: 'Add Something',
@@ -1008,8 +1024,10 @@ class _Check_listState extends State<Check_list> {
         onChanged: (value) {
           searchchecklistap();
         },
-        style:
-            TextStyle(color: Colors.black,  fontSize: isPhone?10.sp:15.sp, fontFamily: 'get'),
+        style: TextStyle(
+            color: Colors.black,
+            fontSize: isPhone ? 10.sp : 15.sp,
+            fontFamily: 'get'),
         decoration: InputDecoration(
           prefixIcon: Icon(
             Icons.search,
@@ -1188,8 +1206,7 @@ class _Check_listState extends State<Check_list> {
                                         fontFamily: 'sofi',
                                         color: buttoncolor,
                                         fontWeight: FontWeight.bold,
-                                        letterSpacing: 1
-                                    ),
+                                        letterSpacing: 1),
                                   ),
                                 ),
                               ),
@@ -1273,7 +1290,8 @@ class _Check_listState extends State<Check_list> {
     }
   }
 
-  addcheklistdialog() {    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
+  addcheklistdialog() {
+    bool isPhone = MediaQuery.of(context).size.shortestSide < 600;
     showDialog(
       context: context,
       builder: (BuildContext context) {
@@ -1329,7 +1347,6 @@ class _Check_listState extends State<Check_list> {
                               // ),
                               // SizedBox(height: 1.h),
                               TextFormField(
-
                                 controller: _title,
                                 onChanged: (value) {},
                                 validator: (value) {
@@ -1339,11 +1356,16 @@ class _Check_listState extends State<Check_list> {
                                   return null;
                                 },
                                 style: TextStyle(
-                                    color: Colors.black.withOpacity(0.67),
-                                    fontFamily: 'Meta1',fontSize: isPhone?10.sp:15.sp,),
+                                  color: Colors.black.withOpacity(0.67),
+                                  fontFamily: 'Meta1',
+                                  fontSize: isPhone ? 10.sp : 15.sp,
+                                ),
                                 decoration: InputDecoration(
-                                  prefixIcon:
-                                      Icon(Icons.note_add, color: buttoncolor,size: 15.sp,),
+                                  prefixIcon: Icon(
+                                    Icons.note_add,
+                                    color: buttoncolor,
+                                    size: 15.sp,
+                                  ),
                                   border: InputBorder.none,
                                   fillColor: textfieldcolor,
                                   filled: true,
@@ -1384,7 +1406,6 @@ class _Check_listState extends State<Check_list> {
                                   // ),
                                   SizedBox(height: 1.h),
                                   TextFormField(
-
                                     maxLines: 4,
                                     controller: _desc,
                                     onChanged: (value) {},
@@ -1395,12 +1416,15 @@ class _Check_listState extends State<Check_list> {
                                       return null;
                                     },
                                     style: TextStyle(
-                                        color: Colors.black.withOpacity(0.67),
-                                        fontFamily: 'Meta1', fontSize: isPhone?10.sp:15.sp,),
+                                      color: Colors.black.withOpacity(0.67),
+                                      fontFamily: 'Meta1',
+                                      fontSize: isPhone ? 10.sp : 15.sp,
+                                    ),
                                     decoration: InputDecoration(
                                       prefixIcon: Icon(
                                         Icons.description,
-                                        color: buttoncolor,size: 15.sp,
+                                        color: buttoncolor,
+                                        size: 15.sp,
                                       ),
                                       border: InputBorder.none,
                                       fillColor: textfieldcolor,
@@ -1408,23 +1432,23 @@ class _Check_listState extends State<Check_list> {
                                       enabledBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
-                                          borderSide:
-                                              BorderSide(color: textfieldcolor)),
+                                          borderSide: BorderSide(
+                                              color: textfieldcolor)),
                                       disabledBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
-                                          borderSide:
-                                              BorderSide(color: textfieldcolor)),
+                                          borderSide: BorderSide(
+                                              color: textfieldcolor)),
                                       focusedBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
-                                          borderSide:
-                                              BorderSide(color: textfieldcolor)),
+                                          borderSide: BorderSide(
+                                              color: textfieldcolor)),
                                       errorBorder: OutlineInputBorder(
                                           borderRadius:
                                               BorderRadius.circular(25),
-                                          borderSide:
-                                              BorderSide(color: textfieldcolor)),
+                                          borderSide: BorderSide(
+                                              color: textfieldcolor)),
                                       hintText: 'Description',
                                       hintStyle: TextStyle(
                                           color: Colors.black.withOpacity(0.67),
@@ -1509,11 +1533,16 @@ class _Check_listState extends State<Check_list> {
                                   }
                                 },
                                 style: TextStyle(
-                                    color: Colors.black.withOpacity(0.67),
-                                    fontFamily: 'Meta1', fontSize: isPhone?10.sp:15.sp,),
+                                  color: Colors.black.withOpacity(0.67),
+                                  fontFamily: 'Meta1',
+                                  fontSize: isPhone ? 10.sp : 15.sp,
+                                ),
                                 decoration: InputDecoration(
-                                  prefixIcon: Icon(Icons.calendar_month,size: 15.sp,
-                                      color: buttoncolor,),
+                                  prefixIcon: Icon(
+                                    Icons.calendar_month,
+                                    size: 15.sp,
+                                    color: buttoncolor,
+                                  ),
                                   border: InputBorder.none,
                                   fillColor: textfieldcolor,
                                   filled: true,
@@ -1613,12 +1642,15 @@ class _Check_listState extends State<Check_list> {
                         ),
                       ))),
               Positioned(
-                  right: isPhone?0:1.w,
+                  right: isPhone ? 0 : 1.w,
                   child: IconButton(
                       onPressed: () {
                         Get.back();
                       },
-                      icon: Icon(CupertinoIcons.clear_circled_solid,size: 15.sp,)))
+                      icon: Icon(
+                        CupertinoIcons.clear_circled_solid,
+                        size: 15.sp,
+                      )))
             ],
           ),
         );
@@ -1723,7 +1755,8 @@ class _Check_listState extends State<Check_list> {
                                   children: [
                                     Icon(
                                       Icons.description,
-                                      color: buttoncolor,  size: 15.sp,
+                                      color: buttoncolor,
+                                      size: 15.sp,
                                     ),
                                     SizedBox(width: 2.w),
                                     Text(
@@ -1883,7 +1916,10 @@ class _Check_listState extends State<Check_list> {
                     onPressed: () {
                       Get.back();
                     },
-                    icon: Icon(CupertinoIcons.clear_circled_solid, size: 15.sp,)))
+                    icon: Icon(
+                      CupertinoIcons.clear_circled_solid,
+                      size: 15.sp,
+                    )))
           ],
         );
       },

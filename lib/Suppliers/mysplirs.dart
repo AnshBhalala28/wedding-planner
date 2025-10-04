@@ -436,7 +436,6 @@ class _MySupsState extends State<MySups> {
                                                           fontFamily: 'sofi',
                                                           color: Colors.black),
                                                     ),
-
                                                     SizedBox(
                                                       width: 55.w,
                                                       child: Text(
@@ -756,7 +755,6 @@ class _MySupsState extends State<MySups> {
                                                             service: mysupps
                                                                 ?.suppliersDetails?[
                                                                     index]
-
                                                                 .services
                                                                 ?.category
                                                                 ?.categoryName,
