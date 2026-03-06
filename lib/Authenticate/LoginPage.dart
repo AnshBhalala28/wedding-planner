@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:get/get.dart';
@@ -275,28 +276,35 @@ class _LoginPageState extends State<LoginPage> {
     );
   }
 
-  login() {
+  login() async {
     if (_formKey.currentState!.validate()) {
+
       EasyLoading.show(status: "Please Wait..");
-      final Map<String, String> data = {};
-      data['email'] = _email.text.trim().toString();
-      data['password'] = _passwod.text.trim().toString();
-      checkInternet().then((internet) async {
-        if (internet) {
-          authprovider().loginapi(data).then((response) async {
-            userData = UserModal.fromJson(json.decode(response.body));
-            if (response.statusCode == 200 && userData?.status == "1") {
-              await SaveDataLocal.saveLogInData(userData!);
-              EasyLoading.showSuccess(userData?.message ?? "");
-              Get.off(YellowHomeScreen(sele: 1));
-            } else {
-              EasyLoading.showError(userData?.message ?? "");
-            }
-          });
-        } else {
-          buildErrorDialog(context, 'Error', "Internet Required");
-        }
-      });
+
+      bool internet = await checkInternet();
+
+      if (!internet) {
+        EasyLoading.dismiss();
+        buildErrorDialog(context, 'Error', "Internet Required");
+        return;
+      }
+
+      final Map<String, String> data = {
+        'email': _email.text.trim(),
+        'password': _passwod.text.trim(),
+      };
+
+      final response = await authprovider().loginapi(data);
+
+      userData = UserModal.fromJson(json.decode(response.body));
+
+      if (response.statusCode == 200 && userData?.status == "1") {
+        await SaveDataLocal.saveLogInData(userData!);
+        EasyLoading.showSuccess(userData?.message ?? "");
+        Get.off(YellowHomeScreen(sele: 1));
+      } else {
+        EasyLoading.showError(userData?.message ?? "");
+      }
     }
   }
 }

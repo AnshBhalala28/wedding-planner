@@ -1,4 +1,7 @@
-import 'package:connectivity/connectivity.dart';
+
+import 'dart:io';
+
+import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:flutter/material.dart';
 import 'package:wedding_planner/Modal/AddguestModal.dart';
 import 'package:wedding_planner/Modal/AddtobudgetModal.dart';
@@ -90,12 +93,23 @@ import '../Modal/deleteItineraryModal.dart';
 import '../Modal/mySupplierModal.dart';
 
 Future<bool> checkInternet() async {
-  var connectivityResult = await (Connectivity().checkConnectivity());
-  if (connectivityResult == ConnectivityResult.mobile) {
-    return true;
-  } else if (connectivityResult == ConnectivityResult.wifi) {
-    return true;
+  var connectivityResult = await Connectivity().checkConnectivity();
+  if (connectivityResult == ConnectivityResult.none) {
+    print("🔌 Not connected to any network");
+    return false;
   }
+
+  try {
+    final result = await InternetAddress.lookup('example.com');
+    if (result.isNotEmpty && result[0].rawAddress.isNotEmpty) {
+      print("🌐 Connected to internet");
+      return true;
+    }
+  } on SocketException catch (_) {
+    print("🌐 Network connected but no internet access");
+    return false;
+  }
+
   return false;
 }
 
